@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stratum – surgical anatomy</title>
+<style>
+:root{
+  --bg:#F2F5F4; --surface:#FFFFFF; --ink:#17302C; --muted:#5A6F6B; --line:#D5E0DD;
+  --scrub:#23667A; --scrub-ink:#FFFFFF; --scrub-soft:#DDEBEF;
+  --ok:#2F8F4A; --ok-soft:#E2F3E6; --bad:#C2433A; --bad-soft:#FBE6E3;
+  --sel:#2D7FB8; --sel-soft:#E1EEF8;
+  --plate:#FBFAF6; --plate-line:#E2DED4; --locked:#B9C6C3;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0F1B1D; --surface:#16272A; --ink:#E2EDEB; --muted:#93A9A5; --line:#29403F;
+    --scrub:#62B4C8; --scrub-ink:#0F1B1D; --scrub-soft:#1C3940;
+    --ok:#5CC27A; --ok-soft:#163323; --bad:#EE7A6F; --bad-soft:#3A1F1C;
+    --sel:#6FB3E6; --sel-soft:#1B3347;
+    --plate:#ECE9E2; --plate-line:#C9C4B8; --locked:#3B504E;
+    color-scheme: dark;
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.45}
+button{font:inherit;color:inherit}
+button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--sel);outline-offset:2px}
+.app{max-width:560px;margin:0 auto;min-height:100vh;padding:0 18px 110px}
+body.in-lesson .app{padding-bottom:300px}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+
+/* type */
+.la{font-family:var(--serif);font-style:italic}
+.term .la{color:var(--ink)}
+.term .en{color:var(--muted);font-family:var(--sans);font-style:normal}
+.term .la2{font-family:var(--serif);font-style:italic;color:var(--muted)}
+h1,h2,h3{margin:0;font-weight:600}
+
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;padding:16px 0 10px}
+.brand{font-family:var(--serif);font-size:1.45rem;letter-spacing:.01em}
+.stats{display:flex;gap:14px;align-items:center;color:var(--muted);font-size:.92rem}
+.stat{display:flex;align-items:center;gap:5px}
+.stat svg{width:18px;height:18px}
+.iconbtn{background:none;border:0;padding:6px;border-radius:8px;cursor:pointer;color:var(--muted);display:flex}
+.iconbtn:hover{background:var(--scrub-soft)}
+.iconbtn svg{width:22px;height:22px}
+
+/* unit banner: the incision */
+.unit{margin:6px 0 22px}
+.unit h1{font-family:var(--serif);font-style:italic;font-size:1.7rem;line-height:1.15}
+.unit .sub{color:var(--muted);margin:2px 0 12px}
+.banner{border-radius:6px;overflow:hidden;display:block;width:100%;height:auto;border:1px solid var(--line)}
+.banner-cap{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted);margin-top:6px}
+
+.note{background:var(--bad-soft);color:var(--ink);border-radius:8px;padding:10px 12px;font-size:.9rem;margin:8px 0}
+
+.practice{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:26px}
+.practice p{margin:0;font-size:.9rem;color:var(--muted)}
+.practice.due{border-color:var(--scrub);background:var(--scrub-soft)}
+.practice .small{margin-top:2px}
+.practice strong{display:block;color:var(--ink);font-size:1rem}
+
+/* lesson path with suture rail */
+.tier{margin-bottom:22px}
+.tier h2{font-size:1.05rem;margin-bottom:2px}
+.tier .tdesc{color:var(--muted);font-size:.88rem;margin:0 0 12px}
+.rail{position:relative;padding-left:0}
+.rail::before{content:"";position:absolute;left:27px;top:10px;bottom:10px;width:2px;
+  background:repeating-linear-gradient(to bottom,var(--line) 0 9px,transparent 9px 14px)}
+.node{position:relative;display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:none;border:0;padding:6px 0;cursor:pointer}
+.node[disabled]{cursor:default}
+.dot{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--surface);border:3px solid var(--scrub);color:var(--scrub);font-weight:700;z-index:1}
+.node.done .dot{background:var(--scrub);color:var(--scrub-ink)}
+.node.locked .dot{border-color:var(--locked);color:var(--locked)}
+.node.current .dot{box-shadow:0 0 0 5px var(--scrub-soft)}
+.dot svg{width:24px;height:24px}
+.node .t{font-weight:600}
+.node .m{font-size:.85rem;color:var(--muted)}
+.node.locked .t{color:var(--muted)}
+
+/* bottom nav */
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:5}
+.nav .in{max-width:560px;width:100%;display:flex}
+.nav button{flex:1;background:none;border:0;padding:12px 0 14px;cursor:pointer;color:var(--muted);font-weight:600;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:.85rem}
+.nav button svg{width:22px;height:22px}
+.nav button.on{color:var(--scrub)}
+
+/* buttons */
+.btn{border:0;border-radius:10px;padding:13px 20px;font-weight:700;cursor:pointer;background:var(--scrub);color:var(--scrub-ink);font-size:1rem}
+.btn[disabled]{background:var(--line);color:var(--muted);cursor:default}
+.btn.ghost{background:transparent;color:var(--scrub);border:2px solid var(--scrub)}
+.btn.full{width:100%}
+
+/* lesson */
+.lbar{display:flex;align-items:center;gap:12px;padding:16px 0 18px}
+.prog{flex:1;height:12px;background:var(--line);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--ok);border-radius:99px;transition:width .35s}
+.xpchip{font-weight:700;color:var(--scrub);font-size:.95rem;min-width:52px;text-align:right}
+.scenario{display:flex;gap:10px;align-items:flex-start;background:var(--scrub-soft);border-radius:10px;padding:10px 12px;margin-bottom:14px;font-size:.95rem}
+.scenario svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--scrub)}
+.prompt{font-size:1.2rem;font-weight:600;margin:0 0 16px;line-height:1.35}
+.prompt .term .la{font-weight:600}
+
+.fig{background:var(--plate);border:1px solid var(--plate-line);border-radius:8px;padding:8px;margin-bottom:16px}
+.figsvg{display:block;width:100%;height:auto}
+.figcap{font-size:.8rem;color:#6B675E;padding:4px 4px 0}
+.fig .lbl{display:none}
+.fig.labels-on .lbl{display:inline}
+.flbl{font:12.5px var(--sans);fill:#2B2A27;paint-order:stroke;stroke:#FBFAF6;stroke-width:3px;stroke-linejoin:round}
+body.lang-la .flbl.nm{font-family:var(--serif);font-style:italic;font-size:13px}
+.flbl.sm{font-size:11px!important}
+.flbl.cav{font-family:var(--serif);font-style:italic}
+.flbl.ok{fill:#24804A;font-weight:700}
+.flbl.bad{fill:#B23A31;font-weight:700}
+.ldr{stroke:#8A8577;stroke-width:.8;fill:none}
+.hs{fill:transparent;stroke:none}
+.hs.line{fill:none;stroke:transparent;stroke-linecap:round}
+.fig.pick .hs{cursor:pointer}
+.fig.pick .hs:hover{fill:rgba(45,127,184,.12)}
+.fig.pick .hs.line:hover{fill:none;stroke:rgba(45,127,184,.25)}
+.hs.sel:not(.line){fill:rgba(45,127,184,.30);stroke:#2D7FB8;stroke-width:2}
+.hs.line.sel{stroke:rgba(45,127,184,.6)}
+.hs.ok:not(.line){fill:rgba(47,143,74,.32);stroke:#2F8F4A;stroke-width:2.5}
+.hs.line.ok{stroke:rgba(47,143,74,.65)}
+.hs.bad:not(.line){fill:rgba(194,67,58,.30);stroke:#C2433A;stroke-width:2}
+.hs.line.bad{stroke:rgba(194,67,58,.6)}
+
+.opts{display:grid;gap:10px}
+.opt{text-align:left;background:var(--surface);border:2px solid var(--line);border-bottom-width:4px;border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.opt:hover{border-color:var(--sel)}
+.opt.sel{border-color:var(--sel);background:var(--sel-soft)}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft)}
+.opt.bad{border-color:var(--bad);background:var(--bad-soft)}
+.opt[disabled]{cursor:default}
+
+.typed{width:100%;font:inherit;font-size:1.1rem;padding:14px;border-radius:12px;border:2px solid var(--line);background:var(--surface);color:var(--ink)}
+.typed:focus{border-color:var(--sel);outline:none}
+.hint{font-size:.85rem;color:var(--muted);margin-top:8px}
+
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.match .col{display:grid;gap:10px;align-content:start}
+.match .opt{font-size:.92rem;padding:10px 12px}
+.match .opt.matched{border-color:var(--ok);background:var(--ok-soft);opacity:.65;cursor:default}
+.match .opt.flash{border-color:var(--bad);background:var(--bad-soft)}
+
+.slots{display:grid;gap:6px;margin-bottom:14px;min-height:48px;border:2px dashed var(--line);border-radius:12px;padding:8px}
+.slots:empty::before{content:"Tap the layers in order";color:var(--muted);font-size:.9rem;padding:6px}
+.chip{display:flex;gap:8px;align-items:center;text-align:left;background:var(--surface);border:2px solid var(--line);border-bottom-width:3px;border-radius:10px;padding:8px 10px;cursor:pointer;font-size:.92rem;width:100%}
+.chip .n{flex:none;width:22px;height:22px;border-radius:50%;background:var(--scrub-soft);color:var(--scrub);display:grid;place-items:center;font-size:.75rem;font-weight:700}
+.chip.ok{border-color:var(--ok);background:var(--ok-soft)}
+.chip.bad{border-color:var(--bad);background:var(--bad-soft)}
+.bank{display:grid;gap:6px}
+.sw{flex:none;width:14px;height:14px;border-radius:3px;border:1px solid rgba(0,0,0,.2)}
+
+/* check / feedback bar */
+.check{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);z-index:6}
+.check .in{max-width:560px;margin:0 auto;padding:14px 18px 18px}
+.check.ok{background:var(--ok-soft);border-top-color:var(--ok)}
+.check.bad{background:var(--bad-soft);border-top-color:var(--bad)}
+.fbt{font-weight:800;font-size:1.15rem;margin-bottom:4px}
+.check.ok .fbt{color:var(--ok)}
+.check.bad .fbt{color:var(--bad)}
+.fbx{font-size:.93rem;margin-bottom:12px;max-height:34vh;overflow:auto}
+.fbx ol{margin:6px 0;padding-left:20px}
+.check.ok .btn{background:var(--ok);color:#fff}
+.check.bad .btn{background:var(--bad);color:#fff}
+
+/* complete */
+.done-screen{text-align:center;padding:40px 0}
+.done-screen h1{font-family:var(--serif);font-size:2rem;margin-bottom:8px}
+.done-stats{display:flex;gap:12px;justify-content:center;margin:22px 0}
+.ds{border:2px solid var(--line);border-radius:12px;padding:10px 18px;min-width:120px;background:var(--surface)}
+.ds b{display:block;font-size:1.5rem}
+.ds span{font-size:.85rem;color:var(--muted)}
+
+/* atlas */
+.atlas h1{font-family:var(--serif);font-size:1.5rem;margin:6px 0 4px}
+.atlas .sub{color:var(--muted);margin:0 0 18px}
+.info{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:-8px 0 22px;font-size:.92rem}
+.info h3{font-size:1.05rem;margin-bottom:6px}
+.info dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}
+.info dt{color:var(--muted)}
+.info dd{margin:0}
+
+.fig.photo img{display:block;width:100%;height:auto;border-radius:4px;background:#fff}
+.imgmissing{border:2px dashed var(--plate-line);border-radius:6px;padding:28px 14px;text-align:center;color:#6B675E;font-size:.9rem}
+
+/* home modules */
+.module{margin:4px 0 26px}
+.module h2{font-size:1.25rem;margin-bottom:10px}
+.module h2 .la{font-family:var(--serif)}
+.module h2 .en{font-size:.9rem;color:var(--muted);font-weight:500;margin-left:6px}
+.ucard{display:block;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px 10px;margin-bottom:10px;cursor:pointer}
+.ucard:hover{border-color:var(--scrub)}
+.ucard .ut{display:block;font-size:1.15rem;font-weight:600}
+.ucard .us{display:block;color:var(--muted);font-size:.9rem;margin-bottom:8px}
+.ucard .um{display:block;color:var(--muted);font-size:.82rem;margin-top:6px}
+.banner.sm{height:30px}
+.planned{list-style:none;margin:0;padding:0;border-left:2px dashed var(--line)}
+.planned li{display:flex;justify-content:space-between;gap:12px;padding:6px 0 6px 12px;font-size:.92rem;color:var(--muted)}
+
+/* explore */
+.xcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+.xt{font-weight:700;font-size:1.05rem;margin-bottom:4px}
+.xcard p{margin:0 0 12px}
+.xnav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.xnav .btn{padding:9px 16px;font-size:.92rem}
+.xdots{display:flex;gap:6px}
+.xdots i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.xdots i.on{background:var(--scrub)}
+
+/* sort */
+.buckets{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:14px}
+.bucket{border:2px dashed var(--line);border-radius:12px;padding:8px;min-height:70px;cursor:pointer;background:var(--surface);display:grid;gap:5px;align-content:start}
+.bucket.armed{border-color:var(--sel);background:var(--sel-soft)}
+.bh{display:flex;align-items:center;gap:6px;font-weight:700;font-size:.9rem}
+.bucket .chip{font-size:.84rem;padding:6px 8px}
+.chip.sel{border-color:var(--sel);background:var(--sel-soft)}
+
+/* settings sheet */
+.sheet-bg{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:10;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--surface);width:100%;max-width:560px;border-radius:16px 16px 0 0;padding:20px 20px 26px}
+.sheet h2{font-size:1.15rem;margin-bottom:14px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 14px}
+.seg button{border:2px solid var(--line);background:var(--bg);border-radius:10px;padding:9px;cursor:pointer;font-size:.9rem}
+.seg button.on{border-color:var(--scrub);background:var(--scrub-soft)}
+.toggle{width:46px;height:28px;border-radius:99px;border:0;background:var(--line);position:relative;cursor:pointer;flex:none}
+.toggle::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:left .2s}
+.toggle.on{background:var(--scrub)}
+.toggle.on::after{left:21px}
+.small{font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body class="lang-la">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="pExt" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="7" height="7" fill="#E07B62"/><line x1="0" y1="0" x2="0" y2="7" stroke="#B8543E" stroke-width="1.6"/></pattern>
+    <pattern id="pInt" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)"><rect width="7" height="7" fill="#EBA352"/><line x1="0" y1="0" x2="0" y2="7" stroke="#C27E2E" stroke-width="1.6"/></pattern>
+    <pattern id="pTr" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(90)"><rect width="7" height="7" fill="#9A7CC4"/><line x1="0" y1="0" x2="0" y2="7" stroke="#77599F" stroke-width="1.6"/></pattern>
+    <pattern id="pRect" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#C4554D"/><line x1="0" y1="0" x2="0" y2="7" stroke="#9C3D37" stroke-width="1.6"/></pattern>
+    <pattern id="pFat" width="14" height="12" patternUnits="userSpaceOnUse"><rect width="14" height="12" fill="#F2D57A"/><circle cx="4" cy="4" r="3.3" fill="#F8E7A9" stroke="#DDBD58" stroke-width=".7"/><circle cx="11" cy="9.5" r="3.3" fill="#F8E7A9" stroke="#DDBD58" stroke-width=".7"/></pattern>
+    <pattern id="pFat2" width="12" height="10" patternUnits="userSpaceOnUse"><rect width="12" height="10" fill="#F5E2A0"/><circle cx="3.5" cy="3.5" r="2.6" fill="#FBF0C9" stroke="#E2C873" stroke-width=".6"/><circle cx="9.5" cy="8" r="2.6" fill="#FBF0C9" stroke="#E2C873" stroke-width=".6"/></pattern>
+  </defs>
+</svg>
+<div class="app" id="app"></div>
+<div id="overlay"></div>
+
+<script>
+const DATA = __DATA__;
+const UNITS = DATA.units;
+const UNIT = Object.fromEntries(UNITS.map(u => [u.meta.unit_id, u]));
+const S = {}; UNITS.forEach(u => u.structures.forEach(s => S[s.id] = s));
+const Q = UNITS.flatMap(u => u.questions.map(q => Object.assign(q, { unit: u.meta.unit_id })));
+const LESSONS = UNITS.flatMap(u => u.lessons.map(l => Object.assign(l, { unit: u.meta.unit_id })));
+const TIERS = {
+  1: ['Foundations', 'Bones, muscles, nerves and vessels'],
+  2: ['Relations', 'Origins, insertions, innervation and action'],
+  3: ['Topography', 'Layers, sheaths and the view from inside'],
+  4: ['Development', 'How it forms, and what goes wrong'],
+  5: ['Pathology', 'Lesions, signs and what they look like'],
+  6: ['Surgical', 'Incisions and structures at risk']
+};
+const CATCOL = { ecto: '#6FA8DC', meso: '#E06666', endo: '#F6C26B', tube: '#3D78B8', crest: '#5BB36A', surface: '#6FA8DC', noto: '#B04A8F' };
+const store = window.storage ? window.storage : (() => {
+  try {
+    const ls = window.localStorage; ls.setItem('__t', '1'); ls.removeItem('__t');
+    return {
+      get: async k => { const v = ls.getItem(k); if (v === null) throw new Error('missing'); return { key: k, value: v }; },
+      set: async (k, v) => { ls.setItem(k, v); return { key: k, value: v }; }
+    };
+  } catch (e) { return null; }
+})();
+const KEY = 'stratum-progress-v1';
+
+let settings = { lang: 'la-en', unlockAll: false };
+let progress = { xp: 0, completed: {}, srs: null, streak: { count: 0, last: null } };
+let canSave = true, storageNote = '';
+let view = 'home', session = null, atlasSel = {}, curUnit = null;
+
+/* ---------- storage ---------- */
+async function load() {
+  if (!store) { canSave = false; return; }
+  try {
+    const r = await store.get(KEY, false);
+    const v = JSON.parse(r.value);
+    Object.assign(progress, v.progress || {});
+    Object.assign(settings, v.settings || {});
+  } catch (e) {
+    if (e && e.code === 'read_failed') {
+      canSave = false;
+      storageNote = 'Saved progress could not be loaded. This session will not be saved, so your earlier progress stays intact.';
+    }
+  }
+}
+async function save() {
+  if (!canSave) return;
+  try {
+    const r = await store.set(KEY, JSON.stringify({ progress, settings }), false);
+    if (!r) console.error('Storage operation failed');
+  } catch (e) { console.error('Storage error:', e); }
+}
+
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const latinFirst = () => settings.lang === 'la-en' || settings.lang === 'la';
+
+function primaryName(id, short) {
+  const s = S[id];
+  const la = (short && s.short_la) || s.name_la, en = (short && s.short_en) || s.name_en;
+  return latinFirst() ? la : en;
+}
+function termHTML(id, short) {
+  const s = S[id];
+  if (!s) return esc(id);
+  const la = esc((short && s.short_la) || s.name_la), en = esc((short && s.short_en) || s.name_en);
+  if (s.name_la === s.name_en) return `<span class="term"><span class="la">${la}</span></span>`;
+  switch (settings.lang) {
+    case 'la': return `<span class="term"><span class="la">${la}</span></span>`;
+    case 'en': return `<span class="term">${en}</span>`;
+    case 'en-la': return `<span class="term">${en} <span class="la2">(${la})</span></span>`;
+    default: return `<span class="term"><span class="la">${la}</span> <span class="en">(${en})</span></span>`;
+  }
+}
+const fill = (t, short) => esc(t).replace(/\{\{s:([a-z0-9_]+)\}\}/g, (m, id) => termHTML(id, short));
+const plain = t => t.replace(/\{\{s:([a-z0-9_]+)\}\}/g, (m, id) => primaryName(id));
+
+function norm(s) {
+  s = s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['’`]/g, '').replace(/[^a-z0-9 ]+/g, ' ');
+  s = ' ' + s.replace(/\s+/g, ' ').trim() + ' ';
+  const ab = { ' m ': ' musculus ', ' mm ': ' musculi ', ' n ': ' nervus ', ' nn ': ' nervi ', ' a ': ' arteria ', ' aa ': ' arteriae ', ' v ': ' vena ', ' lig ': ' ligamentum ' };
+  for (const k in ab) while (s.includes(k)) s = s.replace(k, ab[k]);
+  return s.trim();
+}
+function lev(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length];
+}
+function today(off = 0) {
+  const d = new Date(); d.setDate(d.getDate() + off);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
+/* ---------- spaced repetition ----------
+   Every fact a question tests (its "tests" list) is scheduled separately, Leitner-style.
+   A correct first answer moves the fact up a box and pushes its next review further out;
+   a wrong answer sends it back to box 1, due tomorrow. The daily review picks questions
+   that cover the facts due today, preferring a different question than last time. */
+const INTERVALS = [0, 1, 3, 7, 16, 35, 80, 180];
+const GRADED = Q.filter(q => q.type !== 'explore' && q.tests && q.tests.length);
+const KEYQ = {};
+GRADED.forEach(q => q.tests.forEach(k => (KEYQ[k] = KEYQ[k] || []).push(q)));
+function srsUpdate(q, ok, first) {
+  const t = today();
+  for (const k of q.tests || []) {
+    const e = progress.srs[k] || { box: 0 };
+    if (!ok) e.box = 1;
+    else if (first && e.seen !== t) e.box = Math.min(e.box + 1, INTERVALS.length - 1);
+    else e.box = Math.max(e.box, 1);
+    e.due = today(INTERVALS[e.box]); e.seen = t; e.last = q.id;
+    progress.srs[k] = e;
+  }
+}
+const dueKeys = (day = today()) => Object.keys(progress.srs).filter(k => KEYQ[k] && progress.srs[k].due <= day);
+const learnedKeys = () => Object.keys(progress.srs).filter(k => KEYQ[k]);
+function buildReview(limit = 20) {
+  const due = new Set(dueKeys()), picked = [], covered = new Set();
+  for (const k of shuffle([...due])) {
+    if (covered.has(k) || picked.length >= limit) continue;
+    const opts = KEYQ[k].filter(q => !picked.includes(q));
+    const fresh = opts.filter(q => q.id !== progress.srs[k].last);
+    const pool = fresh.length ? fresh : opts;
+    if (!pool.length) continue;
+    const best = shuffle(pool).sort((a, b) => b.tests.filter(x => due.has(x)).length - a.tests.filter(x => due.has(x)).length)[0];
+    picked.push(best); best.tests.forEach(x => covered.add(x));
+  }
+  return shuffle(picked);
+}
+
+/* ---------- icons ---------- */
+const IC = {
+  flame: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c1.2 4-3.2 5.8-3.2 10.2a5.2 5.2 0 0 0 10.4 0c0-3-1.7-4.9-2.9-6.6-.2 1.9-1.1 3-2.2 3.2.3-2.8-.2-4.9-2.1-6.8z"/></svg>',
+  bolt: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 2 4 14h6.5L9.5 22 20 9.5h-6.6z"/></svg>',
+  gear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  lock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
+  back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
+  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  scalpel: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 21l8.5-8.5"/><path d="M11.5 12.5C14 7 17 4.5 21 3c-1.3 4-4 7.2-9.5 9.5z" fill="currentColor"/></svg>',
+  learn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 5h16M4 10h16M4 15h10M4 20h6"/></svg>',
+  atlas: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 5.5l6-2 6 2 6-2v15l-6 2-6-2-6 2z"/><path d="M9 3.5v15M15 5.5v15"/></svg>'
+};
+
+/* ---------- layer styles ---------- */
+const LAYER = {
+  cutis: { fill: '#E8B596', stroke: '#C48A6A', h: 14 },
+  panniculus_adiposus: { fill: 'url(#pFat)', h: 30 },
+  stratum_membranosum: { fill: '#D8C4A0', stroke: '#B39E78', h: 7 },
+  m_obliquus_externus: { fill: 'url(#pExt)', h: 26 },
+  apo_externus: { fill: '#F6E6DE', stroke: '#E07B62', h: 8, label: { la: 'Aponeurosis m. obliqui externi', en: 'External oblique aponeurosis' }, sw: '#F0C9B9' },
+  m_obliquus_internus: { fill: 'url(#pInt)', h: 24 },
+  m_transversus: { fill: 'url(#pTr)', h: 22 },
+  fascia_transversalis: { fill: '#4F8FC0', h: 7 },
+  fascia_extraperitonealis: { fill: 'url(#pFat2)', h: 16 },
+  peritoneum_parietale: { fill: '#2A9D8F', h: 7 },
+  linea_alba: { fill: '#F8F5EE', stroke: '#B5AE9F', h: 14 },
+  rectus_sheath_anterior: { fill: '#F6E6DE', stroke: '#C98A7A', h: 8, label: { la: 'Lamina anterior vaginae m. recti', en: 'Anterior rectus sheath' }, sw: '#F0C9B9' },
+  m_rectus_abdominis: { fill: 'url(#pRect)', h: 26 },
+  rectus_sheath_posterior: { fill: '#F3ECF8', stroke: '#9A7CC4', h: 8, label: { la: 'Lamina posterior vaginae m. recti', en: 'Posterior rectus sheath' }, sw: '#E4D7F0' }
+};
+const SWATCH = { 'url(#pFat)': '#F2D57A', 'url(#pFat2)': '#F5E2A0', 'url(#pExt)': '#E07B62', 'url(#pInt)': '#EBA352', 'url(#pTr)': '#9A7CC4', 'url(#pRect)': '#C4554D' };
+const swatch = id => LAYER[id].sw || SWATCH[LAYER[id].fill] || LAYER[id].fill;
+function layerName(id) { const L = LAYER[id]; if (L && L.label) return latinFirst() ? L.label.la : L.label.en; return primaryName(id, true); }
+const cavityName = () => latinFirst() ? 'Cavitas peritonealis' : 'Peritoneal cavity';
+
+/* ---------- figures ---------- */
+const lbl = (id, px, py, ly, tx = 306) =>
+  `<g class="lbl"><path class="ldr" d="M${px} ${py} L${tx - 6} ${ly} L${tx - 2} ${ly}"/><text class="flbl nm" x="${tx}" y="${ly + 3.5}" data-name="${id}"></text></g>`;
+
+function stackSVG(ids, { complete = false, marks = null } = {}) {
+  const x0 = 10, x1 = 210; let y = 8; const parts = [], centers = [];
+  ids.forEach(id => {
+    const L = LAYER[id];
+    parts.push(`<rect x="${x0}" y="${y}" width="${x1 - x0}" height="${L.h}" fill="${L.fill}" ${L.stroke ? `stroke="${L.stroke}" stroke-width="1"` : ''}/>`);
+    centers.push(y + L.h / 2); y += L.h;
+  });
+  if (complete) {
+    parts.push(`<rect x="${x0}" y="${y}" width="${x1 - x0}" height="30" fill="#EEF3F1"/><text class="flbl cav" x="${(x0 + x1) / 2}" y="${y + 19}" text-anchor="middle">${esc(cavityName())}</text>`);
+    y += 30;
+  }
+  if (!ids.length) parts.push(`<rect x="${x0}" y="8" width="${x1 - x0}" height="60" fill="none" stroke="#C9C4B8" stroke-dasharray="5 4"/><text class="flbl" x="${(x0 + x1) / 2}" y="42" text-anchor="middle">Skin surface</text>`), y = 70;
+  let prev = -1e9; const labels = [];
+  ids.forEach((id, i) => {
+    const ly = Math.max(centers[i], prev + 17); prev = ly;
+    const mk = marks ? (marks[i] ? ' ok' : ' bad') : '';
+    labels.push(`<path class="ldr" d="M${x1} ${centers[i]} L${x1 + 12} ${centers[i]} L${x1 + 22} ${ly}"/><text class="flbl nm${mk}" x="${x1 + 26}" y="${ly + 3.5}">${esc(layerName(id))}</text>`);
+  });
+  const H = Math.max(y, prev + 8) + 8;
+  return `<svg viewBox="0 0 500 ${H}" class="figsvg" role="img" aria-label="Layers placed so far">${parts.join('')}${labels.join('')}</svg>`;
+}
+
+function figLayers() {
+  const bands = [['cutis', 10, 14], ['panniculus_adiposus', 24, 36], ['stratum_membranosum', 60, 6], ['m_obliquus_externus', 66, 34], ['m_obliquus_internus', 100, 32], ['m_transversus', 132, 30], ['fascia_transversalis', 162, 7], ['fascia_extraperitonealis', 169, 24], ['peritoneum_parietale', 193, 7]];
+  let s = `<svg viewBox="0 0 500 246" class="figsvg" role="img" aria-label="Section through the lateral abdominal wall">`;
+  for (const [id, y, h] of bands) { const L = LAYER[id]; s += `<rect x="10" y="${y}" width="210" height="${h}" fill="${L.fill}" ${L.stroke ? `stroke="${L.stroke}" stroke-width="1"` : ''}/>`; }
+  s += `<rect x="10" y="200" width="210" height="38" fill="#EEF3F1"/>`;
+  s += `<circle cx="66" cy="132" r="4.5" fill="#F2CF3A" stroke="#A88A12"/><circle cx="77" cy="132" r="3.5" fill="#D24B42" stroke="#8E2A24"/><circle cx="86" cy="132" r="3.5" fill="#4A6FC4" stroke="#2B4A8E"/>`;
+  const thick = bands.filter(b => b[2] >= 10), thin = bands.filter(b => b[2] < 10);
+  for (const [id, y, h] of [...thick, ...thin]) { const p = h < 10 ? 5 : 0; s += `<rect class="hs" data-target="${id}" x="10" y="${y - p}" width="210" height="${h + 2 * p}"/>`; }
+  let prev = -1e9;
+  for (const [id, y, h] of bands) {
+    const c = y + h / 2, ly = Math.max(c, prev + 17); prev = ly;
+    s += `<g class="lbl"><path class="ldr" d="M220 ${c} L232 ${c} L242 ${ly}"/><text class="flbl nm" x="246" y="${ly + 3.5}" data-name="${id}"></text></g>`;
+  }
+  s += `<g class="lbl"><text class="flbl cav" x="115" y="223" text-anchor="middle" data-fixed="cavity"></text></g>`;
+  return s + `</svg>`;
+}
+
+function figSection(below) {
+  const cy = below ? 115 : 110, ry = below ? 27 : 29;
+  let s = `<svg viewBox="0 0 400 226" class="figsvg" role="img" aria-label="Transverse section of the anterior abdominal wall">`;
+  s += `<rect x="0" y="10" width="400" height="10" fill="#E8B596" stroke="#C48A6A" stroke-width=".8"/><rect x="0" y="20" width="400" height="40" fill="url(#pFat)"/>`;
+  s += `<rect x="228" y="64" width="172" height="18" fill="url(#pExt)"/><rect x="228" y="86" width="172" height="18" fill="url(#pInt)"/><rect x="228" y="108" width="172" height="18" fill="url(#pTr)"/>`;
+  s += `<ellipse cx="118" cy="${cy}" rx="80" ry="${ry}" fill="url(#pRect)" stroke="#9C3D37"/>`;
+  s += `<rect x="22" y="66" width="9" height="90" fill="#F8F5EE" stroke="#B5AE9F"/>`;
+  const P = (d, c, w = 3) => `<path d="${d}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
+  s += P('M228 73 L212 73 C205 73 203 70 196 70 L31 70', '#E07B62');
+  s += P('M228 95 L214 95 C204 95 206 75 194 75 L31 75', '#EBA352');
+  let ft, pe;
+  if (below) {
+    s += P('M228 117 L214 117 C202 117 206 80 192 80 L31 80', '#9A7CC4');
+    ft = 'M400 132 L216 132 C209 132 210 149 194 149 L22 149';
+    pe = 'M400 140 L218 140 C211 140 212 158 194 158 L10 158';
+  } else {
+    s += P('M214 95 C204 95 206 145 194 145 L31 145', '#EBA352');
+    s += P('M228 117 L214 117 C206 117 208 150 194 150 L31 150', '#9A7CC4');
+    ft = 'M400 132 L216 132 C209 132 210 158 194 158 L22 158';
+    pe = 'M400 140 L218 140 C211 140 212 167 194 167 L10 167';
+  }
+  s += P(ft, '#4F8FC0', 2.5) + P(pe, '#2A9D8F', 2.5);
+  // hotspots
+  s += `<rect class="hs" data-target="m_obliquus_externus" x="228" y="64" width="172" height="18"/><rect class="hs" data-target="m_obliquus_internus" x="228" y="86" width="172" height="18"/><rect class="hs" data-target="m_transversus" x="228" y="108" width="172" height="18"/>`;
+  s += `<ellipse class="hs" data-target="m_rectus_abdominis" cx="118" cy="${cy}" rx="78" ry="${ry - 2}"/>`;
+  s += `<rect class="hs" data-target="linea_alba" x="18" y="66" width="17" height="80"/>`;
+  s += `<path class="hs line" data-target="fascia_transversalis" d="${ft}" stroke-width="8"/><path class="hs line" data-target="peritoneum_parietale" d="${pe}" stroke-width="8"/>`;
+  // labels
+  s += `<g class="lbl"><text class="flbl nm sm" x="392" y="77" text-anchor="end" data-name="m_obliquus_externus"></text><text class="flbl nm sm" x="392" y="99" text-anchor="end" data-name="m_obliquus_internus"></text><text class="flbl nm sm" x="392" y="121" text-anchor="end" data-name="m_transversus"></text>`;
+  s += `<text class="flbl nm" x="118" y="${cy + 4}" text-anchor="middle" data-name="m_rectus_abdominis"></text>`;
+  const fty = below ? 149 : 158, pey = below ? 158 : 167;
+  s += `<path class="ldr" d="M26 156 L26 196"/><text class="flbl nm" x="10" y="208" data-name="linea_alba"></text>`;
+  s += `<path class="ldr" d="M140 ${fty} L140 196"/><text class="flbl nm" x="112" y="208" data-name="fascia_transversalis"></text>`;
+  s += `<path class="ldr" d="M320 141 L320 196"/><text class="flbl nm" x="262" y="208" data-name="peritoneum_parietale"></text></g>`;
+  return s + `</svg>`;
+}
+
+function figInner() {
+  const fold = d => `<path d="${d}" stroke="#C99A8C" stroke-width="10" fill="none" stroke-linecap="round"/><path d="${d}" stroke="#FAE9E2" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+  const med = 'M150 43 L150 268', mdL = 'M146 44 C125 110 105 190 90 300', mdR = 'M154 44 C175 110 195 190 210 300';
+  const ltL = 'M68 268 C78 220 95 160 114 95', ltR = 'M232 268 C222 220 205 160 186 95';
+  const lgL = 'M5 238 L105 300', lgR = 'M295 238 L195 300';
+  let s = `<svg viewBox="0 0 520 310" class="figsvg" role="img" aria-label="Internal view of the lower anterior abdominal wall">`;
+  s += `<rect x="0" y="0" width="300" height="310" rx="12" fill="#F1D7CC"/>`;
+  for (const d of [lgL, lgR]) s += `<path d="${d}" stroke="#BFA58C" stroke-width="6" stroke-linecap="round"/><path d="${d}" stroke="#EADCC6" stroke-width="3.5" stroke-linecap="round"/>`;
+  s += `<polygon points="108,125 67,277 108,300" fill="rgba(255,255,255,.3)" stroke="#8A6A60" stroke-dasharray="4 3"/><polygon points="192,125 233,277 192,300" fill="rgba(255,255,255,.3)" stroke="#8A6A60" stroke-dasharray="4 3"/>`;
+  s += `<ellipse cx="150" cy="312" rx="56" ry="40" fill="#E4BBAE" stroke="#C99586"/>`;
+  s += fold(med) + fold(mdL) + fold(mdR) + fold(ltL) + fold(ltR);
+  for (const d of [ltL, ltR]) s += `<path d="${d}" stroke="#C2433A" stroke-width="1.6" fill="none" transform="translate(-1.5 0)"/><path d="${d}" stroke="#4A6FC4" stroke-width="1.6" fill="none" transform="translate(1.5 0)"/>`;
+  s += `<ellipse cx="52" cy="262" rx="10" ry="7" fill="#7A4A43"/><ellipse cx="248" cy="262" rx="10" ry="7" fill="#7A4A43"/>`;
+  s += `<circle cx="150" cy="36" r="8" fill="#D9A99B" stroke="#B88275"/>`;
+  // hotspots: regions first, then lines, then small targets
+  s += `<polygon class="hs" data-target="trigonum_inguinale" points="108,125 67,277 108,300"/><polygon class="hs" data-target="trigonum_inguinale" points="192,125 233,277 192,300"/>`;
+  s += `<ellipse class="hs" data-target="vesica_urinaria" cx="150" cy="312" rx="56" ry="40"/>`;
+  for (const d of [lgL, lgR]) s += `<path class="hs line" data-target="ligamentum_inguinale" d="${d}" stroke-width="12"/>`;
+  s += `<path class="hs line" data-target="plica_umbilicalis_mediana" d="${med}" stroke-width="14"/>`;
+  for (const d of [mdL, mdR]) s += `<path class="hs line" data-target="plica_umbilicalis_medialis" d="${d}" stroke-width="14"/>`;
+  for (const d of [ltL, ltR]) s += `<path class="hs line" data-target="plica_umbilicalis_lateralis" d="${d}" stroke-width="14"/>`;
+  s += `<ellipse class="hs" data-target="anulus_inguinalis_profundus" cx="52" cy="262" rx="14" ry="11"/><ellipse class="hs" data-target="anulus_inguinalis_profundus" cx="248" cy="262" rx="14" ry="11"/>`;
+  s += `<circle class="hs" data-target="umbilicus" cx="150" cy="36" r="12"/>`;
+  s += lbl('umbilicus', 158, 36, 30) + lbl('plica_umbilicalis_lateralis', 203, 150, 70) + lbl('plica_umbilicalis_mediana', 152, 110, 110) +
+       lbl('plica_umbilicalis_medialis', 190, 180, 150) + lbl('trigonum_inguinale', 206, 234, 190) + lbl('anulus_inguinalis_profundus', 258, 262, 230) +
+       lbl('ligamentum_inguinale', 230, 278, 255) + lbl('vesica_urinaria', 172, 290, 282);
+  return s + `</svg>`;
+}
+
+function figSurface() {
+  const bone = d => `<path d="${d}" stroke="#B8A88A" stroke-width="7" fill="none" stroke-linecap="round"/><path d="${d}" stroke="#EFE6D3" stroke-width="4.5" fill="none" stroke-linecap="round"/>`;
+  const csL = 'M146 66 C120 90 95 120 78 150', csR = 'M154 66 C180 90 205 120 222 150';
+  const crL = 'M60 245 Q66 220 90 258', crR = 'M240 245 Q234 220 210 258';
+  const lsL = 'M104 108 C86 170 90 260 128 342', lsR = 'M196 108 C214 170 210 260 172 342';
+  const igL = 'M90 258 L126 342', igR = 'M210 258 L174 342';
+  const itR = ['M153 122 Q176 118 199 124', 'M153 162 Q178 158 206 164', 'M153 205 Q178 201 208 207'];
+  const itL = ['M147 122 Q124 118 101 124', 'M147 162 Q122 158 94 164', 'M147 205 Q122 201 92 207'];
+  let s = `<svg viewBox="0 0 520 400" class="figsvg" role="img" aria-label="Anterior view of the abdominal wall">`;
+  s += `<path d="M70 20 C60 80 58 140 66 190 C72 225 58 250 52 280 C46 310 60 350 80 392 L220 392 C240 350 254 310 248 280 C242 250 228 225 234 190 C242 140 240 80 230 20 Z" fill="#F3D3BD" stroke="#C99B80" stroke-width="1.5"/>`;
+  s += `<path d="M150 392 L150 372" stroke="#C99B80" stroke-width="1.5"/>`;
+  s += `<path d="M148 66 L122 86 L104 108 C86 170 90 260 128 342 L146 346 Z" fill="rgba(196,85,77,.28)" stroke="rgba(156,61,55,.5)"/><path d="M152 66 L178 86 L196 108 C214 170 210 260 172 342 L154 346 Z" fill="rgba(196,85,77,.28)" stroke="rgba(156,61,55,.5)"/>`;
+  for (const d of [...itL, ...itR]) s += `<path d="${d}" stroke="#F6E9DF" stroke-width="3" fill="none"/>`;
+  s += `<path d="M150 82 L150 344" stroke="#FAF6EF" stroke-width="3.5"/>`;
+  s += bone(csL) + bone(csR) + bone(crL) + bone(crR);
+  s += `<path d="${igL}" stroke="#D8CDB8" stroke-width="3"/><path d="${igR}" stroke="#D8CDB8" stroke-width="3"/>`;
+  s += `<rect x="145" y="60" width="10" height="22" rx="5" fill="#EFE6D3" stroke="#B8A88A"/>`;
+  s += `<rect x="146" y="340" width="8" height="18" rx="2" fill="#EFE6D3" stroke="#B8A88A"/>`;
+  s += `<path d="M130 345 L146 347 M154 347 L170 345" stroke="#B8A88A" stroke-width="4" stroke-linecap="round"/>`;
+  s += `<circle cx="126" cy="342" r="4.5" fill="#EFE6D3" stroke="#9E8E70"/><circle cx="174" cy="342" r="4.5" fill="#EFE6D3" stroke="#9E8E70"/>`;
+  s += `<circle cx="90" cy="258" r="5" fill="#EFE6D3" stroke="#9E8E70"/><circle cx="210" cy="258" r="5" fill="#EFE6D3" stroke="#9E8E70"/>`;
+  s += `<ellipse cx="150" cy="215" rx="5" ry="6" fill="#C99B80"/>`;
+  // hotspots
+  s += `<path class="hs" data-target="m_rectus_abdominis" d="M148 66 L122 86 L104 108 C86 170 90 260 128 342 L146 346 Z"/><path class="hs" data-target="m_rectus_abdominis" d="M152 66 L178 86 L196 108 C214 170 210 260 172 342 L154 346 Z"/>`;
+  for (const d of [lsL, lsR]) s += `<path class="hs line" data-target="linea_semilunaris" d="${d}" stroke-width="12"/>`;
+  for (const d of [csL, csR]) s += `<path class="hs line" data-target="arcus_costalis" d="${d}" stroke-width="13"/>`;
+  for (const d of [crL, crR]) s += `<path class="hs line" data-target="crista_iliaca" d="${d}" stroke-width="13"/>`;
+  for (const d of [igL, igR]) s += `<path class="hs line" data-target="ligamentum_inguinale" d="${d}" stroke-width="12"/>`;
+  for (const d of [...itL, ...itR]) s += `<path class="hs line" data-target="intersectiones_tendineae" d="${d}" stroke-width="11"/>`;
+  s += `<path class="hs line" data-target="linea_alba" d="M150 86 L150 336" stroke-width="10"/>`;
+  s += `<rect class="hs" data-target="processus_xiphoideus" x="139" y="56" width="22" height="30" rx="6"/>`;
+  s += `<rect class="hs" data-target="symphysis_pubica" x="141" y="338" width="18" height="24" rx="4"/>`;
+  s += `<circle class="hs" data-target="tuberculum_pubicum" cx="126" cy="342" r="9"/><circle class="hs" data-target="tuberculum_pubicum" cx="174" cy="342" r="9"/>`;
+  s += `<circle class="hs" data-target="sias" cx="90" cy="258" r="10"/><circle class="hs" data-target="sias" cx="210" cy="258" r="10"/>`;
+  s += `<circle class="hs" data-target="umbilicus" cx="150" cy="215" r="10"/>`;
+  s += lbl('processus_xiphoideus', 156, 72, 50) + lbl('arcus_costalis', 205, 127, 85) + lbl('m_rectus_abdominis', 182, 182, 120) +
+       lbl('intersectiones_tendineae', 196, 162, 145) + lbl('umbilicus', 156, 215, 170) + lbl('crista_iliaca', 235, 236, 195) +
+       lbl('linea_alba', 151, 265, 220) + lbl('linea_semilunaris', 205, 218, 245) + lbl('sias', 214, 258, 270) +
+       lbl('ligamentum_inguinale', 192, 300, 295) + lbl('tuberculum_pubicum', 179, 342, 320) + lbl('symphysis_pubica', 155, 352, 345);
+  return s + `</svg>`;
+}
+
+function figNeuro(stage = 4) {
+  const C = { ecto: '#6FA8DC', neuro: '#3D78B8', crest: '#5BB36A', noto: '#B04A8F', para: '#E06666', lat: '#EFA3A3', endo: '#F6C26B' };
+  let s = `<svg viewBox="0 0 520 230" class="figsvg" role="img" aria-label="Neurulation, stage ${stage} of 4">`;
+  s += `<rect x="0" y="0" width="320" height="230" rx="10" fill="#F3EFE8"/><text class="flbl" x="12" y="18" font-size="10" fill="#8A8577">dorsal</text><text class="flbl" x="12" y="224" font-size="10" fill="#8A8577">ventral</text>`;
+  const pcx = stage >= 3 ? [82, 238] : [95, 225], pr = stage >= 4 ? [42, 28] : [36, 22], py = stage >= 3 ? 150 : 140;
+  const ny = { 1: 126, 2: 134, 3: 165, 4: 162 }[stage];
+  const L = [];
+  // ventral layers
+  s += `<rect x="10" y="182" width="${stage >= 3 ? 34 : 48}" height="12" rx="5" fill="${C.lat}"/><rect x="${stage >= 3 ? 276 : 262}" y="182" width="${stage >= 3 ? 34 : 48}" height="12" rx="5" fill="${C.lat}"/>`;
+  s += `<rect x="10" y="204" width="300" height="10" rx="4" fill="${C.endo}"/>`;
+  for (const cx of pcx) s += `<ellipse cx="${cx}" cy="${py}" rx="${pr[0]}" ry="${pr[1]}" fill="${C.para}"/>`;
+  s += `<circle cx="160" cy="${ny}" r="11" fill="${C.noto}"/>`;
+  const dots = pts => pts.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4.3" fill="${C.crest}" stroke="#3B8A4A" stroke-width=".8"/>`).join('');
+  let ecto, neuralHS, neuralId, crestHS = '', crestPt = null, ectoPt, neuralPt;
+  if (stage === 1) {
+    s += `<rect x="10" y="84" width="300" height="10" fill="${C.ecto}"/><rect x="100" y="80" width="120" height="20" rx="6" fill="${C.neuro}"/>`;
+    ecto = `<rect class="hs" data-target="ectoderma_superficiale" x="10" y="80" width="300" height="18"/>`;
+    neuralHS = `<rect class="hs" data-target="lamina_neuralis" x="98" y="77" width="124" height="26" rx="6"/>`; neuralId = 'lamina_neuralis';
+    ectoPt = [290, 89]; neuralPt = [220, 92];
+  } else if (stage === 2) {
+    const eL = 'M10 88 L74 88 Q90 88 95 66', eR = 'M310 88 L246 88 Q230 88 225 66', pl = 'M100 62 Q160 150 220 62';
+    s += `<path d="${eL}" stroke="${C.ecto}" stroke-width="10" fill="none" stroke-linecap="round"/><path d="${eR}" stroke="${C.ecto}" stroke-width="10" fill="none" stroke-linecap="round"/>`;
+    s += `<path d="${pl}" stroke="${C.neuro}" stroke-width="16" fill="none" stroke-linecap="round"/>`;
+    s += dots([[92, 56], [100, 51], [99, 60], [228, 56], [220, 51], [221, 60]]);
+    ecto = `<path class="hs line" data-target="ectoderma_superficiale" d="${eL}" stroke-width="16"/><path class="hs line" data-target="ectoderma_superficiale" d="${eR}" stroke-width="16"/>`;
+    neuralHS = `<path class="hs line" data-target="lamina_neuralis" d="${pl}" stroke-width="20"/>`; neuralId = 'lamina_neuralis';
+    crestHS = `<ellipse class="hs" data-target="crista_neuralis" cx="97" cy="56" rx="12" ry="11"/><ellipse class="hs" data-target="crista_neuralis" cx="223" cy="56" rx="12" ry="11"/>`;
+    ectoPt = [290, 88]; neuralPt = [212, 80]; crestPt = [229, 56];
+  } else if (stage === 3) {
+    const e = 'M10 86 C90 86 130 48 160 40 C190 48 230 86 310 86';
+    s += `<path d="${e}" stroke="${C.ecto}" stroke-width="10" fill="none" stroke-linecap="round"/>`;
+    s += `<ellipse cx="160" cy="100" rx="30" ry="34" stroke="${C.neuro}" stroke-width="14" fill="none"/>`;
+    s += dots([[150, 53], [160, 50], [170, 53], [143, 58], [177, 58]]);
+    ecto = `<path class="hs line" data-target="ectoderma_superficiale" d="${e}" stroke-width="14"/>`;
+    neuralHS = `<ellipse class="hs line" data-target="tubus_neuralis" cx="160" cy="100" rx="30" ry="34" stroke-width="20"/>`; neuralId = 'tubus_neuralis';
+    crestHS = `<ellipse class="hs" data-target="crista_neuralis" cx="160" cy="54" rx="24" ry="9"/>`;
+    ectoPt = [290, 86]; neuralPt = [190, 104]; crestPt = [178, 56];
+  } else {
+    const e = 'M10 46 Q160 36 310 46';
+    s += `<path d="${e}" stroke="${C.ecto}" stroke-width="10" fill="none" stroke-linecap="round"/>`;
+    s += `<ellipse cx="160" cy="98" rx="28" ry="32" stroke="${C.neuro}" stroke-width="13" fill="none"/>`;
+    s += dots([[122, 62], [113, 72], [106, 84], [101, 97], [198, 62], [207, 72], [214, 84], [219, 97]]);
+    ecto = `<path class="hs line" data-target="ectoderma_superficiale" d="${e}" stroke-width="14"/>`;
+    neuralHS = `<ellipse class="hs line" data-target="tubus_neuralis" cx="160" cy="98" rx="28" ry="32" stroke-width="20"/>`; neuralId = 'tubus_neuralis';
+    crestHS = `<polygon class="hs" data-target="crista_neuralis" points="128,56 112,58 94,96 108,104"/><polygon class="hs" data-target="crista_neuralis" points="192,56 208,58 226,96 212,104"/>`;
+    ectoPt = [290, 45]; neuralPt = [187, 98]; crestPt = [221, 92];
+  }
+  // hotspots: big first, small last
+  s += `<rect class="hs" data-target="endoderma" x="10" y="200" width="300" height="18"/>`;
+  s += `<rect class="hs" data-target="mesoderma_laterale" x="10" y="178" width="${stage >= 3 ? 34 : 48}" height="20"/><rect class="hs" data-target="mesoderma_laterale" x="${stage >= 3 ? 276 : 262}" y="178" width="${stage >= 3 ? 34 : 48}" height="20"/>`;
+  for (const cx of pcx) s += `<ellipse class="hs" data-target="mesoderma_paraxiale" cx="${cx}" cy="${py}" rx="${pr[0]}" ry="${pr[1]}"/>`;
+  s += ecto + neuralHS + crestHS + `<circle class="hs" data-target="notochorda" cx="160" cy="${ny}" r="14"/>`;
+  // labels, spaced on the right
+  const items = [['ectoderma_superficiale', ectoPt], [neuralId, neuralPt], ['notochorda', [171, ny]], ['mesoderma_paraxiale', [pcx[1] + pr[0] - 4, py]], ['mesoderma_laterale', [306, 188]], ['endoderma', [300, 209]]];
+  if (crestPt) items.push(['crista_neuralis', crestPt]);
+  items.sort((a, b) => a[1][1] - b[1][1]);
+  let prev = 6;
+  for (const [id, [x, y]] of items) { const ly = Math.max(y, prev + 22); prev = ly; s += lbl(id, x, y, ly, 330); }
+  return s + `</svg>`;
+}
+
+function figGroin() {
+  const iev = 'M196 222 C178 175 165 110 150 30', vas = 'M205 187 C178 207 142 240 120 300', tes = 'M218 187 C236 215 248 255 255 300';
+  const eia = 'M222 300 C214 272 204 248 196 222', eiv = 'M204 300 C196 274 188 252 182 226', tract = 'M312 160 Q240 196 130 214';
+  const coop = 'M20 252 Q90 240 160 248', lfcn = 'M300 175 C292 220 288 260 292 300', cor = 'M150 236 Q132 246 120 266';
+  const hess = '95,95 160,95 178,200 130,212 95,214', doom = '210,192 125,292 252,292', pain = '222,192 312,162 312,292 258,292';
+  let s = `<svg viewBox="0 0 520 312" class="figsvg" role="img" aria-label="Laparoscopic view of the right groin">`;
+  s += `<rect x="0" y="0" width="320" height="300" rx="12" fill="#F1D7CC"/><rect x="0" y="0" width="95" height="236" fill="rgba(196,85,77,.18)"/>`;
+  s += `<path d="M10 256 Q90 246 165 254 L165 300 L10 300 Z" fill="#EFE6D3" opacity=".7"/>`;
+  s += `<path d="M95 60 L95 214" stroke="#9C3D37" stroke-dasharray="3 3" stroke-width="1"/>`;
+  s += `<polygon points="${hess}" fill="rgba(255,255,255,.3)" stroke="#8A6A60" stroke-dasharray="4 3"/>`;
+  s += `<polygon points="${doom}" fill="rgba(194,67,58,.12)" stroke="#B23A31" stroke-dasharray="4 3"/><polygon points="${pain}" fill="rgba(242,207,58,.16)" stroke="#A88A12" stroke-dasharray="4 3"/>`;
+  s += `<path d="${coop}" stroke="#BFA58C" stroke-width="10" fill="none" stroke-linecap="round"/><path d="${coop}" stroke="#EADCC6" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  s += `<path d="${tract}" stroke="#D9C9B2" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+  s += `<path d="${eiv}" stroke="#4A6FC4" stroke-width="8" fill="none"/><path d="${eia}" stroke="#D24B42" stroke-width="6" fill="none"/>`;
+  s += `<path d="${iev}" stroke="#C2433A" stroke-width="2.2" fill="none" transform="translate(-2 0)"/><path d="${iev}" stroke="#4A6FC4" stroke-width="2.2" fill="none" transform="translate(2 0)"/>`;
+  s += `<path d="${tes}" stroke="#C2433A" stroke-width="2" fill="none" transform="translate(-1.5 0)"/><path d="${tes}" stroke="#4A6FC4" stroke-width="2" fill="none" transform="translate(1.5 0)"/>`;
+  s += `<path d="${vas}" stroke="#B9AE98" stroke-width="7" fill="none"/><path d="${vas}" stroke="#F7F3EA" stroke-width="4.5" fill="none"/>`;
+  s += `<path d="${lfcn}" stroke="#E2B82C" stroke-width="3" fill="none"/><path d="${cor}" stroke="#C2433A" stroke-width="2.4" fill="none" stroke-dasharray="4 2"/>`;
+  s += `<ellipse cx="212" cy="180" rx="11" ry="8" fill="#7A4A43"/><ellipse cx="165" cy="227" rx="8" ry="5.5" fill="#8C5A52"/>`;
+  s += `<text class="flbl" x="8" y="16" font-size="10" fill="#8A8577">medial</text><text class="flbl" x="272" y="16" font-size="10" fill="#8A8577">lateral</text>`;
+  s += `<polygon class="hs" data-target="trigonum_inguinale" points="${hess}"/><polygon class="hs" data-target="trigonum_doom" points="${doom}"/><polygon class="hs" data-target="trigonum_pain" points="${pain}"/>`;
+  const line = (id, d, w = 12) => `<path class="hs line" data-target="${id}" d="${d}" stroke-width="${w}"/>`;
+  s += line('ligamentum_pectineum', coop, 14) + line('tractus_iliopubicus', tract) + line('vasa_iliaca_externa', eia, 10) + line('vasa_iliaca_externa', eiv, 10);
+  s += line('vasa_testicularia', tes) + line('ductus_deferens', vas) + line('a_epigastrica_inferior', iev) + line('n_cutaneus_femoris_lateralis', lfcn) + line('corona_mortis', cor, 10);
+  s += `<ellipse class="hs" data-target="anulus_inguinalis_profundus" cx="212" cy="180" rx="15" ry="12"/><ellipse class="hs" data-target="anulus_femoralis" cx="165" cy="227" rx="11" ry="9"/>`;
+  const items = [['a_epigastrica_inferior', [160, 90]], ['trigonum_inguinale', [125, 150]], ['tractus_iliopubicus', [282, 172]], ['anulus_inguinalis_profundus', [223, 180]],
+    ['anulus_femoralis', [172, 228]], ['n_cutaneus_femoris_lateralis', [296, 215]], ['trigonum_pain', [290, 250]], ['vasa_testicularia', [244, 255]],
+    ['vasa_iliaca_externa', [210, 262]], ['ductus_deferens', [150, 254]], ['ligamentum_pectineum', [80, 246]], ['corona_mortis', [128, 254]], ['trigonum_doom', [185, 282]]];
+  items.sort((a, b) => a[1][1] - b[1][1]);
+  let prev = 4;
+  for (const [id, [x, y]] of items) { const ly = Math.max(y - 70, prev + 19); prev = ly; s += lbl(id, x, y, ly, 330); }
+  return s + `</svg>`;
+}
+
+const FIGS = {
+  img_aw_surface: [figSurface, 'Anterior abdominal wall, bony and surface landmarks'],
+  img_aw_layers: [figLayers, 'Section through the lateral abdominal wall'],
+  img_aw_section_above: [() => figSection(false), 'Transverse section above the arcuate line (aponeuroses drawn in the colour of their muscle)'],
+  img_aw_section_below: [() => figSection(true), 'Transverse section below the arcuate line'],
+  img_aw_inner: [figInner, 'Lower anterior wall seen from inside, as in laparoscopy'],
+  img_neurulation: [figNeuro, 'Transverse section through the embryo during neurulation'],
+  img_ing_groin: [figGroin, 'Right groin seen laparoscopically, peritoneum removed']
+};
+const ASSET = Object.fromEntries((DATA.assets || []).map(a => [a.id, a]));
+function imgMissing(el) {
+  const d = document.createElement('div'); d.className = 'imgmissing';
+  d.textContent = 'This plate is downloaded automatically when the project is built on GitHub.';
+  el.replaceWith(d);
+}
+function figHTML(id, cls = '', fid = '', stage = null) {
+  const f = FIGS[id];
+  if (!f) {
+    const a = ASSET[id]; if (!a || a.kind === 'schematic_svg') return '';
+    const credit = [a.author, a.license && a.license.split(' (')[0]].filter(Boolean).join('. ');
+    return `<div class="fig photo" id="${fid}"><img src="${esc(a.file)}" alt="${esc(a.caption || '')}" loading="lazy" onerror="imgMissing(this)"><div class="figcap">${esc(a.caption || '')}. ${esc(credit)}.</div></div>`;
+  }
+  const cap = stage ? `${f[1]}, stage ${stage} of 4` : f[1];
+  return `<div class="fig ${cls}" id="${fid}">${f[0](stage || undefined)}<div class="figcap">${esc(cap)}. Schematic, not to scale.</div></div>`;
+}
+function applyLabels(root = document) {
+  root.querySelectorAll('[data-name]').forEach(t => t.textContent = primaryName(t.dataset.name, true));
+  root.querySelectorAll('[data-fixed="cavity"]').forEach(t => t.textContent = cavityName());
+}
+
+/* ---------- home ---------- */
+const lessonQs = id => Q.filter(q => q.lesson === id);
+const unitLessons = uid => LESSONS.filter(l => l.unit === uid);
+function unlocked(l) {
+  const ls = unitLessons(l.unit), i = ls.indexOf(l);
+  return settings.unlockAll || i === 0 || progress.completed[ls[i - 1].id] !== undefined;
+}
+const unitDone = uid => unitLessons(uid).filter(l => progress.completed[l.id] !== undefined).length;
+
+function bannerSVG(u, small = false) {
+  const m = u.meta, W = 520;
+  const fills = m.banner ? m.banner.map(b => LAYER[b].fill) : m.banner_colors;
+  const hs = m.banner ? [6, 16, 4, 14, 13, 12, 4, 9, 4] : fills.map(() => 82 / fills.length);
+  let y = 0, s = '';
+  fills.forEach((f, i) => { s += `<rect x="0" y="${y}" width="${W}" height="${hs[i] + .5}" fill="${f}"/>`; y += hs[i]; });
+  const H = y, done = unitDone(m.unit_id), total = unitLessons(m.unit_id).length, frac = done / total, depth = frac * H;
+  if (done > 0) {
+    const w = 10 + 26 * frac;
+    s += `<path d="M${W / 2 - w} -1 L${W / 2 + w} -1 L${W / 2 + 3} ${depth} L${W / 2 - 3} ${depth} Z" style="fill:var(--bg)"/>`;
+    s += `<path d="M${W / 2 - w} 0 L${W / 2 - 3} ${depth} M${W / 2 + w} 0 L${W / 2 + 3} ${depth}" stroke="#9C3D37" stroke-width="1.2" fill="none"/>`;
+  }
+  return `<svg class="banner${small ? ' sm' : ''}" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Progress: ${done} of ${total} lessons">${s}</svg>`;
+}
+
+function topBar(back) {
+  return `<div class="top">${back ? `<button class="iconbtn" aria-label="Back" onclick="go('home')">${IC.back}</button>` : '<div class="brand">Stratum</div>'}<div class="stats">
+    <span class="stat" title="Daily streak">${IC.flame}${progress.streak.count} day${progress.streak.count === 1 ? '' : 's'}</span>
+    <span class="stat" title="Experience points">${IC.bolt}${progress.xp} XP</span>
+    <button class="iconbtn" aria-label="Settings" onclick="openSettings()">${IC.gear}</button></div></div>`;
+}
+
+function renderHome() {
+  const anyDone = Object.keys(progress.completed).length > 0;
+  let h = topBar(false);
+  if (storageNote) h += `<div class="note">${esc(storageNote)}</div>`;
+  const due = dueKeys().length, learned = learnedKeys().length, strong = learnedKeys().filter(k => progress.srs[k].box >= 5).length;
+  const tomorrow = dueKeys(today(1)).length - due;
+  const reviewedToday = progress.streak.last === today();
+  let title, text, btn;
+  if (due) { title = 'Daily review'; text = `${due} fact${due === 1 ? '' : 's'} due today`; btn = `<button class="btn" onclick="startReview()">Start</button>`; }
+  else if (learned) { title = reviewedToday ? 'Done for today' : 'All caught up'; text = tomorrow ? `${tomorrow} fact${tomorrow === 1 ? '' : 's'} come back tomorrow` : 'Nothing due tomorrow'; btn = `<button class="btn ghost" onclick="startPractice()">Extra practice</button>`; }
+  else { title = 'Daily review'; text = 'Facts from finished lessons come back here, spaced out over days and weeks'; btn = ''; }
+  h += `<div class="practice${due ? ' due' : ''}"><div><strong>${title}</strong><p>${text}</p>${learned ? `<p class="small">${learned} facts learned, ${strong} strong</p>` : ''}</div>${btn}</div>`;
+  for (const mod of DATA.curriculum.modules) {
+    const built = mod.units.filter(u => UNIT[u.id]), planned = mod.units.filter(u => !UNIT[u.id]);
+    h += `<section class="module"><h2><span class="la">${esc(mod.title_la)}</span>${mod.title_la !== mod.title_en ? ` <span class="en">${esc(mod.title_en)}</span>` : ''}</h2>`;
+    for (const cu of built) {
+      const u = UNIT[cu.id], n = unitLessons(cu.id).length, d = unitDone(cu.id);
+      h += `<button class="ucard" onclick="openUnit('${cu.id}')"><span class="ut la">${esc(u.meta.title_la)}</span><span class="us">${esc(u.meta.title_en)}</span>
+        ${bannerSVG(u, true)}<span class="um">${d} of ${n} lessons</span></button>`;
+    }
+    if (planned.length) h += `<ul class="planned">${planned.map(u => `<li><span>${esc(u.title_en)}</span><span class="small">Planned</span></li>`).join('')}</ul>`;
+    h += `</section>`;
+  }
+  $('#app').innerHTML = h;
+  renderNav('home');
+}
+
+function openUnit(uid) { curUnit = uid; view = 'unit'; window.scrollTo(0, 0); renderUnit(); }
+function renderUnit() {
+  const u = UNIT[curUnit], ls = unitLessons(curUnit), done = unitDone(curUnit);
+  let h = topBar(true);
+  h += `<section class="unit"><h1>${esc(u.meta.title_la)}</h1><div class="sub">${esc(u.meta.title_en)}</div>${bannerSVG(u)}
+    <div class="banner-cap"><span>Each lesson takes you one layer deeper</span><span>${done} of ${ls.length}</span></div></section>`;
+  const firstOpen = ls.find(l => unlocked(l) && progress.completed[l.id] === undefined);
+  for (const t of [1, 2, 3, 4, 5, 6]) {
+    const tl = ls.filter(l => l.tier === t); if (!tl.length) continue;
+    h += `<section class="tier"><h2>${TIERS[t][0]}</h2><p class="tdesc">${TIERS[t][1]}</p><div class="rail">`;
+    for (const l of tl) {
+      const i = ls.indexOf(l), isDone = progress.completed[l.id] !== undefined, open = unlocked(l);
+      const cls = isDone ? 'done' : open ? (l === firstOpen ? 'current' : '') : 'locked';
+      const n = lessonQs(l.id).length;
+      const meta = isDone ? `Best ${progress.completed[l.id]}% first try` : open ? `${n} steps` : 'Finish the previous lesson to open';
+      h += `<button class="node ${cls}" ${open ? '' : 'disabled'} onclick="startLesson('${l.id}')">
+        <span class="dot">${isDone ? IC.check : open ? (i + 1) : IC.lock}</span>
+        <span><span class="t">${esc(l.title)}</span><br><span class="m">${meta}</span></span></button>`;
+    }
+    h += `</div></section>`;
+  }
+  $('#app').innerHTML = h;
+  renderNav('home');
+}
+
+function renderNav(on) {
+  let n = document.querySelector('.nav');
+  if (!n) { n = document.createElement('nav'); n.className = 'nav'; document.body.appendChild(n); }
+  n.innerHTML = `<div class="in"><button class="${on === 'home' ? 'on' : ''}" onclick="go('home')">${IC.learn}Learn</button>
+    <button class="${on === 'atlas' ? 'on' : ''}" onclick="go('atlas')">${IC.atlas}Atlas</button></div>`;
+  n.style.display = '';
+}
+function hideNav() { const n = document.querySelector('.nav'); if (n) n.style.display = 'none'; }
+function hideCheck() { const c = document.querySelector('.check'); if (c) c.remove(); }
+function go(v) { view = v; document.body.classList.remove('in-lesson'); hideCheck(); window.scrollTo(0, 0); v === 'atlas' ? renderAtlas() : v === 'unit' ? renderUnit() : renderHome(); }
+
+/* ---------- atlas ---------- */
+const EMB = [['germ_layer', 'Germ layer'], ['origin', 'Develops from'], ['becomes', 'Becomes'], ['anomalies', 'When it goes wrong']];
+const ATLAS = [['img_aw_surface'], ['img_aw_layers'], ['img_aw_section_above'], ['img_aw_section_below'], ['img_aw_inner'], ['img_ing_groin'], ['img_neurulation', 2], ['img_neurulation', 4],
+  ...(DATA.assets || []).filter(a => a.kind === 'illustration').map(a => [a.id])];
+const ATTR = [['definition', 'About'], ['origin', 'Origin'], ['insertion', 'Insertion'], ['innervation', 'Innervation'], ['action', 'Action'], ['fibre_direction', 'Fibres'],
+  ['blood_supply', 'Blood supply'], ['roots', 'Roots'], ['from', 'Arises from'], ['course', 'Course'], ['territory', 'Supplies'], ['contents', 'Contains']];
+function infoHTML(id) {
+  const s = S[id]; let dl = '';
+  for (const [k, n] of ATTR) if (s[k]) dl += `<dt>${n}</dt><dd>${esc(s[k])}</dd>`;
+  if (s.synonyms && s.synonyms.length) dl += `<dt>Also called</dt><dd>${esc(s.synonyms.join(', '))}</dd>`;
+  if (s.embryology) for (const [k, n] of EMB) if (s.embryology[k] && s.embryology[k] !== '—') dl += `<dt>${n}</dt><dd>${esc(s.embryology[k])}</dd>`;
+  return `<div class="info"><h3>${termHTML(id)}</h3>${dl ? `<dl>${dl}</dl>` : ''}</div>`;
+}
+function renderAtlas() {
+  let h = `<div class="top"><div class="brand">Stratum</div><div class="stats"><button class="iconbtn" aria-label="Settings" onclick="openSettings()">${IC.gear}</button></div></div>
+    <section class="atlas"><h1>Atlas</h1><p class="sub">Tap any structure to see its name, attachments and supply.</p>`;
+  for (const [fig, st] of ATLAS) {
+    const id = fig + (st ? '_' + st : '');
+    h += figHTML(fig, 'labels-on pick', 'atlas-' + id, st);
+    h += `<div id="info-${id}">${atlasSel[id] ? infoHTML(atlasSel[id]) : ''}</div>`;
+  }
+  $('#app').innerHTML = h + `</section>`;
+  applyLabels();
+  for (const [fig, st] of ATLAS) {
+    const id = fig + (st ? '_' + st : '');
+    const root = document.getElementById('atlas-' + id);
+    bindHotspots(root, t => {
+      atlasSel[id] = t;
+      root.querySelectorAll('.hs').forEach(e => e.classList.toggle('sel', e.dataset.target === t));
+      document.getElementById('info-' + id).innerHTML = infoHTML(t);
+    });
+    if (atlasSel[id]) root.querySelectorAll(`.hs[data-target="${atlasSel[id]}"]`).forEach(e => e.classList.add('sel'));
+  }
+  renderNav('atlas');
+}
+function bindHotspots(root, fn) {
+  root.querySelectorAll('.hs').forEach(e => {
+    e.setAttribute('tabindex', '0'); e.setAttribute('role', 'button'); e.setAttribute('aria-label', 'Structure');
+    e.addEventListener('click', () => fn(e.dataset.target));
+    e.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); fn(e.dataset.target); } });
+  });
+}
+
+/* ---------- sessions ---------- */
+function startLesson(id) { begin({ kind: 'lesson', lessonId: id, qs: lessonQs(id) }); }
+function startReview() { const qs = buildReview(); if (qs.length) begin({ kind: 'review', qs }); }
+function startPractice() {
+  const box = q => Math.min(...q.tests.map(k => (progress.srs[k] || { box: 0 }).box));
+  const pool = GRADED.filter(q => progress.completed[q.lesson] !== undefined);
+  const qs = shuffle(pool).sort((a, b) => box(a) - box(b)).slice(0, 10);
+  begin({ kind: 'practice', qs });
+}
+function begin({ kind, lessonId, qs }) {
+  session = { kind, lessonId, queue: [...qs], idx: 0, total: qs.length, done: 0, missed: {}, firstTry: 0, xp: 0, answer: null, answered: false };
+  view = 'lesson'; document.body.classList.add('in-lesson'); hideNav(); window.scrollTo(0, 0); renderQuestion();
+}
+
+function renderQuestion() {
+  const q = session.queue[session.idx];
+  session.answer = null; session.answered = false; session.q = q;
+  const pct = Math.round(100 * session.done / session.total);
+  let h = `<div class="lbar"><button class="iconbtn" aria-label="Leave lesson" onclick="leaveLesson()">${IC.close}</button>
+    <div class="prog" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>
+    <div class="xpchip">${session.xp} XP</div></div>`;
+  if (q.context) h += `<div class="scenario">${IC.scalpel}<div>${fill(q.context)}</div></div>`;
+  h += `<p class="prompt">${fill(q.prompt)}</p>`;
+  if (q.type === 'explore') h += `<div id="xfig"></div>`;
+  else if (q.type === 'identify_image') h += figHTML(q.image, 'pick', 'qfig', q.image_stage);
+  else if (q.image) h += figHTML(q.image, '', 'qfig', q.image_stage);
+  h += `<div id="ex"></div>`;
+  $('#app').innerHTML = h;
+  applyLabels();
+  if (q.type === 'explore') return exExplore(q);
+  showCheck();
+  ({ mcq: exMCQ, identify_image: exIdentify, typed: exTyped, order: exOrder, match: exMatch, sort: exSort })[q.type](q);
+}
+
+function showCheck(enabled = false) {
+  hideCheck();
+  const c = document.createElement('div'); c.className = 'check';
+  const isMatch = session.q.type === 'match';
+  c.innerHTML = `<div class="in">${isMatch ? `<p class="small" style="margin:0 0 10px">Tap an item on the left, then its partner on the right.</p>` : ''}
+    <button class="btn full" id="checkBtn" ${enabled ? '' : 'disabled'} ${isMatch ? 'style="display:none"' : ''} onclick="check()">Check</button></div>`;
+  document.body.appendChild(c);
+}
+const setCanCheck = v => { const b = $('#checkBtn'); if (b) b.disabled = !v; };
+
+/* exercise: multiple choice */
+function exMCQ(q) {
+  session.opts = shuffle(q.options.map((o, i) => ({ o, i })));
+  $('#ex').innerHTML = `<div class="opts">${session.opts.map((x, k) => `<button class="opt" data-k="${k}">${fill(x.o)}</button>`).join('')}</div>`;
+  document.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+    if (session.answered) return;
+    document.querySelectorAll('.opt').forEach(o => o.classList.remove('sel'));
+    b.classList.add('sel'); session.answer = +b.dataset.k; setCanCheck(true);
+  });
+}
+/* exercise: tap on image */
+function exIdentify(q) {
+  const root = $('#qfig');
+  bindHotspots(root, t => {
+    if (session.answered) return;
+    root.querySelectorAll('.hs').forEach(e => e.classList.toggle('sel', e.dataset.target === t));
+    session.answer = t; setCanCheck(true);
+  });
+  $('#ex').innerHTML = `<p class="hint">Tap the structure on the illustration, then check.</p>`;
+}
+/* exercise: typed */
+function exTyped(q) {
+  const la = q.answer_language === 'la';
+  $('#ex').innerHTML = `<input class="typed" id="typed" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${la ? 'Type the Latin name' : 'Type in Latin or English'}">
+    <p class="hint">Abbreviations such as m. and n. are fine. Small spelling slips are accepted.</p>`;
+  const inp = $('#typed');
+  inp.oninput = () => { session.answer = inp.value; setCanCheck(inp.value.trim().length > 0); };
+  inp.onkeydown = e => { if (e.key === 'Enter' && inp.value.trim()) check(); };
+  setTimeout(() => inp.focus(), 50);
+}
+/* exercise: order layers */
+function exOrder(q) {
+  const ids = q.layers || q.items.map(() => null);
+  session.items = q.items.map((t, i) => ({ t, i, layer: ids[i] }));
+  session.bank = shuffle(session.items); session.placed = [];
+  drawOrder();
+}
+function drawOrder(marks = null) {
+  const q = session.q;
+  let h = '';
+  if (q.layers) h += `<div class="fig" id="stackfig">${stackSVG(session.placed.map(x => x.layer), { complete: session.placed.length === session.items.length && (!marks || marks.every(Boolean)), marks })}
+    <div class="figcap">Your section builds as you place each layer.</div></div>`;
+  h += `<div class="slots" id="slots">${session.placed.map((x, k) => `<button class="chip ${marks ? (marks[k] ? 'ok' : 'bad') : ''}" data-k="${k}"><span class="n">${k + 1}</span>${x.layer ? `<span class="sw" style="background:${swatch(x.layer)}"></span>` : ''}<span>${fill(x.t, true)}</span></button>`).join('')}</div>`;
+  h += `<div class="bank">${session.bank.map((x, k) => `<button class="chip" data-b="${k}">${x.layer ? `<span class="sw" style="background:${swatch(x.layer)}"></span>` : ''}<span>${fill(x.t, true)}</span></button>`).join('')}</div>`;
+  $('#ex').innerHTML = h;
+  if (session.answered) return;
+  document.querySelectorAll('[data-b]').forEach(b => b.onclick = () => { session.placed.push(session.bank.splice(+b.dataset.b, 1)[0]); session.answer = session.bank.length === 0 ? 'order' : null; drawOrder(); setCanCheck(session.bank.length === 0); });
+  document.querySelectorAll('#slots [data-k]').forEach(b => b.onclick = () => { session.bank.push(session.placed.splice(+b.dataset.k, 1)[0]); session.answer = null; drawOrder(); setCanCheck(false); });
+}
+/* exercise: match pairs */
+function exMatch(q) {
+  session.left = q.pairs.map((p, i) => ({ t: p[0], i })); session.right = shuffle(q.pairs.map((p, i) => ({ t: p[1], i })));
+  session.matched = new Set(); session.mism = 0; session.pickL = null;
+  $('#ex').innerHTML = `<div class="match"><div class="col">${session.left.map(x => `<button class="opt" data-l="${x.i}">${fill(x.t)}</button>`).join('')}</div>
+    <div class="col">${session.right.map(x => `<button class="opt" data-r="${x.i}">${fill(x.t)}</button>`).join('')}</div></div>`;
+  document.querySelectorAll('[data-l]').forEach(b => b.onclick = () => {
+    if (session.matched.has(+b.dataset.l)) return;
+    document.querySelectorAll('[data-l]').forEach(o => o.classList.remove('sel'));
+    b.classList.add('sel'); session.pickL = +b.dataset.l;
+  });
+  document.querySelectorAll('[data-r]').forEach(b => b.onclick = () => {
+    const r = +b.dataset.r;
+    if (session.pickL === null || session.matched.has(r)) return;
+    const l = document.querySelector(`[data-l="${session.pickL}"]`);
+    if (r === session.pickL) {
+      session.matched.add(r); l.classList.remove('sel'); l.classList.add('matched'); b.classList.add('matched'); l.disabled = b.disabled = true;
+      session.pickL = null;
+      if (session.matched.size === q.pairs.length) { session.answer = 'done'; check(); }
+    } else {
+      session.mism++; b.classList.add('flash'); l.classList.add('flash');
+      setTimeout(() => { b.classList.remove('flash'); l.classList.remove('flash'); }, 550);
+    }
+  });
+}
+
+/* exercise: step-through explainer */
+function exExplore(q) { session.step = 0; drawExplore(); }
+function drawExplore() {
+  const q = session.q, st = q.stages[session.step], last = session.step === q.stages.length - 1;
+  $('#xfig').innerHTML = figHTML(q.image, 'labels-on', 'qfig', st.stage);
+  applyLabels($('#xfig'));
+  (st.highlight || []).forEach(t => $('#qfig').querySelectorAll(`.hs[data-target="${t}"]`).forEach(e => e.classList.add('sel')));
+  $('#ex').innerHTML = `<div class="xcard"><div class="xt">${esc(st.title)}</div><p>${fill(st.text)}</p>
+    <div class="xnav"><button class="btn ghost" ${session.step === 0 ? 'disabled' : ''} onclick="xstep(-1)">Back</button>
+    <span class="xdots">${q.stages.map((_, i) => `<i class="${i === session.step ? 'on' : ''}"></i>`).join('')}</span>
+    <button class="btn" ${last ? 'disabled' : ''} onclick="xstep(1)">Next</button></div></div>`;
+  hideCheck();
+  const c = document.createElement('div'); c.className = 'check';
+  c.innerHTML = `<div class="in"><button class="btn full" id="contBtn" ${last ? '' : 'disabled'} onclick="exploreDone()">${last ? 'Continue' : 'Step through to continue'}</button></div>`;
+  document.body.appendChild(c);
+}
+function xstep(d) { session.step += d; drawExplore(); }
+function exploreDone() { session.done++; next(); }
+
+/* exercise: sort into groups */
+function exSort(q) {
+  session.sortItems = shuffle(q.items.map((it, i) => ({ ...it, i })));
+  session.place = {}; session.pick = null; drawSort();
+}
+function drawSort(marks = null) {
+  const q = session.q;
+  const chip = (it, extra = '') => `<button class="chip ${extra}" data-i="${it.i}"><span>${fill(it.text, true)}</span></button>`;
+  let h = `<div class="buckets">${q.categories.map(c => `<div class="bucket ${session.pick !== null ? 'armed' : ''}" data-c="${c.id}" role="button" tabindex="0">
+      <div class="bh"><span class="sw" style="background:${CATCOL[c.id] || '#ccc'}"></span>${esc(c.label)}</div>
+      ${session.sortItems.filter(it => session.place[it.i] === c.id).map(it => chip(it, marks ? (marks[it.i] ? 'ok' : 'bad') : '')).join('')}</div>`).join('')}</div>`;
+  const pool = session.sortItems.filter(it => session.place[it.i] === undefined);
+  h += pool.length ? `<p class="hint" style="margin:0 0 8px">Tap an item, then the group it belongs to.</p><div class="bank">${pool.map(it => chip(it, session.pick === it.i ? 'sel' : '')).join('')}</div>` : '';
+  $('#ex').innerHTML = h;
+  if (session.answered) return;
+  document.querySelectorAll('.bank [data-i]').forEach(b => b.onclick = () => { session.pick = +b.dataset.i; drawSort(); });
+  document.querySelectorAll('.bucket [data-i]').forEach(b => b.onclick = e => { if (session.pick !== null) return; e.stopPropagation(); delete session.place[+b.dataset.i]; session.answer = null; setCanCheck(false); drawSort(); });
+  document.querySelectorAll('.bucket').forEach(b => {
+    const put = () => {
+      if (session.pick === null) return;
+      session.place[session.pick] = b.dataset.c; session.pick = null;
+      const all = Object.keys(session.place).length === q.items.length;
+      session.answer = all ? 'sort' : null; setCanCheck(all); drawSort();
+    };
+    b.onclick = put; b.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); put(); } };
+  });
+}
+
+/* ---------- evaluate ---------- */
+function check() {
+  const q = session.q; if (session.answered || session.answer === null) return;
+  session.answered = true;
+  let ok = false, extra = '';
+  const fig = $('#qfig');
+  if (q.type === 'mcq') {
+    const pick = session.opts[session.answer]; ok = pick.i === q.correct;
+    document.querySelectorAll('.opt').forEach((b, k) => { b.disabled = true; if (session.opts[k].i === q.correct) b.classList.add('ok'); else if (k === session.answer) b.classList.add('bad'); });
+    if (!ok) extra = `<p>Correct answer: ${fill(q.options[q.correct])}</p>`;
+  } else if (q.type === 'identify_image') {
+    ok = session.answer === q.target;
+    fig.classList.remove('pick');
+    fig.querySelectorAll('.hs').forEach(e => { e.classList.remove('sel'); if (e.dataset.target === q.target) e.classList.add('ok'); else if (e.dataset.target === session.answer) e.classList.add('bad'); });
+    if (!ok) extra = `<p>You tapped ${termHTML(session.answer)}. The answer is ${termHTML(q.target)}.</p>`;
+  } else if (q.type === 'typed') {
+    const s = S[q.answer_structure];
+    const acc = q.answer_language === 'la' ? [s.name_la] : [s.name_la, s.name_en, ...(s.synonyms || [])];
+    const a = norm(session.answer);
+    ok = acc.some(x => { const n = norm(x); const tol = n.length > 10 ? 2 : n.length > 5 ? 1 : 0; return lev(a, n) <= tol; });
+    $('#typed').disabled = true;
+    const exact = acc.some(x => norm(x) === a);
+    extra = ok ? (exact ? '' : `<p>Spelling: ${termHTML(q.answer_structure)}</p>`) : `<p>Answer: ${termHTML(q.answer_structure)}</p>`;
+  } else if (q.type === 'order') {
+    const marks = session.placed.map((x, k) => x.i === k); ok = marks.every(Boolean);
+    drawOrder(marks);
+    if (!ok) extra = `<p>Correct order:</p><ol>${q.items.map(t => `<li>${fill(t)}</li>`).join('')}</ol>`;
+  } else if (q.type === 'sort') {
+    const marks = {}; q.items.forEach((it, i) => marks[i] = session.place[i] === it.cat);
+    ok = Object.values(marks).every(Boolean);
+    drawSort(marks);
+    if (!ok) { const cat = Object.fromEntries(q.categories.map(c => [c.id, c.label])); extra = `<p>Corrections:</p><ul>${q.items.filter((it, i) => !marks[i]).map(it => `<li>${fill(it.text, true)}: ${esc(cat[it.cat])}</li>`).join('')}</ul>`; }
+  } else if (q.type === 'match') {
+    ok = session.mism === 0;
+    if (!ok) extra = `<p>All pairs matched, with ${session.mism} wrong attempt${session.mism === 1 ? '' : 's'} on the way.</p>`;
+  }
+  if (fig) { fig.classList.add('labels-on'); }
+
+  const first = !session.missed[q.id];
+  if (ok) {
+    session.done++;
+    if (first) { session.firstTry++; session.xp += 10; }
+  } else {
+    session.missed[q.id] = true;
+    session.queue.push(q);
+  }
+  srsUpdate(q, ok, first);
+  const c = document.querySelector('.check');
+  c.className = 'check ' + (ok ? 'ok' : 'bad');
+  c.innerHTML = `<div class="in"><div class="fbt">${ok ? (first ? 'Correct' : 'Correct this time') : 'Not quite'}</div>
+    <div class="fbx">${extra}<p>${fill(q.explanation)}</p>${!ok ? '<p class="small">This one comes back at the end of the lesson.</p>' : ''}</div>
+    <button class="btn full" id="contBtn" onclick="next()">Continue</button></div>`;
+  $('.prog i').style.width = Math.round(100 * session.done / session.total) + '%';
+  $('.xpchip').textContent = session.xp + ' XP';
+  setTimeout(() => $('#contBtn') && $('#contBtn').focus(), 30);
+}
+
+function leaveLesson() { if (session.kind === 'lesson') { document.body.classList.remove('in-lesson'); hideCheck(); openUnit(LESSONS.find(l => l.id === session.lessonId).unit); } else go('home'); }
+function next() {
+  session.idx++;
+  if (session.idx >= session.queue.length) return finish();
+  window.scrollTo(0, 0); renderQuestion();
+}
+
+function finish() {
+  hideCheck();
+  const acc = Math.round(100 * session.firstTry / session.total);
+  const bonus = session.kind === 'lesson' ? 5 : 0;
+  progress.xp += session.xp + bonus;
+  if (session.kind === 'lesson') progress.completed[session.lessonId] = Math.max(progress.completed[session.lessonId] ?? 0, acc);
+  const t = today();
+  if (progress.streak.last !== t) {
+    progress.streak.count = progress.streak.last === today(-1) ? progress.streak.count + 1 : 1;
+    progress.streak.last = t;
+  }
+  save();
+  const title = session.kind === 'lesson' ? LESSONS.find(l => l.id === session.lessonId).title : session.kind === 'review' ? `${dueKeys().length ? dueKeys().length + ' facts still due today' : 'Everything due today is done'}` : 'Practice';
+  $('#app').innerHTML = `<div class="done-screen"><h1>${{ lesson: 'Lesson complete', review: 'Review complete', practice: 'Practice complete' }[session.kind]}</h1>
+    <p class="small">${esc(title)}</p>
+    <div class="done-stats"><div class="ds"><b>+${session.xp + bonus}</b><span>XP earned</span></div><div class="ds"><b>${acc}%</b><span>right first try</span></div><div class="ds"><b>${progress.streak.count}</b><span>day streak</span></div></div>
+    ${session.kind === 'lesson' ? (() => { const u = UNIT[LESSONS.find(l => l.id === session.lessonId).unit]; return `<div style="margin:0 0 26px">${bannerSVG(u)}<div class="banner-cap"><span>Depth reached</span><span>${unitDone(u.meta.unit_id)} of ${unitLessons(u.meta.unit_id).length}</span></div></div>`; })() : ''}
+    <button class="btn full" onclick="${session.kind === 'lesson' ? `openUnit('${LESSONS.find(l => l.id === session.lessonId).unit}')` : `go('home')`}">Continue</button></div>`;
+}
+
+/* ---------- settings ---------- */
+let resetArmed = false;
+function openSettings() {
+  resetArmed = false;
+  const L = [['la-en', 'Latin (English)'], ['en-la', 'English (Latin)'], ['la', 'Latin only'], ['en', 'English only']];
+  $('#overlay').innerHTML = `<div class="sheet-bg" onclick="if(event.target===this)closeSettings()"><div class="sheet" role="dialog" aria-label="Settings">
+    <h2>Settings</h2>
+    <div class="small">How names are shown</div>
+    <div class="seg">${L.map(([k, n]) => `<button class="${settings.lang === k ? 'on' : ''}" onclick="setLang('${k}')">${n}</button>`).join('')}</div>
+    <div class="row"><div><div>Open all lessons</div><div class="small">For reviewers and for jumping ahead</div></div>
+      <button class="toggle ${settings.unlockAll ? 'on' : ''}" aria-pressed="${settings.unlockAll}" aria-label="Open all lessons" onclick="toggleUnlock()"></button></div>
+    <div class="row"><div><div>Reset progress</div><div class="small">Clears XP, streak and finished lessons</div></div>
+      <button class="btn ghost" id="resetBtn" onclick="resetProgress()">Reset</button></div>
+    ${canSave ? '' : `<p class="small" style="margin-top:12px">Progress is not being saved in this session.</p>`}
+    <button class="btn full" style="margin-top:16px" onclick="closeSettings()">Done</button></div></div>`;
+}
+function closeSettings() { $('#overlay').innerHTML = ''; view === 'atlas' ? renderAtlas() : view === 'home' ? renderHome() : view === 'unit' ? renderUnit() : null; }
+function setLang(k) { settings.lang = k; document.body.classList.toggle('lang-la', latinFirst()); document.body.classList.toggle('lang-en', !latinFirst()); save(); openSettings(); }
+function toggleUnlock() { settings.unlockAll = !settings.unlockAll; save(); openSettings(); }
+function resetProgress() {
+  if (!resetArmed) { resetArmed = true; $('#resetBtn').textContent = 'Tap again to reset'; return; }
+  progress = { xp: 0, completed: {}, srs: {}, streak: { count: 0, last: null } }; save(); closeSettings();
+}
+
+document.addEventListener('keydown', e => {
+  if (view !== 'lesson' || e.key !== 'Enter' || e.target.tagName === 'INPUT' || (session && session.q && session.q.type === 'explore')) return;
+  const c = $('#contBtn'), k = $('#checkBtn');
+  if (c && document.activeElement !== c) { e.preventDefault(); c.click(); }
+  else if (!c && k && !k.disabled) { e.preventDefault(); k.click(); }
+});
+
+(async () => {
+  $('#app').innerHTML = `<p class="small" style="padding:40px 0;text-align:center">Loading your progress…</p>`;
+  await load();
+  if (!progress.srs) {
+    progress.srs = {};
+    GRADED.filter(q => progress.completed[q.lesson] !== undefined).forEach(q => q.tests.forEach(k => progress.srs[k] = { box: 1, due: today(), seen: '', last: '' }));
+  }
+  delete progress.boxes;
+  document.body.className = latinFirst() ? 'lang-la' : 'lang-en';
+  renderHome();
+  document.body.dataset.ready = '1';
+})();
+</script>
+</body>
+</html>

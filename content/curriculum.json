@@ -1,0 +1,284 @@
+{
+  "title": "Stratum curriculum",
+  "version": "0.1",
+  "note": "Proposed order for surgical residents. Each region unit runs through the tiers Foundations, Relations, Topography, Development, Pathology and Surgical. Units with a file are built; the rest are planned.",
+  "tiers": {
+    "1": "Foundations",
+    "2": "Relations",
+    "3": "Topography",
+    "4": "Development",
+    "5": "Pathology",
+    "6": "Surgical"
+  },
+  "modules": [
+    {
+      "id": "embryology",
+      "title_la": "Embryologia",
+      "title_en": "Embryology",
+      "kind": "track",
+      "units": [
+        {
+          "id": "em_gastrulation",
+          "title_la": "Gastrulatio",
+          "title_en": "Gastrulation and the germ layers",
+          "status": "planned"
+        },
+        {
+          "id": "em",
+          "title_la": "Neurulatio et crista neuralis",
+          "title_en": "Neurulation and the neural crest",
+          "status": "draft",
+          "file": "units/embryology_neurulation.json"
+        },
+        {
+          "id": "em_folding",
+          "title_la": "Plicatio embryonis",
+          "title_en": "Somites, folding and body cavities",
+          "status": "planned"
+        },
+        {
+          "id": "em_arches",
+          "title_la": "Arcus pharyngei",
+          "title_en": "Pharyngeal arches and the head",
+          "status": "planned"
+        },
+        {
+          "id": "em_heart",
+          "title_la": "Cor embryonale",
+          "title_en": "Heart and great vessels",
+          "status": "planned"
+        },
+        {
+          "id": "em_gut",
+          "title_la": "Intestinum primitivum",
+          "title_en": "Gut tube, rotation and the mesenteries",
+          "status": "planned"
+        },
+        {
+          "id": "em_urogenital",
+          "title_la": "Systema urogenitale",
+          "title_en": "Kidneys, gonads and genital tracts",
+          "status": "planned"
+        },
+        {
+          "id": "em_limbs",
+          "title_la": "Membra",
+          "title_en": "Limb development",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "abdomen",
+      "title_la": "Abdomen",
+      "title_en": "Abdomen",
+      "kind": "region",
+      "units": [
+        {
+          "id": "aw",
+          "title_la": "Paries abdominis anterolateralis",
+          "title_en": "Anterolateral abdominal wall",
+          "status": "draft",
+          "file": "units/abdominal_wall.json"
+        },
+        {
+          "id": "ing",
+          "title_la": "Regio inguinalis",
+          "title_en": "Inguinal region and hernias",
+          "status": "draft",
+          "file": "units/inguinal_region.json"
+        },
+        {
+          "id": "per",
+          "title_la": "Peritoneum",
+          "title_en": "Peritoneum and the peritoneal cavity",
+          "status": "planned"
+        },
+        {
+          "id": "gi",
+          "title_la": "Tractus gastrointestinalis",
+          "title_en": "Stomach, intestines and their blood supply",
+          "status": "planned"
+        },
+        {
+          "id": "hpb",
+          "title_la": "Hepar, viae biliferae, pancreas, splen",
+          "title_en": "Liver, biliary tree, pancreas and spleen",
+          "status": "planned"
+        },
+        {
+          "id": "retro",
+          "title_la": "Spatium retroperitoneale",
+          "title_en": "Retroperitoneum, kidneys and great vessels",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "pelvis",
+      "title_la": "Pelvis et perineum",
+      "title_en": "Pelvis and perineum",
+      "kind": "region",
+      "units": [
+        {
+          "id": "pel",
+          "title_la": "Pelvis",
+          "title_en": "Bony pelvis, pelvic floor and pelvic viscera",
+          "status": "planned"
+        },
+        {
+          "id": "peri",
+          "title_la": "Perineum",
+          "title_en": "Perineum and anal canal",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "neck",
+      "title_la": "Collum",
+      "title_en": "Neck",
+      "kind": "region",
+      "units": [
+        {
+          "id": "neck",
+          "title_la": "Collum",
+          "title_en": "Triangles, thyroid, parathyroids and larynx",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "thorax",
+      "title_la": "Thorax",
+      "title_en": "Thorax",
+      "kind": "region",
+      "units": [
+        {
+          "id": "tw",
+          "title_la": "Paries thoracis",
+          "title_en": "Thoracic wall and breast",
+          "status": "planned"
+        },
+        {
+          "id": "lung",
+          "title_la": "Pulmones et pleura",
+          "title_en": "Lungs and pleura",
+          "status": "planned"
+        },
+        {
+          "id": "med",
+          "title_la": "Mediastinum et cor",
+          "title_en": "Mediastinum and heart",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "upper",
+      "title_la": "Membrum superius",
+      "title_en": "Upper limb",
+      "kind": "region",
+      "units": [
+        {
+          "id": "sh",
+          "title_la": "Regio axillaris",
+          "title_en": "Shoulder, axilla and brachial plexus",
+          "status": "planned"
+        },
+        {
+          "id": "arm",
+          "title_la": "Brachium et antebrachium",
+          "title_en": "Arm, elbow and forearm",
+          "status": "planned"
+        },
+        {
+          "id": "hand",
+          "title_la": "Manus",
+          "title_en": "Wrist and hand, with tendon and nerve injury simulations",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "title_la": "Membrum inferius",
+      "title_en": "Lower limb",
+      "kind": "region",
+      "units": [
+        {
+          "id": "hip",
+          "title_la": "Regio glutealis et coxae",
+          "title_en": "Hip and gluteal region",
+          "status": "planned"
+        },
+        {
+          "id": "knee",
+          "title_la": "Femur et genu",
+          "title_en": "Thigh and knee",
+          "status": "planned"
+        },
+        {
+          "id": "foot",
+          "title_la": "Crus et pes",
+          "title_en": "Leg, ankle and foot",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "title_la": "Dorsum",
+      "title_en": "Back",
+      "kind": "region",
+      "units": [
+        {
+          "id": "back",
+          "title_la": "Dorsum et medulla spinalis",
+          "title_en": "Vertebral column, back muscles and spinal cord",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "head",
+      "title_la": "Caput",
+      "title_en": "Head",
+      "kind": "region",
+      "units": [
+        {
+          "id": "face",
+          "title_la": "Facies et regio parotidea",
+          "title_en": "Face, scalp and parotid",
+          "status": "planned"
+        },
+        {
+          "id": "skull",
+          "title_la": "Cranium et nervi craniales",
+          "title_en": "Skull, cranial cavity and cranial nerves",
+          "status": "planned"
+        },
+        {
+          "id": "orl",
+          "title_la": "Orbita, auris, nasus, pharynx",
+          "title_en": "Orbit, ear, nose, mouth and pharynx",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "neuro",
+      "title_la": "Neuroanatomia",
+      "title_en": "Neuroanatomy",
+      "kind": "region",
+      "units": [
+        {
+          "id": "brain",
+          "title_la": "Encephalon",
+          "title_en": "Brain, pathways and blood supply",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}

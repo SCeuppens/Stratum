@@ -1,0 +1,118 @@
+{
+  "note": "Every image, illustration or 3D model used in Stratum needs an entry here before it can be used. The build fails if a question uses an image without one. Keep the original licence of each asset; do not assume the project licence applies.",
+  "fields": {
+    "id": "Image id used in the unit files",
+    "kind": "schematic_svg | illustration | photo | radiology | 3d_model | animation",
+    "file": "Path inside assets/, or 'inline' for SVG drawn in app/template.html",
+    "source": "Where it came from: 'Stratum (own work)', or the name of the collection",
+    "url": "Link to the original",
+    "author": "Creator, as the licence requires them to be credited",
+    "license": "Exact licence, e.g. 'CC BY-SA 4.0', 'Public domain', 'Permission granted by ... on (date)'",
+    "modifications": "What was changed (cropped, relabelled, recoloured, hotspots added)",
+    "consent": "For patient images only: how consent and de-identification were handled"
+  },
+  "assets": [
+    {
+      "id": "img_aw_surface",
+      "kind": "schematic_svg",
+      "file": "inline",
+      "source": "Stratum (own work)",
+      "author": "Stratum project",
+      "license": "Project licence (to be decided)",
+      "modifications": "Original drawing"
+    },
+    {
+      "id": "img_aw_layers",
+      "kind": "schematic_svg",
+      "file": "inline",
+      "source": "Stratum (own work)",
+      "author": "Stratum project",
+      "license": "Project licence (to be decided)",
+      "modifications": "Original drawing"
+    },
+    {
+      "id": "img_aw_section_above",
+      "kind": "schematic_svg",
+      "file": "inline",
+      "source": "Stratum (own work)",
+      "author": "Stratum project",
+      "license": "Project licence (to be decided)",
+      "modifications": "Original drawing"
+    },
+    {
+      "id": "img_aw_section_below",
+      "kind": "schematic_svg",
+      "file": "inline",
+      "source": "Stratum (own work)",
+      "author": "Stratum project",
+      "license": "Project licence (to be decided)",
+      "modifications": "Original drawing"
+    },
+    {
+      "id": "img_aw_inner",
+      "kind": "schematic_svg",
+      "file": "inline",
+      "source": "Stratum (own work)",
+      "author": "Stratum project",
+      "license": "Project licence (to be decided)",
+      "modifications": "Original drawing"
+    },
+    {
+      "id": "img_neurulation",
+      "kind": "animation",
+      "file": "inline",
+      "source": "Stratum (own work)",
+      "author": "Stratum project",
+      "license": "Project licence (to be decided)",
+      "modifications": "Original drawing, four stages"
+    },
+    {
+      "id": "img_ing_groin",
+      "kind": "schematic_svg",
+      "file": "inline",
+      "source": "Stratum (own work)",
+      "author": "Stratum project",
+      "license": "Project licence (to be decided)",
+      "modifications": "Original drawing"
+    },
+    {
+      "id": "img_gray392",
+      "kind": "illustration",
+      "file": "assets/abdominal_wall/Gray392.png",
+      "commons": "File:Gray392.png",
+      "caption": "The external oblique (Gray's Anatomy, 1918)",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Gray392.png",
+      "author": "Henry Vandyke Carter / Henry Gray",
+      "license": "Public domain (confirmed automatically by tools/fetch_images.py)",
+      "modifications": "None",
+      "status": "pending download"
+    },
+    {
+      "id": "img_gray399",
+      "kind": "illustration",
+      "file": "assets/abdominal_wall/Gray399.png",
+      "commons": "File:Gray399.png",
+      "caption": "Sheath of the rectus above the arcuate line (Gray's Anatomy, 1918)",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Gray399.png",
+      "author": "Henry Vandyke Carter / Henry Gray",
+      "license": "Public domain (confirmed automatically by tools/fetch_images.py)",
+      "modifications": "None",
+      "status": "pending download"
+    },
+    {
+      "id": "img_gray400",
+      "kind": "illustration",
+      "file": "assets/abdominal_wall/Gray400.png",
+      "commons": "File:Gray400.png",
+      "caption": "Sheath of the rectus below the arcuate line (Gray's Anatomy, 1918)",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Gray400.png",
+      "author": "Henry Vandyke Carter / Henry Gray",
+      "license": "Public domain (confirmed automatically by tools/fetch_images.py)",
+      "modifications": "None",
+      "status": "pending download"
+    }
+  ]
+}

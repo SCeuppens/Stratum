@@ -1,0 +1,2639 @@
+{
+  "meta": {
+    "unit_id": "aw",
+    "title_la": "Paries abdominis anterolateralis",
+    "title_en": "Anterolateral abdominal wall",
+    "version": "0.1.0-draft",
+    "status": "draft - not yet clinically reviewed",
+    "terminology": "Latin per Terminologia Anatomica 2 (FIPAT, 2019) with English equivalents. Latin terms marked in review_notes must be checked against TA2.",
+    "display_rule": "Structures are referenced in text as {{s:id}}. The app renders them as 'Latin (English)', 'English (Latin)', or a single language according to the user's setting.",
+    "answer_normalization": "Typed answers are case-insensitive, ignore punctuation, expand abbreviations (m./mm./n./nn./a./aa./v./vv./lig.), and accept the Latin name, English name and any synonym, with a small edit-distance tolerance for spelling.",
+    "suggested_references": [
+      "Moore KL, Dalley AF, Agur AMR. Clinically Oriented Anatomy.",
+      "Standring S (ed). Gray's Anatomy: The Anatomical Basis of Clinical Practice.",
+      "FIPAT. Terminologia Anatomica, 2nd ed. (2019)."
+    ],
+    "banner": [
+      "cutis",
+      "panniculus_adiposus",
+      "stratum_membranosum",
+      "m_obliquus_externus",
+      "m_obliquus_internus",
+      "m_transversus",
+      "fascia_transversalis",
+      "fascia_extraperitonealis",
+      "peritoneum_parietale"
+    ],
+    "module": "abdomen"
+  },
+  "structures": [
+    {
+      "id": "processus_xiphoideus",
+      "type": "bone_landmark",
+      "name_la": "Processus xiphoideus",
+      "name_en": "Xiphoid process",
+      "synonyms": []
+    },
+    {
+      "id": "arcus_costalis",
+      "type": "bone_landmark",
+      "name_la": "Arcus costalis",
+      "name_en": "Costal margin",
+      "synonyms": [
+        "Costal arch"
+      ]
+    },
+    {
+      "id": "crista_iliaca",
+      "type": "bone_landmark",
+      "name_la": "Crista iliaca",
+      "name_en": "Iliac crest",
+      "synonyms": []
+    },
+    {
+      "id": "sias",
+      "type": "bone_landmark",
+      "name_la": "Spina iliaca anterior superior",
+      "name_en": "Anterior superior iliac spine",
+      "synonyms": [
+        "ASIS"
+      ],
+      "short_la": "Spina iliaca anterior superior",
+      "short_en": "Anterior superior iliac spine"
+    },
+    {
+      "id": "tuberculum_pubicum",
+      "type": "bone_landmark",
+      "name_la": "Tuberculum pubicum",
+      "name_en": "Pubic tubercle",
+      "synonyms": []
+    },
+    {
+      "id": "crista_pubica",
+      "type": "bone_landmark",
+      "name_la": "Crista pubica",
+      "name_en": "Pubic crest",
+      "synonyms": []
+    },
+    {
+      "id": "symphysis_pubica",
+      "type": "joint",
+      "name_la": "Symphysis pubica",
+      "name_en": "Pubic symphysis",
+      "synonyms": []
+    },
+    {
+      "id": "pecten_ossis_pubis",
+      "type": "bone_landmark",
+      "name_la": "Pecten ossis pubis",
+      "name_en": "Pecten pubis",
+      "synonyms": [
+        "Pectineal line"
+      ]
+    },
+    {
+      "id": "ligamentum_inguinale",
+      "type": "ligament",
+      "name_la": "Ligamentum inguinale",
+      "name_en": "Inguinal ligament",
+      "synonyms": [
+        "Poupart's ligament"
+      ],
+      "definition": "Thickened, inrolled inferior free border of the aponeurosis of the external oblique, running from the anterior superior iliac spine to the pubic tubercle."
+    },
+    {
+      "id": "umbilicus",
+      "type": "surface_landmark",
+      "name_la": "Umbilicus",
+      "name_en": "Umbilicus",
+      "synonyms": [
+        "Navel"
+      ],
+      "embryology": {
+        "germ_layer": "—",
+        "origin": "Scar of the umbilical ring, through which the umbilical vessels, allantois and vitelline duct passed",
+        "anomalies": "Omphalocele, umbilical hernia, vitelline fistula, patent urachus"
+      }
+    },
+    {
+      "id": "cutis",
+      "type": "layer",
+      "name_la": "Cutis",
+      "name_en": "Skin",
+      "synonyms": [],
+      "embryology": {
+        "germ_layer": "Ectoderm (epidermis) and mesoderm (dermis)",
+        "origin": "Epidermis from surface ectoderm; dermis of the anterior wall from the somatic layer of lateral plate mesoderm"
+      }
+    },
+    {
+      "id": "panniculus_adiposus",
+      "type": "layer",
+      "name_la": "Panniculus adiposus telae subcutaneae abdominis",
+      "name_en": "Fatty layer of the subcutaneous tissue",
+      "synonyms": [
+        "Camper's fascia"
+      ],
+      "review_notes": [
+        "Verify exact TA2 Latin term."
+      ],
+      "short_la": "Panniculus adiposus",
+      "short_en": "Fatty layer (Camper's)"
+    },
+    {
+      "id": "stratum_membranosum",
+      "type": "layer",
+      "name_la": "Stratum membranosum telae subcutaneae abdominis",
+      "name_en": "Membranous layer of the subcutaneous tissue",
+      "synonyms": [
+        "Scarpa's fascia"
+      ],
+      "definition": "Deep membranous layer of the subcutaneous tissue of the lower abdominal wall. Fuses with the fascia lata just inferior to the inguinal ligament and continues into the perineum as the superficial perineal (Colles') fascia.",
+      "review_notes": [
+        "Verify exact TA2 Latin term."
+      ],
+      "short_la": "Stratum membranosum",
+      "short_en": "Membranous layer (Scarpa's)"
+    },
+    {
+      "id": "fascia_transversalis",
+      "type": "fascia",
+      "name_la": "Fascia transversalis",
+      "name_en": "Transversalis fascia",
+      "synonyms": []
+    },
+    {
+      "id": "fascia_extraperitonealis",
+      "type": "layer",
+      "name_la": "Fascia extraperitonealis",
+      "name_en": "Extraperitoneal fat",
+      "synonyms": [
+        "Preperitoneal fat",
+        "Extraperitoneal fascia"
+      ],
+      "review_notes": [
+        "Latin term for this layer differs between sources; verify against TA2."
+      ],
+      "short_la": "Fascia extraperitonealis",
+      "short_en": "Extraperitoneal fat"
+    },
+    {
+      "id": "peritoneum_parietale",
+      "type": "layer",
+      "name_la": "Peritoneum parietale",
+      "name_en": "Parietal peritoneum",
+      "synonyms": [],
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Somatic layer of lateral plate mesoderm (the visceral peritoneum comes from the splanchnic layer)"
+      }
+    },
+    {
+      "id": "linea_alba",
+      "type": "aponeurotic_structure",
+      "name_la": "Linea alba",
+      "name_en": "Linea alba",
+      "synonyms": [
+        "White line"
+      ],
+      "definition": "Midline fibrous raphe formed by interlacing aponeuroses of the anterolateral abdominal muscles, from the xiphoid process to the pubic symphysis. Relatively avascular.",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Midline meeting of the lateral body wall tissues after the lateral body folds close the ventral body wall in week 4",
+        "anomalies": "Gastroschisis and ectopia cordis reflect failure of ventral body wall closure"
+      }
+    },
+    {
+      "id": "linea_semilunaris",
+      "type": "surface_landmark",
+      "name_la": "Linea semilunaris",
+      "name_en": "Semilunar line",
+      "synonyms": [
+        "Spigelian line"
+      ],
+      "definition": "Curved line marking the lateral border of the rectus sheath."
+    },
+    {
+      "id": "linea_arcuata",
+      "type": "aponeurotic_structure",
+      "name_la": "Linea arcuata",
+      "name_en": "Arcuate line",
+      "synonyms": [
+        "Semicircular line",
+        "Line of Douglas"
+      ],
+      "definition": "Inferior free border of the aponeurotic posterior layer of the rectus sheath, located between umbilicus and pubis (level varies between individuals).",
+      "review_notes": [
+        "Level of the arcuate line is variable; avoid questions that require a precise level."
+      ]
+    },
+    {
+      "id": "vagina_recti",
+      "type": "aponeurotic_structure",
+      "name_la": "Vagina musculi recti abdominis",
+      "name_en": "Rectus sheath",
+      "synonyms": []
+    },
+    {
+      "id": "intersectiones_tendineae",
+      "type": "aponeurotic_structure",
+      "name_la": "Intersectiones tendineae musculi recti abdominis",
+      "name_en": "Tendinous intersections of rectus abdominis",
+      "synonyms": [],
+      "short_la": "Intersectiones tendineae",
+      "short_en": "Tendinous intersections"
+    },
+    {
+      "id": "falx_inguinalis",
+      "type": "aponeurotic_structure",
+      "name_la": "Falx inguinalis",
+      "name_en": "Conjoint tendon",
+      "synonyms": [
+        "Inguinal falx",
+        "Tendo conjunctivus"
+      ],
+      "definition": "Combined lowest aponeurotic fibres of the internal oblique and transversus abdominis, inserting on the pubic crest and pecten pubis."
+    },
+    {
+      "id": "m_obliquus_externus",
+      "type": "muscle",
+      "name_la": "M. obliquus externus abdominis",
+      "name_en": "External oblique",
+      "synonyms": [
+        "External abdominal oblique"
+      ],
+      "origin": "External surfaces of ribs 5–12",
+      "insertion": "Linea alba, pubic tubercle and anterior half of the iliac crest",
+      "innervation": "Thoraco-abdominal nerves (anterior rami T7–T11) and subcostal nerve (T12)",
+      "action": "Compresses and supports abdominal viscera; bilateral contraction flexes the trunk; unilateral contraction laterally flexes to the same side and rotates the trunk to the opposite side",
+      "fibre_direction": "Inferomedial ('hands in pockets')",
+      "refs": [
+        "linea_alba",
+        "tuberculum_pubicum",
+        "crista_iliaca",
+        "nn_thoracoabdominales",
+        "n_subcostalis",
+        "ligamentum_inguinale"
+      ],
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Hypaxial myotomes of the thoracic somites (paraxial mesoderm), migrating into the lateral body wall"
+      }
+    },
+    {
+      "id": "m_obliquus_internus",
+      "type": "muscle",
+      "name_la": "M. obliquus internus abdominis",
+      "name_en": "Internal oblique",
+      "synonyms": [
+        "Internal abdominal oblique"
+      ],
+      "origin": "Thoracolumbar fascia, anterior two-thirds of the iliac crest, and connective tissue deep to the lateral part of the inguinal ligament",
+      "insertion": "Inferior borders of ribs 10–12, linea alba, and pubic crest/pecten pubis via the conjoint tendon",
+      "innervation": "Thoraco-abdominal nerves (T7–T11), subcostal nerve (T12) and first lumbar nerve (L1, via iliohypogastric and ilioinguinal nerves)",
+      "action": "Compresses and supports abdominal viscera; bilateral contraction flexes the trunk; unilateral contraction laterally flexes and rotates the trunk to the same side",
+      "fibre_direction": "Superomedial, fanning out (roughly perpendicular to the external oblique)",
+      "refs": [
+        "crista_iliaca",
+        "ligamentum_inguinale",
+        "linea_alba",
+        "falx_inguinalis",
+        "pecten_ossis_pubis",
+        "crista_pubica"
+      ],
+      "review_notes": [
+        "Sources differ on the inguinal-ligament origin (lateral third in Moore, lateral two-thirds in older texts). Choose one convention."
+      ],
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Hypaxial myotomes of the lower thoracic and first lumbar somites"
+      }
+    },
+    {
+      "id": "m_transversus",
+      "type": "muscle",
+      "name_la": "M. transversus abdominis",
+      "name_en": "Transversus abdominis",
+      "synonyms": [
+        "Transverse abdominal muscle"
+      ],
+      "origin": "Internal surfaces of costal cartilages 7–12 (interdigitating with the diaphragm), thoracolumbar fascia, iliac crest, and connective tissue deep to the lateral part of the inguinal ligament",
+      "insertion": "Linea alba with the aponeurosis of the internal oblique, pubic crest and pecten pubis via the conjoint tendon",
+      "innervation": "Thoraco-abdominal nerves (T7–T11), subcostal nerve (T12) and first lumbar nerve (L1)",
+      "action": "Compresses and supports abdominal viscera",
+      "fibre_direction": "Predominantly horizontal",
+      "refs": [
+        "linea_alba",
+        "falx_inguinalis",
+        "crista_pubica",
+        "pecten_ossis_pubis"
+      ],
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Hypaxial myotomes of the lower thoracic and first lumbar somites"
+      }
+    },
+    {
+      "id": "m_rectus_abdominis",
+      "type": "muscle",
+      "name_la": "M. rectus abdominis",
+      "name_en": "Rectus abdominis",
+      "synonyms": [],
+      "origin": "Pubic symphysis and pubic crest",
+      "insertion": "Xiphoid process and costal cartilages 5–7",
+      "innervation": "Thoraco-abdominal nerves and subcostal nerve (anterior rami T7–T12), entering the rectus sheath from its lateral side",
+      "action": "Flexes the trunk (lumbar spine), compresses abdominal viscera, stabilises and controls tilt of the pelvis",
+      "blood_supply": "Superior epigastric artery (from internal thoracic) and inferior epigastric artery (from external iliac), which anastomose within the muscle",
+      "refs": [
+        "symphysis_pubica",
+        "crista_pubica",
+        "processus_xiphoideus",
+        "intersectiones_tendineae",
+        "a_epigastrica_superior",
+        "a_epigastrica_inferior"
+      ],
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Ventral tips of the hypaxial myotomes; the tendinous intersections are thought to reflect its segmental origin"
+      }
+    },
+    {
+      "id": "nn_thoracoabdominales",
+      "type": "nerve",
+      "name_la": "Nn. thoracoabdominales",
+      "name_en": "Thoraco-abdominal nerves",
+      "synonyms": [
+        "Lower intercostal nerves"
+      ],
+      "roots": "Anterior rami T7–T11",
+      "course": "Continue from the intercostal spaces into the abdominal wall, running in the neurovascular plane between internal oblique and transversus abdominis, then entering the rectus sheath from its lateral side",
+      "territory": "Anterolateral abdominal muscles and overlying skin in segmental bands; T10 supplies the periumbilical skin",
+      "short_la": "Nn. thoracoabdominales",
+      "short_en": "Thoraco-abdominal nerves",
+      "embryology": {
+        "germ_layer": "Ectoderm",
+        "origin": "Motor axons from basal-plate neurons of the neural tube; sensory neurons and Schwann cells from the neural crest"
+      }
+    },
+    {
+      "id": "n_subcostalis",
+      "type": "nerve",
+      "name_la": "N. subcostalis",
+      "name_en": "Subcostal nerve",
+      "synonyms": [],
+      "roots": "Anterior ramus T12",
+      "course": "Runs inferior to the 12th rib, then in the neurovascular plane of the abdominal wall"
+    },
+    {
+      "id": "n_iliohypogastricus",
+      "type": "nerve",
+      "name_la": "N. iliohypogastricus",
+      "name_en": "Iliohypogastric nerve",
+      "synonyms": [],
+      "roots": "L1 (from the lumbar plexus)",
+      "course": "Pierces transversus abdominis, runs between it and internal oblique, then pierces the internal oblique and finally the external oblique aponeurosis superior to the superficial inguinal ring",
+      "territory": "Anterior cutaneous branch: suprapubic skin; lateral cutaneous branch: skin of the superolateral gluteal region; motor to internal oblique and transversus"
+    },
+    {
+      "id": "n_ilioinguinalis",
+      "type": "nerve",
+      "name_la": "N. ilioinguinalis",
+      "name_en": "Ilioinguinal nerve",
+      "synonyms": [],
+      "roots": "L1 (from the lumbar plexus)",
+      "course": "Runs between internal oblique and transversus, pierces the internal oblique, traverses the inguinal canal (entering it by piercing the internal oblique, not through the deep ring) and exits through the superficial inguinal ring",
+      "territory": "Skin of the upper medial thigh, mons pubis and anterior scrotum or labium majus; motor to lowest fibres of internal oblique and transversus"
+    },
+    {
+      "id": "a_thoracica_interna",
+      "type": "artery",
+      "name_la": "A. thoracica interna",
+      "name_en": "Internal thoracic artery",
+      "synonyms": [
+        "Internal mammary artery"
+      ]
+    },
+    {
+      "id": "a_iliaca_externa",
+      "type": "artery",
+      "name_la": "A. iliaca externa",
+      "name_en": "External iliac artery",
+      "synonyms": []
+    },
+    {
+      "id": "a_epigastrica_superior",
+      "type": "artery",
+      "name_la": "A. epigastrica superior",
+      "name_en": "Superior epigastric artery",
+      "synonyms": [],
+      "from": "Internal thoracic artery (one of its two terminal branches; the other is the musculophrenic artery)",
+      "course": "Enters the rectus sheath superiorly and descends posterior to rectus abdominis",
+      "refs": [
+        "a_thoracica_interna"
+      ]
+    },
+    {
+      "id": "a_epigastrica_inferior",
+      "type": "artery",
+      "name_la": "A. epigastrica inferior",
+      "name_en": "Inferior epigastric artery",
+      "synonyms": [],
+      "from": "External iliac artery, just superior to the inguinal ligament",
+      "course": "Ascends in the extraperitoneal tissue medial to the deep inguinal ring, raises the lateral umbilical fold, and enters the rectus sheath near the arcuate line to run on the posterior surface of rectus abdominis",
+      "refs": [
+        "a_iliaca_externa",
+        "plica_umbilicalis_lateralis"
+      ]
+    },
+    {
+      "id": "plica_umbilicalis_mediana",
+      "type": "peritoneal_fold",
+      "name_la": "Plica umbilicalis mediana",
+      "name_en": "Median umbilical fold",
+      "synonyms": [],
+      "contents": "Median umbilical ligament (remnant of the urachus)",
+      "embryology": {
+        "germ_layer": "Endoderm (epithelium) and mesoderm",
+        "origin": "Urachus, the obliterated allantois that connected the fetal bladder to the umbilical cord",
+        "anomalies": "Patent urachus, urachal cyst, urachal sinus"
+      }
+    },
+    {
+      "id": "plica_umbilicalis_medialis",
+      "type": "peritoneal_fold",
+      "name_la": "Plica umbilicalis medialis",
+      "name_en": "Medial umbilical fold",
+      "synonyms": [],
+      "contents": "Medial umbilical ligament (obliterated part of the umbilical artery)",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Obliterated distal parts of the umbilical arteries; the proximal parts remain open as the superior vesical arteries"
+      }
+    },
+    {
+      "id": "plica_umbilicalis_lateralis",
+      "type": "peritoneal_fold",
+      "name_la": "Plica umbilicalis lateralis",
+      "name_en": "Lateral umbilical fold",
+      "synonyms": [
+        "Epigastric fold"
+      ],
+      "contents": "Inferior epigastric vessels"
+    },
+    {
+      "id": "trigonum_inguinale",
+      "type": "space",
+      "name_la": "Trigonum inguinale",
+      "name_en": "Inguinal triangle",
+      "synonyms": [
+        "Hesselbach's triangle"
+      ],
+      "definition": "Bounded medially by the lateral border of rectus abdominis, laterally by the inferior epigastric vessels and inferiorly by the inguinal ligament. Site of direct inguinal hernias."
+    },
+    {
+      "id": "anulus_inguinalis_profundus",
+      "type": "opening",
+      "name_la": "Anulus inguinalis profundus",
+      "name_en": "Deep inguinal ring",
+      "synonyms": [
+        "Internal inguinal ring"
+      ],
+      "definition": "Opening in the transversalis fascia, just above the midpoint of the inguinal ligament and lateral to the inferior epigastric vessels. Entrance to the inguinal canal and the route of indirect hernias.",
+      "embryology": {
+        "germ_layer": "—",
+        "origin": "Point where the processus vaginalis evaginated through the abdominal wall ahead of the descending testis",
+        "anomalies": "Patent processus vaginalis: indirect inguinal hernia or hydrocele"
+      }
+    },
+    {
+      "id": "vesica_urinaria",
+      "type": "organ",
+      "name_la": "Vesica urinaria",
+      "name_en": "Urinary bladder",
+      "synonyms": [
+        "Bladder"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_layers_lateral",
+      "text": "Layers of the lateral abdominal wall, superficial to deep: skin, fatty layer (Camper's), membranous layer (Scarpa's), external oblique, internal oblique, transversus abdominis, transversalis fascia, extraperitoneal fat, parietal peritoneum."
+    },
+    {
+      "id": "f_layers_midline",
+      "text": "Layers in a lower midline incision: skin, fatty layer (Camper's), membranous layer (Scarpa's), linea alba, transversalis fascia, extraperitoneal fat, parietal peritoneum."
+    },
+    {
+      "id": "f_rectus_sheath_above",
+      "text": "Above the arcuate line: anterior layer of the rectus sheath = external oblique aponeurosis + anterior lamina of the internal oblique aponeurosis; posterior layer = posterior lamina of the internal oblique aponeurosis + transversus aponeurosis."
+    },
+    {
+      "id": "f_rectus_sheath_below",
+      "text": "Below the arcuate line, all three aponeuroses pass anterior to rectus abdominis; posterior to the muscle lie only transversalis fascia, extraperitoneal fat and peritoneum."
+    },
+    {
+      "id": "f_neurovascular_plane",
+      "text": "The neurovascular plane of the abdominal wall lies between internal oblique and transversus abdominis."
+    },
+    {
+      "id": "f_umbilicus_t10",
+      "text": "The periumbilical skin is supplied by T10."
+    },
+    {
+      "id": "f_scarpa_attachment",
+      "text": "Scarpa's fascia fuses with the fascia lata just below the inguinal ligament and continues into the perineum as Colles' fascia, so fluid deep to it can spread to the abdominal wall but not into the thigh."
+    },
+    {
+      "id": "f_epigastric_anastomosis",
+      "text": "Superior and inferior epigastric arteries anastomose within rectus abdominis, providing a collateral route between subclavian and external iliac territories (e.g. in coarctation of the aorta)."
+    },
+    {
+      "id": "f_tendinous_intersections",
+      "text": "The tendinous intersections of rectus abdominis adhere to the anterior, not the posterior, layer of the rectus sheath."
+    },
+    {
+      "id": "f_linea_alba_incision",
+      "text": "A midline incision through the linea alba is relatively bloodless and denervates no muscle, because the segmental nerves enter rectus abdominis from the lateral side."
+    },
+    {
+      "id": "f_umbilical_folds",
+      "text": "Median fold: urachal remnant; medial folds: obliterated umbilical arteries; lateral folds: inferior epigastric vessels."
+    },
+    {
+      "id": "f_hesselbach",
+      "text": "Inguinal (Hesselbach's) triangle: rectus abdominis lateral border (medial), inferior epigastric vessels (lateral), inguinal ligament (inferior)."
+    },
+    {
+      "id": "f_direct_vs_indirect",
+      "text": "Direct inguinal hernias emerge medial to the inferior epigastric vessels; indirect hernias emerge lateral to them, through the deep inguinal ring."
+    },
+    {
+      "id": "f_port_epigastric",
+      "text": "Lower lateral laparoscopic ports are placed lateral to rectus abdominis under direct vision to avoid the inferior epigastric vessels, which are visible laparoscopically in the lateral umbilical fold."
+    },
+    {
+      "id": "f_mcburney_split",
+      "text": "In a McBurney (gridiron) incision, the external oblique aponeurosis is incised and the internal oblique and transversus are split along their fibres rather than divided."
+    },
+    {
+      "id": "f_pfannenstiel_layers",
+      "text": "Pfannenstiel incision: skin, Camper's and Scarpa's layers, anterior rectus sheath (divided transversely), recti separated in the midline (not divided), transversalis fascia, extraperitoneal fat, peritoneum."
+    },
+    {
+      "id": "f_spigelian",
+      "text": "A Spigelian hernia passes through the aponeurosis along the linea semilunaris, most commonly at or below the level of the arcuate line."
+    },
+    {
+      "id": "f_ilioinguinal_injury",
+      "text": "Lateral extension of low transverse incisions (e.g. Pfannenstiel) can injure the ilioinguinal or iliohypogastric nerve, causing chronic pain or numbness in their territory."
+    },
+    {
+      "id": "f_appendectomy_hernia",
+      "text": "Injury to the ilioinguinal or iliohypogastric nerve during appendectomy can weaken the lowest fibres of internal oblique and transversus, and has been associated with later right direct inguinal hernia.",
+      "review_notes": [
+        "Clinical association: reviewer to confirm framing and strength of evidence before publishing."
+      ]
+    },
+    {
+      "id": "f_dev_hypaxial",
+      "text": "The anterolateral abdominal muscles develop from hypaxial myotomes of the thoracic and first lumbar somites, which is why they keep a segmental innervation (T7–L1)."
+    },
+    {
+      "id": "f_dev_folding",
+      "text": "In week 4 the lateral body folds meet in the ventral midline and close the body wall; failure causes ventral body wall defects such as gastroschisis and ectopia cordis."
+    },
+    {
+      "id": "f_dev_midgut",
+      "text": "The midgut herniates physiologically into the umbilical cord from about week 6 and returns by about week 10; failure to return leaves an omphalocele, covered by a membranous sac."
+    },
+    {
+      "id": "f_dev_remnants",
+      "text": "Fetal remnants: allantois/urachus → median umbilical ligament; distal umbilical arteries → medial umbilical ligaments; umbilical vein → ligamentum teres hepatis; vitelline duct → normally disappears, may persist as a Meckel's diverticulum."
+    },
+    {
+      "id": "f_dev_urachus",
+      "text": "A patent urachus connects the bladder to the umbilicus and leaks urine from the umbilicus."
+    },
+    {
+      "id": "f_dev_processus",
+      "text": "A processus vaginalis that fails to close allows a congenital indirect inguinal hernia, or a hydrocele if only a narrow channel remains."
+    },
+    {
+      "id": "f_dev_germlayers_wall",
+      "text": "Abdominal wall: epidermis from surface ectoderm; dermis, muscles and parietal peritoneum from mesoderm; its nerves from the neural tube and neural crest (ectoderm)."
+    },
+    {
+      "id": "f_path_diastasis",
+      "text": "Diastasis recti is a widening of the linea alba with separation of the recti; there is no fascial defect, so it is not a true hernia."
+    },
+    {
+      "id": "f_path_epigastric",
+      "text": "Epigastric hernias pass through small defects in the linea alba between xiphoid and umbilicus, and often contain only preperitoneal fat."
+    },
+    {
+      "id": "f_path_rsh",
+      "text": "Rectus sheath haematoma usually comes from the inferior epigastric vessels; below the arcuate line no posterior sheath contains it, so it can spread into the preperitoneal and prevesical space."
+    },
+    {
+      "id": "f_path_incisional",
+      "text": "Incisional hernias are most common after midline laparotomy; small-bite closure with a suture-to-wound length ratio of at least 4:1 lowers the risk."
+    },
+    {
+      "id": "f_path_caput",
+      "text": "In portal hypertension, paraumbilical veins in the falciform ligament dilate and connect with superficial abdominal wall veins: caput medusae."
+    },
+    {
+      "id": "f_path_port",
+      "text": "Port sites of 10 mm or more need fascial closure to prevent port-site hernias."
+    },
+    {
+      "id": "f_tap_block",
+      "text": "A transversus abdominis plane (TAP) block places local anaesthetic in the neurovascular plane between internal oblique and transversus abdominis."
+    },
+    {
+      "id": "f_path_umbilical",
+      "text": "Adult umbilical and paraumbilical hernias are linked to raised intra-abdominal pressure: obesity, ascites, pregnancy."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "aw_l1",
+      "tier": 1,
+      "title": "Landmarks",
+      "goal": "Recognise the bony and surface landmarks that frame the abdominal wall."
+    },
+    {
+      "id": "aw_l2",
+      "tier": 1,
+      "title": "The muscles",
+      "goal": "Name and recognise the four main anterolateral abdominal muscles."
+    },
+    {
+      "id": "aw_l3",
+      "tier": 1,
+      "title": "Nerves and vessels",
+      "goal": "Name the segmental nerves and the epigastric arteries of the wall."
+    },
+    {
+      "id": "aw_l4",
+      "tier": 2,
+      "title": "Origins and insertions",
+      "goal": "Link each muscle to its attachments."
+    },
+    {
+      "id": "aw_l5",
+      "tier": 2,
+      "title": "Innervation, blood supply and action",
+      "goal": "Link each muscle to its nerves, vessels and function."
+    },
+    {
+      "id": "aw_l6",
+      "tier": 3,
+      "title": "Layers and the rectus sheath",
+      "goal": "Build the wall layer by layer, above and below the arcuate line."
+    },
+    {
+      "id": "aw_l7",
+      "tier": 3,
+      "title": "The wall from inside",
+      "goal": "Read the internal (laparoscopic) view of the lower anterior wall."
+    },
+    {
+      "id": "aw_dev",
+      "tier": 4,
+      "title": "Development and congenital defects",
+      "goal": "Explain the wall's anatomy and its congenital defects from how it forms."
+    },
+    {
+      "id": "aw_path",
+      "tier": 5,
+      "title": "Hernias, haematomas and other lesions",
+      "goal": "Recognise the acquired lesions of the abdominal wall and explain them from its anatomy."
+    },
+    {
+      "id": "aw_l8",
+      "tier": 6,
+      "title": "Incisions: what you cut",
+      "goal": "Know the layers traversed in common abdominal incisions."
+    },
+    {
+      "id": "aw_l9",
+      "tier": 6,
+      "title": "Structures at risk",
+      "goal": "Anticipate and avoid injury to nerves and vessels of the wall."
+    }
+  ],
+  "questions": [
+    {
+      "id": "aw_q001",
+      "lesson": "aw_l1",
+      "type": "identify_image",
+      "image": "img_aw_surface",
+      "target": "sias",
+      "prompt": "Tap the {{s:sias}}.",
+      "explanation": "The ASIS is the anterior end of the iliac crest and the lateral attachment of the inguinal ligament.",
+      "tests": [
+        "sias.identify"
+      ]
+    },
+    {
+      "id": "aw_q002",
+      "lesson": "aw_l1",
+      "type": "mcq",
+      "prompt": "The {{s:ligamentum_inguinale}} runs between which two points?",
+      "options": [
+        "{{s:sias}} and {{s:tuberculum_pubicum}}",
+        "{{s:sias}} and {{s:symphysis_pubica}}",
+        "{{s:crista_iliaca}} and {{s:crista_pubica}}",
+        "Anterior inferior iliac spine and {{s:tuberculum_pubicum}}"
+      ],
+      "correct": 0,
+      "explanation": "It is the inrolled inferior border of the external oblique aponeurosis, from the ASIS to the pubic tubercle.",
+      "tests": [
+        "ligamentum_inguinale.definition"
+      ],
+      "image": "img_aw_surface"
+    },
+    {
+      "id": "aw_q003",
+      "lesson": "aw_l1",
+      "type": "typed",
+      "answer_structure": "linea_alba",
+      "prompt": "Name the midline fibrous raphe that runs from the xiphoid process to the pubic symphysis.",
+      "explanation": "The linea alba is formed by the interlacing aponeuroses of the anterolateral abdominal muscles.",
+      "tests": [
+        "linea_alba.definition"
+      ]
+    },
+    {
+      "id": "aw_q004",
+      "lesson": "aw_l1",
+      "type": "identify_image",
+      "image": "img_aw_surface",
+      "target": "linea_semilunaris",
+      "prompt": "Tap the {{s:linea_semilunaris}}.",
+      "explanation": "The linea semilunaris marks the lateral border of the rectus sheath.",
+      "tests": [
+        "linea_semilunaris.identify"
+      ]
+    },
+    {
+      "id": "aw_q045",
+      "lesson": "aw_l1",
+      "type": "identify_image",
+      "image": "img_aw_surface",
+      "target": "tuberculum_pubicum",
+      "prompt": "Tap the {{s:tuberculum_pubicum}}.",
+      "explanation": "The medial attachment of the inguinal ligament. The superficial inguinal ring lies just superolateral to it.",
+      "tests": [
+        "tuberculum_pubicum.identify"
+      ]
+    },
+    {
+      "id": "aw_q063",
+      "lesson": "aw_l1",
+      "type": "identify_image",
+      "image": "img_aw_surface",
+      "target": "crista_iliaca",
+      "prompt": "Tap the {{s:crista_iliaca}}.",
+      "explanation": "The iliac crest runs back from the ASIS; its highest point lies at about the level of L4, the landmark for lumbar puncture.",
+      "tests": [
+        "crista_iliaca.identify"
+      ]
+    },
+    {
+      "id": "aw_q064",
+      "lesson": "aw_l1",
+      "type": "identify_image",
+      "image": "img_aw_surface",
+      "target": "processus_xiphoideus",
+      "prompt": "Tap the {{s:processus_xiphoideus}}.",
+      "explanation": "The upper end of the linea alba and of a midline laparotomy.",
+      "tests": [
+        "processus_xiphoideus.identify"
+      ]
+    },
+    {
+      "id": "aw_q065",
+      "lesson": "aw_l1",
+      "type": "mcq",
+      "prompt": "The {{s:linea_semilunaris}} marks:",
+      "options": [
+        "The lateral border of the rectus sheath",
+        "The midline of the abdomen",
+        "The lower edge of the posterior rectus sheath",
+        "The upper edge of the inguinal ligament"
+      ],
+      "correct": 0,
+      "explanation": "Lateral to it the three flat muscles are fleshy; medial to it they are aponeurotic.",
+      "tests": [
+        "linea_semilunaris.definition"
+      ]
+    },
+    {
+      "id": "aw_q066",
+      "lesson": "aw_l1",
+      "type": "typed",
+      "answer_structure": "sias",
+      "prompt": "Name the bony point you palpate to find McBurney's point and the lateral end of the inguinal ligament.",
+      "explanation": "The anterior superior iliac spine. McBurney's point lies one third of the way from the ASIS to the umbilicus.",
+      "tests": [
+        "sias.identify"
+      ]
+    },
+    {
+      "id": "aw_q005",
+      "lesson": "aw_l2",
+      "type": "order",
+      "prompt": "Order the muscles of the lateral abdominal wall from superficial to deep.",
+      "items": [
+        "{{s:m_obliquus_externus}}",
+        "{{s:m_obliquus_internus}}",
+        "{{s:m_transversus}}"
+      ],
+      "explanation": "External oblique, then internal oblique, then transversus abdominis.",
+      "tests": [
+        "f_layers_lateral"
+      ],
+      "layers": [
+        "m_obliquus_externus",
+        "m_obliquus_internus",
+        "m_transversus"
+      ]
+    },
+    {
+      "id": "aw_q006",
+      "lesson": "aw_l2",
+      "type": "mcq",
+      "prompt": "Which muscle has fibres running inferomedially, in the direction of hands placed in your front pockets?",
+      "options": [
+        "{{s:m_obliquus_externus}}",
+        "{{s:m_obliquus_internus}}",
+        "{{s:m_transversus}}",
+        "{{s:m_rectus_abdominis}}"
+      ],
+      "correct": 0,
+      "explanation": "The external oblique runs inferomedially; the internal oblique runs roughly perpendicular to it, superomedially.",
+      "tests": [
+        "m_obliquus_externus.fibre_direction"
+      ]
+    },
+    {
+      "id": "aw_q007",
+      "lesson": "aw_l2",
+      "type": "mcq",
+      "prompt": "Which muscle's fibres run predominantly horizontally?",
+      "options": [
+        "{{s:m_transversus}}",
+        "{{s:m_obliquus_internus}}",
+        "{{s:m_obliquus_externus}}",
+        "{{s:m_rectus_abdominis}}"
+      ],
+      "correct": 0,
+      "explanation": "Transversus abdominis is named for its horizontal fibres.",
+      "tests": [
+        "m_transversus.fibre_direction"
+      ]
+    },
+    {
+      "id": "aw_q008",
+      "lesson": "aw_l2",
+      "type": "identify_image",
+      "image": "img_aw_layers",
+      "target": "m_obliquus_internus",
+      "prompt": "In this section through the lateral abdominal wall, tap the {{s:m_obliquus_internus}}.",
+      "explanation": "Deep to the external oblique lies the internal oblique, its fibres fanning superomedially.",
+      "tests": [
+        "m_obliquus_internus.identify"
+      ]
+    },
+    {
+      "id": "aw_q009",
+      "lesson": "aw_l2",
+      "type": "typed",
+      "answer_structure": "m_obliquus_externus",
+      "answer_language": "la",
+      "prompt": "Give the Latin name of the external oblique muscle.",
+      "explanation": "M. obliquus externus abdominis.",
+      "tests": [
+        "m_obliquus_externus.name_la"
+      ]
+    },
+    {
+      "id": "aw_q046",
+      "lesson": "aw_l2",
+      "type": "identify_image",
+      "image": "img_aw_surface",
+      "target": "intersectiones_tendineae",
+      "prompt": "Tap the {{s:intersectiones_tendineae}}.",
+      "explanation": "Usually three: at the xiphoid, at the umbilicus and midway between. They give the 'six-pack' appearance.",
+      "tests": [
+        "intersectiones_tendineae.identify"
+      ]
+    },
+    {
+      "id": "aw_q067",
+      "lesson": "aw_l2",
+      "type": "identify_image",
+      "image": "img_aw_surface",
+      "target": "m_rectus_abdominis",
+      "prompt": "Tap the {{s:m_rectus_abdominis}}.",
+      "explanation": "Two vertical straps either side of the linea alba, enclosed in the rectus sheath.",
+      "tests": [
+        "m_rectus_abdominis.identify"
+      ]
+    },
+    {
+      "id": "aw_q068",
+      "lesson": "aw_l2",
+      "type": "mcq",
+      "prompt": "How many tendinous intersections does {{s:m_rectus_abdominis}} usually have?",
+      "options": [
+        "Three",
+        "One",
+        "Five",
+        "None; they are only seen in athletes"
+      ],
+      "correct": 0,
+      "explanation": "Usually three: near the xiphoid, at the umbilicus and midway between. More are occasionally present.",
+      "tests": [
+        "f_tendinous_intersections"
+      ]
+    },
+    {
+      "id": "aw_q069",
+      "lesson": "aw_l2",
+      "type": "typed",
+      "answer_structure": "m_obliquus_internus",
+      "answer_language": "la",
+      "prompt": "Give the Latin name of the internal oblique muscle.",
+      "explanation": "M. obliquus internus abdominis.",
+      "tests": [
+        "m_obliquus_internus.name_la"
+      ]
+    },
+    {
+      "id": "aw_q070",
+      "lesson": "aw_l2",
+      "type": "mcq",
+      "prompt": "Which muscle is shown in this plate?",
+      "options": [
+        "{{s:m_obliquus_externus}}",
+        "{{s:m_obliquus_internus}}",
+        "{{s:m_transversus}}",
+        "{{s:m_rectus_abdominis}}"
+      ],
+      "correct": 0,
+      "explanation": "Fibres from the lower ribs run inferomedially into a broad aponeurosis. Gray's Anatomy, 1918.",
+      "tests": [
+        "m_obliquus_externus.fibre_direction"
+      ],
+      "image": "img_gray392"
+    },
+    {
+      "id": "aw_q010",
+      "lesson": "aw_l3",
+      "type": "mcq",
+      "prompt": "Which spinal segment supplies the skin around the {{s:umbilicus}}?",
+      "options": [
+        "T10",
+        "T8",
+        "T12",
+        "L1"
+      ],
+      "correct": 0,
+      "explanation": "T10 is the classic umbilical dermatome, a useful landmark for referred periumbilical pain.",
+      "tests": [
+        "f_umbilicus_t10"
+      ],
+      "image": "img_aw_surface"
+    },
+    {
+      "id": "aw_q011",
+      "lesson": "aw_l3",
+      "type": "mcq",
+      "prompt": "In which plane do the {{s:nn_thoracoabdominales}} run through the lateral abdominal wall?",
+      "options": [
+        "Between {{s:m_obliquus_internus}} and {{s:m_transversus}}",
+        "Between {{s:m_obliquus_externus}} and {{s:m_obliquus_internus}}",
+        "Between {{s:m_transversus}} and {{s:fascia_transversalis}}",
+        "Deep to the {{s:fascia_transversalis}}"
+      ],
+      "correct": 0,
+      "explanation": "The neurovascular plane lies between internal oblique and transversus abdominis, comparable to the intercostal neurovascular plane.",
+      "tests": [
+        "f_neurovascular_plane"
+      ],
+      "image": "img_aw_layers"
+    },
+    {
+      "id": "aw_q012",
+      "lesson": "aw_l3",
+      "type": "mcq",
+      "prompt": "The {{s:a_epigastrica_inferior}} is a branch of the:",
+      "options": [
+        "{{s:a_iliaca_externa}}",
+        "Internal iliac artery",
+        "Femoral artery",
+        "{{s:a_thoracica_interna}}"
+      ],
+      "correct": 0,
+      "explanation": "It arises from the external iliac artery just superior to the inguinal ligament.",
+      "tests": [
+        "a_epigastrica_inferior.from"
+      ]
+    },
+    {
+      "id": "aw_q013",
+      "lesson": "aw_l3",
+      "type": "mcq",
+      "prompt": "The {{s:a_epigastrica_superior}} is a terminal branch of the:",
+      "options": [
+        "{{s:a_thoracica_interna}}",
+        "Musculophrenic artery",
+        "Posterior intercostal arteries",
+        "Abdominal aorta"
+      ],
+      "correct": 0,
+      "explanation": "The internal thoracic artery ends by dividing into the superior epigastric and musculophrenic arteries.",
+      "tests": [
+        "a_epigastrica_superior.from"
+      ]
+    },
+    {
+      "id": "aw_q014",
+      "lesson": "aw_l3",
+      "type": "match",
+      "prompt": "Match each nerve to its cutaneous territory.",
+      "pairs": [
+        [
+          "T10 (thoraco-abdominal nerve)",
+          "Periumbilical skin"
+        ],
+        [
+          "{{s:n_iliohypogastricus}}",
+          "Suprapubic skin"
+        ],
+        [
+          "{{s:n_ilioinguinalis}}",
+          "Upper medial thigh and anterior scrotum / labium majus"
+        ]
+      ],
+      "explanation": "Both iliohypogastric and ilioinguinal are L1, but the ilioinguinal travels through the inguinal canal to reach the thigh and external genitalia.",
+      "tests": [
+        "f_umbilicus_t10",
+        "n_iliohypogastricus.territory",
+        "n_ilioinguinalis.territory"
+      ]
+    },
+    {
+      "id": "aw_q071",
+      "lesson": "aw_l3",
+      "type": "mcq",
+      "prompt": "The {{s:nn_thoracoabdominales}} are the continuations of which nerves?",
+      "options": [
+        "The intercostal nerves T7–T11",
+        "The dorsal rami of T7–T11",
+        "The phrenic nerves",
+        "Branches of the lumbar plexus"
+      ],
+      "correct": 0,
+      "explanation": "Beyond the costal margin the lower intercostal nerves continue into the abdominal wall in the same neurovascular plane.",
+      "tests": [
+        "nn_thoracoabdominales.roots"
+      ]
+    },
+    {
+      "id": "aw_q072",
+      "lesson": "aw_l3",
+      "type": "mcq",
+      "prompt": "The {{s:n_iliohypogastricus}} and {{s:n_ilioinguinalis}} arise from:",
+      "options": [
+        "The lumbar plexus, L1",
+        "The intercostal nerves T11–T12",
+        "The sacral plexus",
+        "The femoral nerve"
+      ],
+      "correct": 0,
+      "explanation": "Both are L1 branches that emerge at the lateral border of psoas and cross quadratus lumborum.",
+      "tests": [
+        "n_iliohypogastricus.roots",
+        "n_ilioinguinalis.roots"
+      ]
+    },
+    {
+      "id": "aw_q073",
+      "lesson": "aw_l3",
+      "type": "mcq",
+      "prompt": "Where does the {{s:a_epigastrica_inferior}} enter the rectus sheath?",
+      "options": [
+        "Near the arcuate line, onto the posterior surface of rectus",
+        "At the umbilicus, through the linea alba",
+        "At the costal margin",
+        "It never enters the rectus sheath"
+      ],
+      "correct": 0,
+      "explanation": "It ascends in the extraperitoneal tissue, crosses the arcuate line and runs on the back of rectus.",
+      "tests": [
+        "a_epigastrica_inferior.course"
+      ]
+    },
+    {
+      "id": "aw_q015",
+      "lesson": "aw_l4",
+      "type": "mcq",
+      "prompt": "Which muscle originates from the external surfaces of ribs 5–12?",
+      "options": [
+        "{{s:m_obliquus_externus}}",
+        "{{s:m_obliquus_internus}}",
+        "{{s:m_transversus}}",
+        "{{s:m_rectus_abdominis}}"
+      ],
+      "correct": 0,
+      "explanation": "The external oblique arises from the external surfaces of the lower eight ribs, interdigitating with serratus anterior.",
+      "tests": [
+        "m_obliquus_externus.origin"
+      ]
+    },
+    {
+      "id": "aw_q016",
+      "lesson": "aw_l4",
+      "type": "mcq",
+      "prompt": "Where does {{s:m_rectus_abdominis}} insert?",
+      "options": [
+        "{{s:processus_xiphoideus}} and costal cartilages 5–7",
+        "Internal surfaces of costal cartilages 7–12",
+        "Inferior borders of ribs 10–12",
+        "{{s:processus_xiphoideus}} only"
+      ],
+      "correct": 0,
+      "explanation": "Rectus runs from the pubic symphysis and pubic crest up to the xiphoid process and costal cartilages 5–7.",
+      "tests": [
+        "m_rectus_abdominis.insertion"
+      ]
+    },
+    {
+      "id": "aw_q017",
+      "lesson": "aw_l4",
+      "type": "mcq",
+      "prompt": "Which muscle inserts on the inferior borders of ribs 10–12?",
+      "options": [
+        "{{s:m_obliquus_internus}}",
+        "{{s:m_obliquus_externus}}",
+        "{{s:m_transversus}}",
+        "{{s:m_rectus_abdominis}}"
+      ],
+      "correct": 0,
+      "explanation": "The posterior fibres of the internal oblique ascend to the lower three ribs.",
+      "tests": [
+        "m_obliquus_internus.insertion"
+      ]
+    },
+    {
+      "id": "aw_q018",
+      "lesson": "aw_l4",
+      "type": "mcq",
+      "prompt": "Which two muscles form the {{s:falx_inguinalis}}?",
+      "options": [
+        "{{s:m_obliquus_internus}} and {{s:m_transversus}}",
+        "{{s:m_obliquus_externus}} and {{s:m_obliquus_internus}}",
+        "{{s:m_obliquus_externus}} and {{s:m_transversus}}",
+        "{{s:m_rectus_abdominis}} and {{s:m_transversus}}"
+      ],
+      "correct": 0,
+      "explanation": "The lowest aponeurotic fibres of internal oblique and transversus combine and insert on the pubic crest and pecten pubis.",
+      "tests": [
+        "falx_inguinalis.definition"
+      ]
+    },
+    {
+      "id": "aw_q019",
+      "lesson": "aw_l4",
+      "type": "mcq",
+      "prompt": "The {{s:ligamentum_inguinale}} is formed by the aponeurosis of which muscle?",
+      "options": [
+        "{{s:m_obliquus_externus}}",
+        "{{s:m_obliquus_internus}}",
+        "{{s:m_transversus}}",
+        "{{s:m_rectus_abdominis}}"
+      ],
+      "correct": 0,
+      "explanation": "It is the thickened, inrolled inferior border of the external oblique aponeurosis.",
+      "tests": [
+        "ligamentum_inguinale.definition"
+      ]
+    },
+    {
+      "id": "aw_q020",
+      "lesson": "aw_l4",
+      "type": "mcq",
+      "prompt": "Which muscle arises from the internal surfaces of costal cartilages 7–12, interdigitating with the diaphragm?",
+      "options": [
+        "{{s:m_transversus}}",
+        "{{s:m_obliquus_internus}}",
+        "{{s:m_obliquus_externus}}",
+        "{{s:m_rectus_abdominis}}"
+      ],
+      "correct": 0,
+      "explanation": "Transversus abdominis arises from the inner surface of the lower costal cartilages, where it interdigitates with the costal part of the diaphragm.",
+      "tests": [
+        "m_transversus.origin"
+      ]
+    },
+    {
+      "id": "aw_q074",
+      "lesson": "aw_l4",
+      "type": "mcq",
+      "prompt": "Which muscle originates from the {{s:symphysis_pubica}} and {{s:crista_pubica}}?",
+      "options": [
+        "{{s:m_rectus_abdominis}}",
+        "{{s:m_transversus}}",
+        "{{s:m_obliquus_internus}}",
+        "{{s:m_obliquus_externus}}"
+      ],
+      "correct": 0,
+      "explanation": "Rectus runs from the pubis up to the xiphoid process and costal cartilages 5–7.",
+      "tests": [
+        "m_rectus_abdominis.origin"
+      ]
+    },
+    {
+      "id": "aw_q075",
+      "lesson": "aw_l4",
+      "type": "match",
+      "prompt": "Match each muscle to its insertion.",
+      "pairs": [
+        [
+          "{{s:m_obliquus_externus}}",
+          "Linea alba, pubic tubercle, anterior iliac crest"
+        ],
+        [
+          "{{s:m_obliquus_internus}}",
+          "Ribs 10–12, linea alba, conjoint tendon"
+        ],
+        [
+          "{{s:m_rectus_abdominis}}",
+          "Xiphoid process, costal cartilages 5–7"
+        ]
+      ],
+      "explanation": "The flat muscles all end in the linea alba; only the internal oblique also reaches the lower ribs.",
+      "tests": [
+        "m_obliquus_externus.insertion",
+        "m_obliquus_internus.insertion",
+        "m_rectus_abdominis.insertion"
+      ]
+    },
+    {
+      "id": "aw_q076",
+      "lesson": "aw_l4",
+      "type": "mcq",
+      "prompt": "Which muscle arises from both the thoracolumbar fascia and the internal surfaces of costal cartilages 7–12?",
+      "options": [
+        "{{s:m_transversus}}",
+        "{{s:m_obliquus_internus}}",
+        "{{s:m_obliquus_externus}}",
+        "{{s:m_rectus_abdominis}}"
+      ],
+      "correct": 0,
+      "explanation": "The internal oblique also uses the thoracolumbar fascia, but not the inner surface of the costal cartilages.",
+      "tests": [
+        "m_transversus.origin"
+      ]
+    },
+    {
+      "id": "aw_q021",
+      "lesson": "aw_l5",
+      "type": "mcq",
+      "prompt": "Unilateral contraction of the right {{s:m_obliquus_externus}} rotates the trunk to the:",
+      "options": [
+        "Left (opposite side)",
+        "Right (same side)",
+        "It does not rotate the trunk",
+        "It only flexes the trunk"
+      ],
+      "correct": 0,
+      "explanation": "The external oblique rotates the trunk to the opposite side, working together with the contralateral internal oblique.",
+      "tests": [
+        "m_obliquus_externus.action"
+      ]
+    },
+    {
+      "id": "aw_q022",
+      "lesson": "aw_l5",
+      "type": "mcq",
+      "prompt": "Which muscle's main action is compression and support of the abdominal viscera, with little effect on trunk movement?",
+      "options": [
+        "{{s:m_transversus}}",
+        "{{s:m_rectus_abdominis}}",
+        "{{s:m_obliquus_externus}}",
+        "{{s:m_obliquus_internus}}"
+      ],
+      "correct": 0,
+      "explanation": "Its horizontal fibres act like a corset, raising intra-abdominal pressure.",
+      "tests": [
+        "m_transversus.action"
+      ]
+    },
+    {
+      "id": "aw_q023",
+      "lesson": "aw_l5",
+      "type": "mcq",
+      "prompt": "Which spinal segment does NOT contribute to the innervation of {{s:m_obliquus_internus}}?",
+      "options": [
+        "L3",
+        "T7",
+        "T12",
+        "L1"
+      ],
+      "correct": 0,
+      "explanation": "The internal oblique is supplied by T7–T11 (thoraco-abdominal), T12 (subcostal) and L1 (iliohypogastric and ilioinguinal).",
+      "tests": [
+        "m_obliquus_internus.innervation"
+      ]
+    },
+    {
+      "id": "aw_q024",
+      "lesson": "aw_l5",
+      "type": "mcq",
+      "prompt": "Within {{s:m_rectus_abdominis}}, the {{s:a_epigastrica_superior}} anastomoses with the:",
+      "options": [
+        "{{s:a_epigastrica_inferior}}",
+        "Superficial epigastric artery",
+        "Deep circumflex iliac artery",
+        "Lumbar arteries"
+      ],
+      "correct": 0,
+      "explanation": "This anastomosis links the subclavian and external iliac territories and can become a major collateral pathway in coarctation of the aorta.",
+      "tests": [
+        "f_epigastric_anastomosis"
+      ]
+    },
+    {
+      "id": "aw_q077",
+      "lesson": "aw_l5",
+      "type": "mcq",
+      "prompt": "Which muscle rotates the trunk to the same side when it contracts on one side?",
+      "options": [
+        "{{s:m_obliquus_internus}}",
+        "{{s:m_obliquus_externus}}",
+        "{{s:m_transversus}}",
+        "{{s:m_rectus_abdominis}}"
+      ],
+      "correct": 0,
+      "explanation": "Right internal oblique and left external oblique work together to turn the trunk to the right.",
+      "tests": [
+        "m_obliquus_internus.action"
+      ]
+    },
+    {
+      "id": "aw_q078",
+      "lesson": "aw_l5",
+      "type": "mcq",
+      "prompt": "The main action of {{s:m_rectus_abdominis}} on the spine is:",
+      "options": [
+        "Flexion of the lumbar spine",
+        "Extension of the lumbar spine",
+        "Rotation to the opposite side",
+        "Lateral flexion only"
+      ],
+      "correct": 0,
+      "explanation": "It also stabilises the pelvis and raises intra-abdominal pressure.",
+      "tests": [
+        "m_rectus_abdominis.action"
+      ]
+    },
+    {
+      "id": "aw_q079",
+      "lesson": "aw_l5",
+      "type": "match",
+      "prompt": "Match each muscle to its fibre direction.",
+      "pairs": [
+        [
+          "{{s:m_obliquus_externus}}",
+          "Inferomedial, like hands in pockets"
+        ],
+        [
+          "{{s:m_obliquus_internus}}",
+          "Superomedial, fanning"
+        ],
+        [
+          "{{s:m_transversus}}",
+          "Horizontal"
+        ],
+        [
+          "{{s:m_rectus_abdominis}}",
+          "Vertical"
+        ]
+      ],
+      "explanation": "In a gridiron incision each layer is split along its own fibre direction.",
+      "tests": [
+        "m_obliquus_externus.fibre_direction",
+        "m_obliquus_internus.fibre_direction",
+        "m_transversus.fibre_direction"
+      ]
+    },
+    {
+      "id": "aw_q025",
+      "lesson": "aw_l6",
+      "type": "order",
+      "prompt": "Order the layers of the lateral abdominal wall from superficial to deep.",
+      "items": [
+        "{{s:cutis}}",
+        "{{s:panniculus_adiposus}}",
+        "{{s:stratum_membranosum}}",
+        "{{s:m_obliquus_externus}}",
+        "{{s:m_obliquus_internus}}",
+        "{{s:m_transversus}}",
+        "{{s:fascia_transversalis}}",
+        "{{s:fascia_extraperitonealis}}",
+        "{{s:peritoneum_parietale}}"
+      ],
+      "explanation": "Nine layers from skin to peritoneum. Each is a potential surgical plane.",
+      "tests": [
+        "f_layers_lateral"
+      ],
+      "layers": [
+        "cutis",
+        "panniculus_adiposus",
+        "stratum_membranosum",
+        "m_obliquus_externus",
+        "m_obliquus_internus",
+        "m_transversus",
+        "fascia_transversalis",
+        "fascia_extraperitonealis",
+        "peritoneum_parietale"
+      ]
+    },
+    {
+      "id": "aw_q026",
+      "lesson": "aw_l6",
+      "type": "mcq",
+      "image": "img_aw_section_above",
+      "prompt": "Above the {{s:linea_arcuata}}, the posterior layer of the {{s:vagina_recti}} is formed by:",
+      "options": [
+        "Posterior lamina of the internal oblique aponeurosis + transversus aponeurosis",
+        "External oblique aponeurosis + internal oblique aponeurosis",
+        "Transversus aponeurosis only",
+        "{{s:fascia_transversalis}} only"
+      ],
+      "correct": 0,
+      "explanation": "The internal oblique aponeurosis splits around rectus. Its posterior lamina joins the transversus aponeurosis behind the muscle.",
+      "tests": [
+        "f_rectus_sheath_above"
+      ]
+    },
+    {
+      "id": "aw_q027",
+      "lesson": "aw_l6",
+      "type": "mcq",
+      "image": "img_aw_section_below",
+      "prompt": "Below the {{s:linea_arcuata}}, what lies directly posterior to {{s:m_rectus_abdominis}}?",
+      "options": [
+        "{{s:fascia_transversalis}}",
+        "Transversus aponeurosis",
+        "Posterior lamina of the internal oblique aponeurosis",
+        "{{s:peritoneum_parietale}} directly"
+      ],
+      "correct": 0,
+      "explanation": "Below the arcuate line all aponeuroses pass anteriorly, leaving only transversalis fascia, extraperitoneal fat and peritoneum behind rectus.",
+      "tests": [
+        "f_rectus_sheath_below"
+      ]
+    },
+    {
+      "id": "aw_q028",
+      "lesson": "aw_l6",
+      "type": "mcq",
+      "prompt": "A patient ruptures the spongy urethra below the perineal membrane. Extravasated urine collects deep to {{s:stratum_membranosum}}. Where can it spread?",
+      "options": [
+        "Into the scrotum, penis and lower anterior abdominal wall, but not the thigh",
+        "Into the thigh along the femoral sheath",
+        "Into the retroperitoneum",
+        "Into the peritoneal cavity"
+      ],
+      "correct": 0,
+      "explanation": "Scarpa's fascia fuses with the fascia lata just below the inguinal ligament, blocking spread into the thigh, and is continuous with Colles' fascia in the perineum.",
+      "tests": [
+        "f_scarpa_attachment"
+      ]
+    },
+    {
+      "id": "aw_q029",
+      "lesson": "aw_l6",
+      "type": "mcq",
+      "prompt": "What does the {{s:linea_arcuata}} mark?",
+      "options": [
+        "The inferior limit of the aponeurotic posterior layer of the rectus sheath",
+        "The lateral border of the rectus sheath",
+        "The lower border of the external oblique aponeurosis",
+        "The upper limit of the anterior rectus sheath"
+      ],
+      "correct": 0,
+      "explanation": "Below it, the posterior wall of the sheath consists only of transversalis fascia. The lateral border of the sheath is the linea semilunaris.",
+      "tests": [
+        "linea_arcuata.definition"
+      ]
+    },
+    {
+      "id": "aw_q030",
+      "lesson": "aw_l6",
+      "type": "mcq",
+      "prompt": "The {{s:intersectiones_tendineae}} are firmly adherent to which structure?",
+      "options": [
+        "The anterior layer of the rectus sheath",
+        "The posterior layer of the rectus sheath",
+        "The linea alba",
+        "The transversalis fascia"
+      ],
+      "correct": 0,
+      "explanation": "Rectus can therefore be lifted off the posterior sheath easily, but must be sharply dissected off the anterior sheath at each intersection.",
+      "tests": [
+        "f_tendinous_intersections"
+      ],
+      "image": "img_aw_surface"
+    },
+    {
+      "id": "aw_q047",
+      "lesson": "aw_l6",
+      "type": "identify_image",
+      "image": "img_aw_layers",
+      "target": "fascia_transversalis",
+      "prompt": "Tap the {{s:fascia_transversalis}}.",
+      "explanation": "The thin fascial layer on the deep surface of transversus abdominis, just superficial to the extraperitoneal fat.",
+      "tests": [
+        "f_layers_lateral"
+      ]
+    },
+    {
+      "id": "aw_q048",
+      "lesson": "aw_l6",
+      "type": "identify_image",
+      "image": "img_aw_section_below",
+      "target": "fascia_transversalis",
+      "prompt": "This section lies below the arcuate line. Tap the layer directly posterior to {{s:m_rectus_abdominis}}.",
+      "explanation": "Below the arcuate line, only the transversalis fascia separates rectus from the extraperitoneal fat and peritoneum.",
+      "tests": [
+        "f_rectus_sheath_below"
+      ]
+    },
+    {
+      "id": "aw_q080",
+      "lesson": "aw_l6",
+      "type": "identify_image",
+      "image": "img_aw_section_above",
+      "target": "linea_alba",
+      "prompt": "Tap the {{s:linea_alba}} in this section.",
+      "explanation": "All the aponeuroses meet and interlace in the midline.",
+      "tests": [
+        "linea_alba.definition"
+      ]
+    },
+    {
+      "id": "aw_q081",
+      "lesson": "aw_l6",
+      "type": "mcq",
+      "prompt": "Which subcutaneous layer of the lower abdominal wall is strong enough to hold sutures?",
+      "options": [
+        "{{s:stratum_membranosum}}",
+        "{{s:panniculus_adiposus}}",
+        "{{s:fascia_extraperitonealis}}",
+        "Neither; only the skin holds sutures"
+      ],
+      "correct": 0,
+      "explanation": "Scarpa's fascia is often closed as a separate layer to reduce dead space.",
+      "tests": [
+        "stratum_membranosum.definition"
+      ]
+    },
+    {
+      "id": "aw_q082",
+      "lesson": "aw_l6",
+      "type": "mcq",
+      "prompt": "Above the costal margin, what lies directly posterior to {{s:m_rectus_abdominis}}?",
+      "options": [
+        "Costal cartilages 5–7",
+        "The posterior rectus sheath",
+        "The transversalis fascia only",
+        "The diaphragm"
+      ],
+      "correct": 0,
+      "explanation": "Superior to the costal margin the posterior wall of the sheath is deficient and rectus lies on the costal cartilages.",
+      "tests": [
+        "f_rectus_sheath_above"
+      ]
+    },
+    {
+      "id": "aw_q083",
+      "lesson": "aw_l6",
+      "type": "mcq",
+      "prompt": "What does this plate show the internal oblique aponeurosis doing above the arcuate line?",
+      "options": [
+        "Splitting to enclose rectus abdominis",
+        "Passing entirely behind rectus abdominis",
+        "Passing entirely in front of rectus abdominis",
+        "Ending at the linea semilunaris"
+      ],
+      "correct": 0,
+      "explanation": "Gray's Anatomy (1918), diagram of the sheath above the arcuate line. Compare it with the schematic in this lesson.",
+      "tests": [
+        "f_rectus_sheath_above"
+      ],
+      "image": "img_gray399"
+    },
+    {
+      "id": "aw_q084",
+      "lesson": "aw_l6",
+      "type": "mcq",
+      "prompt": "In this plate below the arcuate line, where do all three aponeuroses pass?",
+      "options": [
+        "Anterior to rectus abdominis",
+        "Posterior to rectus abdominis",
+        "Split around rectus",
+        "They end at the linea semilunaris"
+      ],
+      "correct": 0,
+      "explanation": "Gray's Anatomy (1918). Behind rectus only transversalis fascia remains.",
+      "tests": [
+        "f_rectus_sheath_below"
+      ],
+      "image": "img_gray400",
+      "review_notes": [
+        "Confirm that Gray400 shows the section below the arcuate line once downloaded."
+      ]
+    },
+    {
+      "id": "aw_q031",
+      "lesson": "aw_l7",
+      "type": "mcq",
+      "image": "img_aw_inner",
+      "prompt": "Viewed from inside the abdomen, the {{s:plica_umbilicalis_lateralis}} is raised by:",
+      "options": [
+        "The inferior epigastric vessels",
+        "The obliterated umbilical artery",
+        "The urachal remnant",
+        "The ductus deferens"
+      ],
+      "correct": 0,
+      "explanation": "Hence its synonym, the epigastric fold.",
+      "tests": [
+        "f_umbilical_folds"
+      ]
+    },
+    {
+      "id": "aw_q032",
+      "lesson": "aw_l7",
+      "type": "match",
+      "image": "img_aw_inner",
+      "prompt": "Match each umbilical fold to what it contains.",
+      "pairs": [
+        [
+          "{{s:plica_umbilicalis_mediana}}",
+          "Urachal remnant (median umbilical ligament)"
+        ],
+        [
+          "{{s:plica_umbilicalis_medialis}}",
+          "Obliterated umbilical artery"
+        ],
+        [
+          "{{s:plica_umbilicalis_lateralis}}",
+          "Inferior epigastric vessels"
+        ]
+      ],
+      "explanation": "One median fold, and paired medial and lateral folds.",
+      "tests": [
+        "f_umbilical_folds"
+      ]
+    },
+    {
+      "id": "aw_q033",
+      "lesson": "aw_l7",
+      "type": "mcq",
+      "prompt": "What are the borders of the {{s:trigonum_inguinale}}?",
+      "options": [
+        "Lateral border of rectus abdominis, inferior epigastric vessels, inguinal ligament",
+        "Linea alba, inferior epigastric vessels, pubic crest",
+        "Lateral border of rectus abdominis, deep inguinal ring, iliac crest",
+        "Medial umbilical fold, lateral umbilical fold, inguinal ligament"
+      ],
+      "correct": 0,
+      "explanation": "Rectus medially, inferior epigastric vessels laterally, inguinal ligament inferiorly.",
+      "tests": [
+        "f_hesselbach"
+      ],
+      "image": "img_aw_inner"
+    },
+    {
+      "id": "aw_q034",
+      "lesson": "aw_l7",
+      "type": "mcq",
+      "image": "img_aw_inner",
+      "prompt": "During a laparoscopic hernia repair you see a defect medial to the inferior epigastric vessels. What type of hernia is this?",
+      "options": [
+        "Direct inguinal hernia",
+        "Indirect inguinal hernia",
+        "Femoral hernia",
+        "Spigelian hernia"
+      ],
+      "correct": 0,
+      "explanation": "Direct hernias emerge through the inguinal triangle, medial to the vessels. Indirect hernias pass through the deep ring, lateral to them.",
+      "tests": [
+        "f_direct_vs_indirect"
+      ]
+    },
+    {
+      "id": "aw_q049",
+      "lesson": "aw_l7",
+      "type": "identify_image",
+      "image": "img_aw_inner",
+      "target": "plica_umbilicalis_lateralis",
+      "prompt": "Laparoscopic view of the lower anterior wall. Tap the fold that contains the inferior epigastric vessels.",
+      "explanation": "The lateral umbilical fold. Always identify it before placing lower lateral ports.",
+      "tests": [
+        "f_umbilical_folds"
+      ]
+    },
+    {
+      "id": "aw_q050",
+      "lesson": "aw_l7",
+      "type": "identify_image",
+      "image": "img_aw_inner",
+      "target": "trigonum_inguinale",
+      "prompt": "Tap the region where a direct inguinal hernia emerges.",
+      "explanation": "The inguinal (Hesselbach's) triangle, medial to the inferior epigastric vessels.",
+      "tests": [
+        "f_hesselbach",
+        "f_direct_vs_indirect"
+      ]
+    },
+    {
+      "id": "aw_q051",
+      "lesson": "aw_l7",
+      "type": "identify_image",
+      "image": "img_aw_inner",
+      "target": "anulus_inguinalis_profundus",
+      "prompt": "Tap the {{s:anulus_inguinalis_profundus}}.",
+      "explanation": "Lateral to the inferior epigastric vessels. An indirect hernia enters the inguinal canal here.",
+      "tests": [
+        "anulus_inguinalis_profundus.definition"
+      ]
+    },
+    {
+      "id": "aw_q085",
+      "lesson": "aw_l7",
+      "type": "identify_image",
+      "image": "img_aw_inner",
+      "target": "plica_umbilicalis_medialis",
+      "prompt": "Tap a {{s:plica_umbilicalis_medialis}}.",
+      "explanation": "Raised by the obliterated umbilical artery, between the median and lateral folds.",
+      "tests": [
+        "f_umbilical_folds"
+      ]
+    },
+    {
+      "id": "aw_q086",
+      "lesson": "aw_l7",
+      "type": "mcq",
+      "prompt": "What is the shallow fossa between the medial and lateral umbilical folds called, and what hernia appears there?",
+      "options": [
+        "Medial inguinal fossa; direct inguinal hernia",
+        "Lateral inguinal fossa; indirect inguinal hernia",
+        "Supravesical fossa; femoral hernia",
+        "Medial inguinal fossa; femoral hernia"
+      ],
+      "correct": 0,
+      "explanation": "It corresponds to the inguinal triangle. The lateral inguinal fossa, lateral to the lateral fold, holds the deep ring.",
+      "tests": [
+        "f_direct_vs_indirect"
+      ]
+    },
+    {
+      "id": "aw_q052",
+      "lesson": "aw_dev",
+      "type": "explore",
+      "image": "img_aw_inner",
+      "prompt": "The inside of the abdominal wall is a record of fetal life. Step through each fold.",
+      "stages": [
+        {
+          "highlight": [
+            "plica_umbilicalis_mediana"
+          ],
+          "title": "Median umbilical fold",
+          "text": "The urachus: the obliterated allantois, which connected the fetal bladder to the umbilical cord."
+        },
+        {
+          "highlight": [
+            "plica_umbilicalis_medialis"
+          ],
+          "title": "Medial umbilical folds",
+          "text": "The umbilical arteries carried blood from the fetus to the placenta. After birth their distal parts close; the proximal parts stay open as the superior vesical arteries."
+        },
+        {
+          "highlight": [
+            "plica_umbilicalis_lateralis"
+          ],
+          "title": "Lateral umbilical folds",
+          "text": "Not a fetal remnant. These folds are raised by the inferior epigastric vessels, which stay active throughout life."
+        },
+        {
+          "highlight": [
+            "anulus_inguinalis_profundus"
+          ],
+          "title": "Deep inguinal ring",
+          "text": "Where the processus vaginalis pushed through the wall ahead of the descending testis. If it stays open, an indirect hernia can follow the same route."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "aw_q053",
+      "lesson": "aw_dev",
+      "type": "mcq",
+      "prompt": "From which embryonic tissue do the anterolateral abdominal muscles develop?",
+      "options": [
+        "Hypaxial myotomes of the somites (paraxial mesoderm)",
+        "Splanchnic layer of lateral plate mesoderm",
+        "Neural crest",
+        "Intermediate mesoderm"
+      ],
+      "correct": 0,
+      "explanation": "Muscle precursors from the hypaxial part of the somites migrate into the body wall. The connective tissue around them comes from the somatic lateral plate mesoderm.",
+      "tests": [
+        "f_dev_hypaxial"
+      ]
+    },
+    {
+      "id": "aw_q054",
+      "lesson": "aw_dev",
+      "type": "mcq",
+      "prompt": "Why are the muscles and skin of the abdominal wall supplied in segmental bands from T7 to L1?",
+      "options": [
+        "They develop from segmented somites, each keeping its own spinal nerve",
+        "Each band has its own segmental artery that guides the nerve",
+        "The nerves follow the tendinous intersections",
+        "The dermatomes are drawn by the lateral body folds"
+      ],
+      "correct": 0,
+      "explanation": "Each somite brings its spinal nerve along as its cells migrate, so the adult wall keeps the segmental pattern of the embryo.",
+      "tests": [
+        "f_dev_hypaxial",
+        "f_umbilicus_t10"
+      ]
+    },
+    {
+      "id": "aw_q055",
+      "lesson": "aw_dev",
+      "type": "sort",
+      "prompt": "Sort each tissue by the germ layer it comes from.",
+      "categories": [
+        {
+          "id": "ecto",
+          "label": "Ectoderm"
+        },
+        {
+          "id": "meso",
+          "label": "Mesoderm"
+        },
+        {
+          "id": "endo",
+          "label": "Endoderm"
+        }
+      ],
+      "items": [
+        {
+          "text": "Epidermis of the abdominal wall",
+          "cat": "ecto"
+        },
+        {
+          "text": "Dermis of the anterior abdominal wall",
+          "cat": "meso"
+        },
+        {
+          "text": "{{s:m_transversus}}",
+          "cat": "meso"
+        },
+        {
+          "text": "{{s:peritoneum_parietale}}",
+          "cat": "meso"
+        },
+        {
+          "text": "Sensory neurons of the T10 spinal ganglion",
+          "cat": "ecto"
+        },
+        {
+          "text": "Motor neurons supplying {{s:m_rectus_abdominis}}",
+          "cat": "ecto"
+        },
+        {
+          "text": "Mucosa of a Meckel's diverticulum",
+          "cat": "endo"
+        },
+        {
+          "text": "Lining of the urinary bladder",
+          "cat": "endo"
+        }
+      ],
+      "explanation": "Nerves are ectoderm: motor neurons from the neural tube, sensory neurons from the neural crest. The gut and bladder linings are endoderm.",
+      "tests": [
+        "f_dev_germlayers_wall"
+      ]
+    },
+    {
+      "id": "aw_q056",
+      "lesson": "aw_dev",
+      "type": "match",
+      "prompt": "Match each fetal structure to its adult remnant.",
+      "pairs": [
+        [
+          "Allantois (urachus)",
+          "Median umbilical ligament"
+        ],
+        [
+          "Distal umbilical arteries",
+          "Medial umbilical ligaments"
+        ],
+        [
+          "Umbilical vein",
+          "Ligamentum teres hepatis"
+        ],
+        [
+          "Vitelline duct",
+          "Meckel's diverticulum, if it persists"
+        ]
+      ],
+      "explanation": "Two of these remnants lie in the folds you see laparoscopically on the inside of the anterior wall.",
+      "tests": [
+        "f_dev_remnants"
+      ]
+    },
+    {
+      "id": "aw_q057",
+      "lesson": "aw_dev",
+      "type": "identify_image",
+      "image": "img_aw_inner",
+      "target": "plica_umbilicalis_mediana",
+      "prompt": "Tap the remnant of the allantois.",
+      "explanation": "The median umbilical fold, raised by the urachus.",
+      "tests": [
+        "f_dev_remnants"
+      ]
+    },
+    {
+      "id": "aw_q058",
+      "lesson": "aw_dev",
+      "type": "mcq",
+      "context": "A newborn has loops of bowel protruding through the umbilical ring inside a thin, translucent sac. The cord inserts onto the sac.",
+      "prompt": "What is the diagnosis and its developmental cause?",
+      "options": [
+        "Omphalocele: the midgut failed to return from its physiological herniation",
+        "Gastroschisis: the body wall failed to close",
+        "Umbilical hernia: the umbilical ring closed incompletely after birth",
+        "Patent vitelline duct"
+      ],
+      "correct": 0,
+      "explanation": "The midgut normally returns to the abdomen by about week 10. Omphaloceles are often associated with other anomalies, so these infants need further screening.",
+      "tests": [
+        "f_dev_midgut"
+      ]
+    },
+    {
+      "id": "aw_q059",
+      "lesson": "aw_dev",
+      "type": "mcq",
+      "context": "A newborn has a full-thickness defect just to the right of a normally inserted umbilical cord. The bowel lies free, with no covering sac, and looks thickened.",
+      "prompt": "What is the diagnosis?",
+      "options": [
+        "Gastroschisis",
+        "Omphalocele",
+        "Ectopia cordis",
+        "Bladder exstrophy"
+      ],
+      "correct": 0,
+      "explanation": "Gastroschisis is a ventral body wall closure defect. Without a sac, the bowel is exposed to amniotic fluid and becomes inflamed.",
+      "tests": [
+        "f_dev_folding"
+      ]
+    },
+    {
+      "id": "aw_q060",
+      "lesson": "aw_dev",
+      "type": "mcq",
+      "context": "A 2-week-old has clear fluid leaking from the umbilicus, more when crying. The fluid has a high creatinine concentration.",
+      "prompt": "What is the most likely cause?",
+      "options": [
+        "Patent urachus",
+        "Patent vitelline duct",
+        "Umbilical granuloma",
+        "Omphalitis"
+      ],
+      "correct": 0,
+      "explanation": "The fluid is urine, draining from the bladder through the urachus. A patent vitelline duct would leak intestinal contents instead.",
+      "tests": [
+        "f_dev_urachus"
+      ]
+    },
+    {
+      "id": "aw_q061",
+      "lesson": "aw_dev",
+      "type": "mcq",
+      "context": "A 6-month-old boy has an intermittent swelling in the right groin that extends into the scrotum when he cries.",
+      "prompt": "Which developmental step failed?",
+      "options": [
+        "Closure of the processus vaginalis",
+        "Closure of the umbilical ring",
+        "Fusion of the lateral body folds",
+        "Formation of the transversalis fascia"
+      ],
+      "correct": 0,
+      "explanation": "An open processus vaginalis gives a congenital indirect inguinal hernia, following the path of testicular descent through the deep ring.",
+      "tests": [
+        "f_dev_processus"
+      ]
+    },
+    {
+      "id": "aw_q062",
+      "lesson": "aw_dev",
+      "type": "mcq",
+      "prompt": "Gastroschisis and ectopia cordis share which developmental error?",
+      "options": [
+        "Failure of the lateral body folds to close the ventral body wall",
+        "Failure of the midgut to return to the abdomen",
+        "Persistence of the allantois",
+        "Abnormal migration of neural crest cells"
+      ],
+      "correct": 0,
+      "explanation": "Both are ventral body wall defects: one in the abdominal part, the other in the thoracic part.",
+      "tests": [
+        "f_dev_folding"
+      ]
+    },
+    {
+      "id": "aw_q087",
+      "lesson": "aw_path",
+      "type": "mcq",
+      "prompt": "What best describes diastasis recti?",
+      "options": [
+        "Widening of the linea alba without a fascial defect",
+        "A hernia through the linea alba",
+        "A tear of the rectus muscle",
+        "A defect at the arcuate line"
+      ],
+      "correct": 0,
+      "explanation": "Common after pregnancy. The bulge appears on straining, but there is no hernia sac and little risk of incarceration.",
+      "tests": [
+        "f_path_diastasis"
+      ],
+      "context": "A woman, eight months after her second pregnancy, notices a midline ridge between xiphoid and umbilicus when she sits up."
+    },
+    {
+      "id": "aw_q088",
+      "lesson": "aw_path",
+      "type": "mcq",
+      "prompt": "A small, firm, tender midline lump lies halfway between xiphoid and umbilicus. What is the most likely diagnosis?",
+      "options": [
+        "Epigastric hernia through the linea alba",
+        "Spigelian hernia",
+        "Umbilical hernia",
+        "Rectus sheath haematoma"
+      ],
+      "correct": 0,
+      "explanation": "These defects are often small and contain preperitoneal fat rather than bowel.",
+      "tests": [
+        "f_path_epigastric"
+      ]
+    },
+    {
+      "id": "aw_q089",
+      "lesson": "aw_path",
+      "type": "mcq",
+      "prompt": "Which vessel is the most likely source?",
+      "options": [
+        "{{s:a_epigastrica_inferior}}",
+        "{{s:a_epigastrica_superior}}",
+        "Superficial epigastric artery",
+        "Deep circumflex iliac artery"
+      ],
+      "correct": 0,
+      "explanation": "Most rectus sheath haematomas arise in the lower abdomen from the inferior epigastric vessels; the mass does not cross the midline and stays palpable when rectus contracts.",
+      "tests": [
+        "f_path_rsh"
+      ],
+      "context": "A patient on anticoagulants develops a painful, firm mass in the right lower abdomen after a bout of coughing. CT shows blood within the rectus sheath."
+    },
+    {
+      "id": "aw_q090",
+      "lesson": "aw_path",
+      "type": "mcq",
+      "prompt": "Why can a rectus sheath haematoma below the arcuate line spread further than one above it?",
+      "options": [
+        "No posterior sheath contains it, so it can track into the preperitoneal and prevesical space",
+        "The anterior sheath is thinner there",
+        "The rectus muscle is absent below the arcuate line",
+        "The linea alba is wider there"
+      ],
+      "correct": 0,
+      "explanation": "Above the arcuate line the haematoma is boxed in by the anterior and posterior sheath.",
+      "tests": [
+        "f_path_rsh",
+        "f_rectus_sheath_below"
+      ]
+    },
+    {
+      "id": "aw_q091",
+      "lesson": "aw_path",
+      "type": "mcq",
+      "prompt": "Which closure technique lowers the risk of incisional hernia after midline laparotomy?",
+      "options": [
+        "Small bites with a suture-to-wound length ratio of at least 4:1",
+        "Large bites far from the wound edge",
+        "Interrupted closure of the skin only",
+        "Closure of the peritoneum as a separate layer"
+      ],
+      "correct": 0,
+      "explanation": "Small bites of 5 mm, placed 5 mm apart, take only the aponeurosis and reduce incisional hernia rates.",
+      "tests": [
+        "f_path_incisional"
+      ]
+    },
+    {
+      "id": "aw_q092",
+      "lesson": "aw_path",
+      "type": "mcq",
+      "prompt": "Dilated veins radiate from the umbilicus in a patient with cirrhosis. Which veins connect the portal and systemic systems here?",
+      "options": [
+        "Paraumbilical veins in the falciform ligament",
+        "Inferior epigastric veins",
+        "Lumbar veins",
+        "Thoraco-epigastric veins only"
+      ],
+      "correct": 0,
+      "explanation": "Caput medusae is a portosystemic anastomosis between the paraumbilical veins and the superficial veins of the abdominal wall.",
+      "tests": [
+        "f_path_caput"
+      ]
+    },
+    {
+      "id": "aw_q093",
+      "lesson": "aw_path",
+      "type": "mcq",
+      "prompt": "A patient has an incarcerated hernia at a lateral port site after laparoscopy. Which port sites need fascial closure?",
+      "options": [
+        "Sites of 10 mm or more",
+        "Only the umbilical site",
+        "Only sites of 5 mm",
+        "None, if the ports were placed under vision"
+      ],
+      "correct": 0,
+      "explanation": "Smaller ports rarely herniate in adults. Bladeless trocars reduce but do not remove the risk.",
+      "tests": [
+        "f_path_port"
+      ]
+    },
+    {
+      "id": "aw_q094",
+      "lesson": "aw_path",
+      "type": "mcq",
+      "prompt": "An adult has a reducible swelling at the umbilicus that grew during pregnancy. Which factor does NOT raise the risk?",
+      "options": [
+        "Previous appendectomy",
+        "Obesity",
+        "Ascites",
+        "Pregnancy"
+      ],
+      "correct": 0,
+      "explanation": "Anything that raises intra-abdominal pressure stretches the umbilical ring.",
+      "tests": [
+        "f_path_umbilical"
+      ]
+    },
+    {
+      "id": "aw_q035",
+      "lesson": "aw_l8",
+      "type": "order",
+      "context": "Exploratory laparotomy via a lower midline incision.",
+      "prompt": "Order the layers you divide, from skin to the peritoneal cavity.",
+      "items": [
+        "{{s:cutis}}",
+        "{{s:panniculus_adiposus}}",
+        "{{s:stratum_membranosum}}",
+        "{{s:linea_alba}}",
+        "{{s:fascia_transversalis}}",
+        "{{s:fascia_extraperitonealis}}",
+        "{{s:peritoneum_parietale}}"
+      ],
+      "explanation": "In the midline the three flat muscles are represented only by their fused aponeuroses in the linea alba.",
+      "tests": [
+        "f_layers_midline"
+      ],
+      "layers": [
+        "cutis",
+        "panniculus_adiposus",
+        "stratum_membranosum",
+        "linea_alba",
+        "fascia_transversalis",
+        "fascia_extraperitonealis",
+        "peritoneum_parietale"
+      ]
+    },
+    {
+      "id": "aw_q036",
+      "lesson": "aw_l8",
+      "type": "order",
+      "context": "Open appendectomy via a McBurney (gridiron) incision.",
+      "prompt": "Order the layers you pass through, from skin to the peritoneal cavity.",
+      "items": [
+        "{{s:cutis}}",
+        "{{s:panniculus_adiposus}}",
+        "{{s:stratum_membranosum}}",
+        "Aponeurosis of {{s:m_obliquus_externus}}",
+        "{{s:m_obliquus_internus}}",
+        "{{s:m_transversus}}",
+        "{{s:fascia_transversalis}}",
+        "{{s:fascia_extraperitonealis}}",
+        "{{s:peritoneum_parietale}}"
+      ],
+      "explanation": "At McBurney's point the external oblique is aponeurotic. The deeper muscles are split, not cut.",
+      "tests": [
+        "f_layers_lateral",
+        "f_mcburney_split"
+      ],
+      "layers": [
+        "cutis",
+        "panniculus_adiposus",
+        "stratum_membranosum",
+        "apo_externus",
+        "m_obliquus_internus",
+        "m_transversus",
+        "fascia_transversalis",
+        "fascia_extraperitonealis",
+        "peritoneum_parietale"
+      ]
+    },
+    {
+      "id": "aw_q037",
+      "lesson": "aw_l8",
+      "type": "mcq",
+      "context": "Open appendectomy via a McBurney (gridiron) incision.",
+      "prompt": "How are {{s:m_obliquus_internus}} and {{s:m_transversus}} handled?",
+      "options": [
+        "Split along the direction of their fibres",
+        "Divided transversely with diathermy",
+        "Retracted medially as a single layer without opening",
+        "Detached from the iliac crest"
+      ],
+      "correct": 0,
+      "explanation": "Muscle splitting preserves innervation and strength, and the layers fall back together on closure.",
+      "tests": [
+        "f_mcburney_split"
+      ]
+    },
+    {
+      "id": "aw_q038",
+      "lesson": "aw_l8",
+      "type": "order",
+      "context": "Caesarean section or pelvic surgery via a Pfannenstiel incision.",
+      "prompt": "Order the steps from skin to the peritoneal cavity.",
+      "items": [
+        "{{s:cutis}}",
+        "{{s:panniculus_adiposus}}",
+        "{{s:stratum_membranosum}}",
+        "Anterior rectus sheath (divided transversely)",
+        "{{s:m_rectus_abdominis}} (separated in the midline, not divided)",
+        "{{s:fascia_transversalis}}",
+        "{{s:fascia_extraperitonealis}}",
+        "{{s:peritoneum_parietale}}"
+      ],
+      "explanation": "Below the arcuate line there is no aponeurotic posterior sheath, so after separating the recti you meet transversalis fascia directly.",
+      "tests": [
+        "f_pfannenstiel_layers",
+        "f_rectus_sheath_below"
+      ],
+      "layers": [
+        "cutis",
+        "panniculus_adiposus",
+        "stratum_membranosum",
+        "rectus_sheath_anterior",
+        "m_rectus_abdominis",
+        "fascia_transversalis",
+        "fascia_extraperitonealis",
+        "peritoneum_parietale"
+      ]
+    },
+    {
+      "id": "aw_q039",
+      "lesson": "aw_l8",
+      "type": "mcq",
+      "context": "Lower paramedian incision, below the arcuate line.",
+      "prompt": "You open the anterior rectus sheath and retract {{s:m_rectus_abdominis}} laterally. What is the next layer?",
+      "options": [
+        "{{s:fascia_transversalis}}",
+        "Posterior rectus sheath (aponeurotic)",
+        "{{s:m_transversus}}",
+        "{{s:peritoneum_parietale}} directly"
+      ],
+      "correct": 0,
+      "explanation": "Below the arcuate line there is no aponeurotic posterior sheath.",
+      "tests": [
+        "f_rectus_sheath_below"
+      ]
+    },
+    {
+      "id": "aw_q095",
+      "lesson": "aw_l8",
+      "type": "order",
+      "context": "Right subcostal (Kocher) incision, medial part.",
+      "prompt": "Order the layers you divide from skin to the peritoneal cavity.",
+      "items": [
+        "{{s:cutis}}",
+        "{{s:panniculus_adiposus}}",
+        "Anterior rectus sheath",
+        "{{s:m_rectus_abdominis}} (divided)",
+        "Posterior rectus sheath",
+        "{{s:fascia_transversalis}}",
+        "{{s:fascia_extraperitonealis}}",
+        "{{s:peritoneum_parietale}}"
+      ],
+      "layers": [
+        "cutis",
+        "panniculus_adiposus",
+        "rectus_sheath_anterior",
+        "m_rectus_abdominis",
+        "rectus_sheath_posterior",
+        "fascia_transversalis",
+        "fascia_extraperitonealis",
+        "peritoneum_parietale"
+      ],
+      "explanation": "This incision lies above the arcuate line, so a posterior sheath is present. Scarpa's layer is thin and indistinct this high.",
+      "tests": [
+        "f_rectus_sheath_above"
+      ]
+    },
+    {
+      "id": "aw_q096",
+      "lesson": "aw_l8",
+      "type": "mcq",
+      "prompt": "How does a Lanz incision differ from a McBurney incision?",
+      "options": [
+        "The skin cut is transverse, in a skin crease; the muscles are split the same way",
+        "It divides the muscles instead of splitting them",
+        "It is made in the midline",
+        "It enters through the rectus sheath"
+      ],
+      "correct": 0,
+      "explanation": "Both centre on McBurney's point. The Lanz skin incision heals with a better scar.",
+      "tests": [
+        "f_mcburney_split"
+      ]
+    },
+    {
+      "id": "aw_q097",
+      "lesson": "aw_l8",
+      "type": "mcq",
+      "prompt": "When closing a midline laparotomy, which layer provides the strength of the repair?",
+      "options": [
+        "{{s:linea_alba}}",
+        "{{s:stratum_membranosum}}",
+        "{{s:peritoneum_parietale}}",
+        "{{s:cutis}}"
+      ],
+      "correct": 0,
+      "explanation": "The aponeurotic linea alba is the load-bearing layer; peritoneum does not need separate closure.",
+      "tests": [
+        "f_path_incisional"
+      ]
+    },
+    {
+      "id": "aw_q040",
+      "lesson": "aw_l9",
+      "type": "mcq",
+      "context": "Laparoscopic cholecystectomy: you are placing a lower lateral port.",
+      "prompt": "Which vessel is most at risk if the trocar passes through {{s:m_rectus_abdominis}} in the lower abdomen?",
+      "options": [
+        "{{s:a_epigastrica_inferior}}",
+        "{{s:a_epigastrica_superior}}",
+        "Deep circumflex iliac artery",
+        "Superficial circumflex iliac artery"
+      ],
+      "correct": 0,
+      "explanation": "Place lower lateral ports lateral to rectus under direct vision. The inferior epigastric vessels are visible inside the lateral umbilical fold.",
+      "tests": [
+        "f_port_epigastric"
+      ],
+      "image": "img_aw_inner"
+    },
+    {
+      "id": "aw_q041",
+      "lesson": "aw_l9",
+      "type": "mcq",
+      "context": "Six weeks after a Pfannenstiel incision that was extended laterally, a patient reports burning groin pain and numbness of the upper medial thigh and labium majus.",
+      "prompt": "Which nerve has most likely been injured?",
+      "options": [
+        "{{s:n_ilioinguinalis}}",
+        "Lateral femoral cutaneous nerve",
+        "Obturator nerve",
+        "Femoral nerve"
+      ],
+      "correct": 0,
+      "explanation": "The ilioinguinal nerve supplies the upper medial thigh and labium majus or anterior scrotum, and is at risk at the lateral ends of low transverse incisions.",
+      "tests": [
+        "f_ilioinguinal_injury",
+        "n_ilioinguinalis.territory"
+      ]
+    },
+    {
+      "id": "aw_q042",
+      "lesson": "aw_l9",
+      "type": "mcq",
+      "prompt": "Why does a midline incision through the {{s:linea_alba}} cause no denervation of {{s:m_rectus_abdominis}}?",
+      "options": [
+        "The segmental nerves enter rectus from its lateral side",
+        "Rectus has a single nerve entering at the xiphoid",
+        "The nerves run deep to the transversalis fascia",
+        "Rectus is supplied by the contralateral nerves"
+      ],
+      "correct": 0,
+      "explanation": "By contrast, long vertical incisions lateral to rectus can divide several segmental nerves and denervate the muscle.",
+      "tests": [
+        "f_linea_alba_incision",
+        "m_rectus_abdominis.innervation"
+      ]
+    },
+    {
+      "id": "aw_q043",
+      "lesson": "aw_l9",
+      "type": "mcq",
+      "prompt": "Through which structure does a Spigelian hernia pass?",
+      "options": [
+        "The aponeurosis along the {{s:linea_semilunaris}}, usually at or below the arcuate line",
+        "The {{s:linea_alba}} above the umbilicus",
+        "The deep inguinal ring",
+        "The {{s:trigonum_inguinale}}"
+      ],
+      "correct": 0,
+      "explanation": "Spigelian hernias often lie beneath an intact external oblique aponeurosis, which can make them hard to palpate.",
+      "tests": [
+        "f_spigelian"
+      ],
+      "image": "img_aw_surface"
+    },
+    {
+      "id": "aw_q044",
+      "lesson": "aw_l9",
+      "type": "mcq",
+      "context": "Open appendectomy via a gridiron incision.",
+      "prompt": "Injury to which nerve during this operation has been linked to a later right inguinal hernia?",
+      "options": [
+        "{{s:n_ilioinguinalis}}",
+        "Genital branch of the genitofemoral nerve",
+        "Lateral femoral cutaneous nerve",
+        "T10 thoraco-abdominal nerve"
+      ],
+      "correct": 0,
+      "explanation": "The ilioinguinal (and iliohypogastric) nerve supply the lowest fibres of internal oblique and transversus. Denervation can weaken the conjoint tendon region.",
+      "tests": [
+        "f_appendectomy_hernia"
+      ],
+      "review_notes": [
+        "Reviewer: confirm this association is presented appropriately."
+      ]
+    },
+    {
+      "id": "aw_q098",
+      "lesson": "aw_l9",
+      "type": "mcq",
+      "prompt": "After a long right subcostal incision, the lateral abdominal wall bulges. What was injured?",
+      "options": [
+        "The segmental thoraco-abdominal nerves running between internal oblique and transversus",
+        "The superior epigastric artery",
+        "The ilioinguinal nerve",
+        "The linea alba"
+      ],
+      "correct": 0,
+      "explanation": "Incisions across the line of the segmental nerves can denervate the muscles lateral to them.",
+      "tests": [
+        "f_neurovascular_plane"
+      ]
+    },
+    {
+      "id": "aw_q099",
+      "lesson": "aw_l9",
+      "type": "mcq",
+      "prompt": "For a TAP block, in which plane is the local anaesthetic injected?",
+      "options": [
+        "Between {{s:m_obliquus_internus}} and {{s:m_transversus}}",
+        "Between {{s:m_obliquus_externus}} and {{s:m_obliquus_internus}}",
+        "Deep to the {{s:fascia_transversalis}}",
+        "Within the rectus sheath"
+      ],
+      "correct": 0,
+      "explanation": "The neurovascular plane carries the thoraco-abdominal nerves; flooding it numbs the anterior wall.",
+      "tests": [
+        "f_tap_block"
+      ]
+    },
+    {
+      "id": "aw_q100",
+      "lesson": "aw_l9",
+      "type": "mcq",
+      "prompt": "Transillumination of the abdominal wall before port placement helps you avoid which vessels?",
+      "options": [
+        "Superficial epigastric vessels",
+        "Inferior epigastric vessels",
+        "Deep circumflex iliac vessels",
+        "External iliac vessels"
+      ],
+      "correct": 0,
+      "explanation": "Transillumination shows subcutaneous vessels. The deeper inferior epigastric vessels must be seen laparoscopically in the lateral umbilical fold.",
+      "tests": [
+        "f_port_epigastric"
+      ]
+    }
+  ],
+  "generator_templates": [
+    {
+      "id": "tpl_origin",
+      "applies_to": "muscle",
+      "prompt": "Which muscle originates from: {origin}?",
+      "answer": "self",
+      "distractors": "other muscles in the same unit"
+    },
+    {
+      "id": "tpl_insertion",
+      "applies_to": "muscle",
+      "prompt": "Where does {{s:self}} insert?",
+      "answer": "self.insertion",
+      "distractors": "insertions of other muscles in the same unit"
+    },
+    {
+      "id": "tpl_innervation",
+      "applies_to": "muscle",
+      "prompt": "What is the innervation of {{s:self}}?",
+      "answer": "self.innervation",
+      "distractors": "innervations of other muscles, from this and earlier units"
+    },
+    {
+      "id": "tpl_name_la",
+      "applies_to": "any",
+      "prompt": "Give the Latin name of the {name_en}.",
+      "answer": "self.name_la",
+      "type": "typed"
+    }
+  ],
+  "images": [
+    {
+      "id": "img_aw_surface",
+      "description": "Anterior view of the trunk and pelvis showing bony and surface landmarks: xiphoid, costal margin, iliac crest, ASIS, pubic tubercle, pubic crest, pubic symphysis, umbilicus, linea alba, linea semilunaris, inguinal ligament.",
+      "candidate_sources": "Public-domain Gray's (1918) plates, OpenStax (CC BY), or commissioned illustration",
+      "status": "schematic drawn in prototype; replace with final illustration"
+    },
+    {
+      "id": "img_aw_muscles",
+      "description": "Anterior view with progressive dissection: external oblique on one side; external oblique reflected to show internal oblique; internal oblique reflected to show transversus; rectus sheath opened to show rectus abdominis and tendinous intersections.",
+      "candidate_sources": "Public-domain Gray's (1918) plates or commissioned illustration",
+      "status": "needed (realistic dissection view)"
+    },
+    {
+      "id": "img_aw_section_above",
+      "description": "Schematic transverse section of the anterior abdominal wall ABOVE the arcuate line, showing the composition of the rectus sheath.",
+      "candidate_sources": "Can be drawn as a schematic SVG in-house",
+      "status": "schematic drawn in prototype; replace with final illustration"
+    },
+    {
+      "id": "img_aw_section_below",
+      "description": "Schematic transverse section BELOW the arcuate line.",
+      "candidate_sources": "Can be drawn as a schematic SVG in-house",
+      "status": "schematic drawn in prototype; replace with final illustration"
+    },
+    {
+      "id": "img_aw_inner",
+      "description": "Posterior (internal / laparoscopic) view of the lower anterior abdominal wall showing median, medial and lateral umbilical folds, inferior epigastric vessels, inguinal triangle and deep inguinal ring.",
+      "candidate_sources": "Commissioned illustration; few good open-licensed options",
+      "status": "schematic drawn in prototype; replace with final illustration"
+    },
+    {
+      "id": "img_aw_layers",
+      "description": "Schematic section through the lateral abdominal wall, skin to parietal peritoneum, with the neurovascular bundle between internal oblique and transversus.",
+      "candidate_sources": "Drawn in-house as SVG",
+      "status": "schematic drawn in prototype"
+    },
+    {
+      "id": "img_gray392",
+      "description": "Gray's Anatomy (1918) plate: the external oblique.",
+      "candidate_sources": "Wikimedia Commons File:Gray392.png (public domain)",
+      "status": "fetched by tools/fetch_images.py"
+    },
+    {
+      "id": "img_gray399",
+      "description": "Gray's Anatomy (1918) plate: sheath of rectus above the arcuate line.",
+      "candidate_sources": "Wikimedia Commons File:Gray399.png (public domain)",
+      "status": "fetched by tools/fetch_images.py"
+    },
+    {
+      "id": "img_gray400",
+      "description": "Gray's Anatomy (1918) plate: sheath of rectus below the arcuate line.",
+      "candidate_sources": "Wikimedia Commons File:Gray400.png (public domain)",
+      "status": "fetched by tools/fetch_images.py"
+    }
+  ]
+}
