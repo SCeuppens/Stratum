@@ -49,6 +49,15 @@ Suggested references: Moore KL, Dalley AF, Agur AMR. Clinically Oriented Anatomy
 | Uterus | Uterus |  | organ |  |
 | Rectum | Rectum |  | organ |  |
 | Flexura duodenojejunalis | Duodenojejunal flexure |  | landmark |  |
+| Splen | Spleen |  | organ |  |
+| Ren | Kidney |  | organ |  |
+| Pars abdominalis aortae | Abdominal aorta |  | artery |  |
+| V. cava inferior | Inferior vena cava |  | vein |  |
+| Duodenum | Duodenum |  | organ |  |
+| Colon sigmoideum | Sigmoid colon |  | organ |  |
+| Ovarium | Ovary |  | organ |  |
+| Ureter | Ureter |  | duct |  |
+| Ligamentum latum uteri | Broad ligament of the uterus |  | fold |  |
 
 ## Structure details
 
@@ -338,6 +347,18 @@ Correct target: Omentum minus (Lesser omentum)
 
 *Goal: Know the mesenteries, their roots and contents.*
 
+### per_x02 · explore
+*Image: img_per_axial*  
+**Scroll down through the abdomen, as on a CT scan, and see where each peritoneal fold lies.**
+
+1. **T12: the omental foramen**: Behind the stomach lies the lesser sac. On the right it opens into the rest of the cavity through the omental foramen (arrow): in front of it the hepatoduodenal ligament with the portal triad, behind it the inferior vena cava.
+2. **L1–L2: pancreas and transverse mesocolon**: The pancreas lies behind the peritoneum. From its front edge the transverse mesocolon runs forward to the transverse colon. The lesser sac is the space above it, behind the stomach.
+3. **L4: the mesentery**: Here it is: the mesentery fans out like a curtain from its root, in front of the aorta and inferior vena cava, to all the loops of small intestine. Its two layers carry the superior mesenteric vessels to the bowel.
+4. **L4: colon and gutters**: The ascending and descending colon have no mesentery: they are stuck to the back wall, covered by peritoneum only in front. Lateral to each lies a paracolic gutter.
+5. **Pelvis: the pouches**: The peritoneum drapes over bladder, uterus and rectum. Between them lie the vesicouterine and rectouterine pouches; the broad ligaments run from the uterus to the pelvic walls.
+
+☐ Approved  ☐ Change needed: ____________________
+
 ### per_q16 · mcq
 **Where does the root of the mesentery begin and end?**
 
@@ -438,6 +459,17 @@ Correct target: Mesocolon transversum (Transverse mesocolon)
 
 ☐ Approved  ☐ Change needed: ____________________
 
+### per_q62 · identify_image
+*Image: img_per_axial stage 3*  
+**In this slice at L4, tap the Mesenterium (Mesentery of the small intestine).**
+
+Correct target: Mesenterium (Mesentery of the small intestine)
+
+*Explanation:* The fan from the root in front of the great vessels to the small intestine.  
+*Tests:* mesenterium.definition
+
+☐ Approved  ☐ Change needed: ____________________
+
 ## Lesson: The lesser sac (tier 3, Topography)
 
 *Goal: Know the omental foramen and the boundaries of the lesser sac.*
@@ -531,6 +563,28 @@ Correct target: Bursa omentalis (Omental bursa)
 
 ☐ Approved  ☐ Change needed: ____________________
 
+### per_q63 · identify_image
+*Image: img_per_axial stage 1*  
+**In this slice at T12, tap the Foramen omentale (Omental foramen).**
+
+Correct target: Foramen omentale (Omental foramen)
+
+*Explanation:* Between the hepatoduodenal ligament in front and the inferior vena cava behind.  
+*Tests:* f_per_foramen
+
+☐ Approved  ☐ Change needed: ____________________
+
+### per_q64 · identify_image
+*Image: img_per_axial stage 2*  
+**In this slice at L1–L2, tap the Bursa omentalis (Omental bursa).**
+
+Correct target: Bursa omentalis (Omental bursa)
+
+*Explanation:* Between the stomach in front and the pancreas behind.  
+*Tests:* f_per_lesser_sac
+
+☐ Approved  ☐ Change needed: ____________________
+
 ## Lesson: Spaces, gutters and pouches (tier 3, Topography)
 
 *Goal: Predict where fluid collects and how it spreads.*
@@ -617,6 +671,17 @@ Correct target: Excavatio rectouterina (Rectouterine pouch)
 
 *Explanation:* Between uterus and rectum.  
 *Tests:* f_per_douglas
+
+☐ Approved  ☐ Change needed: ____________________
+
+### per_q65 · identify_image
+*Image: img_per_axial stage 2*  
+**In this slice, tap the Recessus hepatorenalis (Hepatorenal recess).**
+
+Correct target: Recessus hepatorenalis (Hepatorenal recess)
+
+*Explanation:* Between the liver and the right kidney: where fluid collects first when lying down.  
+*Tests:* f_per_morison
 
 ☐ Approved  ☐ Change needed: ____________________
 
@@ -952,3 +1017,4 @@ Correct target: Excavatio rectouterina (Rectouterine pouch)
 
 - **img_per_sagittal** (schematic drawn): Schematic midsagittal section of a female abdomen and pelvis showing peritoneum, omenta, lesser sac, mesentery, transverse mesocolon and pelvic pouches. *Source:* Drawn in-house as SVG
 - **img_per_spaces** (schematic drawn): Schematic anterior view of the posterior abdominal wall with intestines removed: roots of the transverse mesocolon, mesentery and sigmoid mesocolon, colon, paracolic gutters, infracolic spaces, hepatorenal recess, phrenicocolic ligament. *Source:* Drawn in-house as SVG
+- **img_per_axial** (schematic drawn): Four schematic axial slices (T12, L1–L2, L4, pelvis) with a scout view, as on CT. *Source:* Drawn in-house as SVG
