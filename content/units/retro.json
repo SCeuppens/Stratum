@@ -1,0 +1,3945 @@
+{
+  "meta": {
+    "unit_id": "retro",
+    "title_la": "Spatium retroperitoneale",
+    "title_en": "Retroperitoneum, kidneys and great vessels",
+    "module": "abdomen",
+    "version": "0.1.0-draft",
+    "status": "draft - not yet clinically reviewed",
+    "terminology": "Latin per Terminologia Anatomica 2 (FIPAT, 2019), embryology per Terminologia Embryologica, with English equivalents. Latin terms marked in review_notes must be checked.",
+    "banner_colors": [
+      "#2A9D8F",
+      "#F7EBC2",
+      "#8A6A60",
+      "#F2D57A",
+      "#B9675C",
+      "#C9675E"
+    ],
+    "suggested_references": [
+      "Moore KL, Dalley AF, Agur AMR. Clinically Oriented Anatomy.",
+      "Standring S (ed). Gray's Anatomy: The Anatomical Basis of Clinical Practice.",
+      "Sadler TW. Langman's Medical Embryology.",
+      "Moore KL, Persaud TVN, Torchia MG. The Developing Human.",
+      "Wanhainen A et al. European Society for Vascular Surgery (ESVS) 2024 Clinical Practice Guidelines on the Management of Abdominal Aorto-Iliac Artery Aneurysms. Eur J Vasc Endovasc Surg 2024.",
+      "Trans-Atlantic Retroperitoneal Sarcoma Working Group. Management of primary retroperitoneal sarcoma in the adult: a consensus approach. Ann Surg Oncol 2015.",
+      "Feliciano DV, Mattox KL, Moore EE (eds). Trauma."
+    ],
+    "atlas_queries": [
+      "kidney",
+      "abdominal aorta",
+      "inferior vena cava",
+      "lumbar plexus"
+    ]
+  },
+  "structures": [
+    {
+      "id": "spatium_retroperitoneale",
+      "type": "space",
+      "name_la": "Spatium retroperitoneale",
+      "name_en": "Retroperitoneal space",
+      "synonyms": [
+        "Retroperitoneum"
+      ],
+      "definition": "The space between the posterior parietal peritoneum and the transversalis fascia of the posterior abdominal wall. Divided by the renal fascia into anterior pararenal, perirenal and posterior pararenal spaces."
+    },
+    {
+      "id": "ren",
+      "type": "organ",
+      "name_la": "Ren",
+      "name_en": "Kidney",
+      "synonyms": [
+        "Nephros"
+      ],
+      "definition": "Paired retroperitoneal organ at about T12 to L3, the right slightly lower than the left. Lies in perirenal fat inside the renal fascia; the hilum faces medially and a little forwards.",
+      "embryology": {
+        "germ_layer": "Mesoderm (intermediate mesoderm)",
+        "origin": "Metanephros: the ureteric bud forms the collecting system, the metanephric blastema forms the nephrons",
+        "becomes": "Permanent kidney from week 5; ascends from the pelvis to the lumbar region by about week 9",
+        "anomalies": "Renal agenesis, pelvic kidney, horseshoe kidney, duplex kidney, accessory renal arteries"
+      }
+    },
+    {
+      "id": "glandula_suprarenalis",
+      "type": "organ",
+      "name_la": "Glandula suprarenalis",
+      "name_en": "Suprarenal gland",
+      "synonyms": [
+        "Adrenal gland"
+      ],
+      "definition": "Endocrine gland on the upper pole of each kidney, inside the renal fascia but in its own compartment. The right is pyramidal and lies partly behind the IVC; the left is crescentic along the medial border of the upper pole.",
+      "blood_supply": "Superior suprarenal arteries from the inferior phrenic artery, middle from the aorta, inferior from the renal artery. One vein each: right into the IVC, left into the left renal vein.",
+      "embryology": {
+        "germ_layer": "Mesoderm (cortex) and neural crest (medulla)",
+        "origin": "Cortex from coelomic epithelium of the posterior wall; medulla from neural crest cells",
+        "becomes": "Cortex: zona glomerulosa, fasciculata and reticularis. Medulla: chromaffin cells",
+        "anomalies": "Congenital adrenal hyperplasia (cortex); neuroblastoma and phaeochromocytoma (medulla)"
+      }
+    },
+    {
+      "id": "ureter",
+      "type": "organ",
+      "name_la": "Ureter",
+      "name_en": "Ureter",
+      "synonyms": [],
+      "definition": "Muscular tube about 25 to 30 cm long from the renal pelvis to the bladder. Descends on psoas major, crosses the bifurcation of the common iliac artery at the pelvic brim and runs through the bladder wall obliquely.",
+      "blood_supply": "Abdominal part from the medial side (renal, gonadal, aortic and common iliac branches); pelvic part from the lateral side (branches of the internal iliac artery).",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Stalk of the ureteric bud",
+        "becomes": "Ureter",
+        "anomalies": "Duplex ureter, ectopic ureter, ureterocele, retrocaval ureter, pelviureteric junction obstruction"
+      }
+    },
+    {
+      "id": "duodenum",
+      "type": "organ",
+      "name_la": "Duodenum",
+      "name_en": "Duodenum",
+      "synonyms": [],
+      "definition": "First part of the small intestine. Apart from its first few centimetres it is retroperitoneal, in the anterior pararenal space. The second part lies in front of the right renal hilum; the third crosses in front of the IVC and aorta, below the SMA."
+    },
+    {
+      "id": "hilum_renale",
+      "type": "opening",
+      "name_la": "Hilum renale",
+      "name_en": "Renal hilum",
+      "synonyms": [],
+      "definition": "Slit on the medial border of the kidney leading into the renal sinus. From front to back: renal vein, renal artery, renal pelvis."
+    },
+    {
+      "id": "capsula_fibrosa_renis",
+      "type": "fascia",
+      "name_la": "Capsula fibrosa renis",
+      "name_en": "Fibrous capsule of the kidney",
+      "synonyms": [
+        "Renal capsule"
+      ],
+      "short_la": "Capsula fibrosa",
+      "short_en": "Fibrous capsule",
+      "definition": "Thin tough capsule on the surface of the kidney; it strips easily from a healthy kidney."
+    },
+    {
+      "id": "cortex_renalis",
+      "type": "part",
+      "name_la": "Cortex renalis",
+      "name_en": "Renal cortex",
+      "synonyms": [],
+      "definition": "Outer layer of the kidney containing the renal corpuscles and convoluted tubules; it extends between the pyramids as the renal columns."
+    },
+    {
+      "id": "pyramis_renalis",
+      "type": "part",
+      "name_la": "Pyramis renalis",
+      "name_en": "Renal pyramid",
+      "synonyms": [
+        "Medullary pyramid",
+        "Renal medulla"
+      ],
+      "definition": "Cone of medulla with its base towards the cortex and its apex, the papilla, pointing into a minor calyx. Each kidney has about 8 to 18."
+    },
+    {
+      "id": "columna_renalis",
+      "type": "part",
+      "name_la": "Columna renalis",
+      "name_en": "Renal column",
+      "synonyms": [
+        "Column of Bertin"
+      ],
+      "definition": "Cortex lying between two pyramids. Carries the interlobar vessels."
+    },
+    {
+      "id": "papilla_renalis",
+      "type": "part",
+      "name_la": "Papilla renalis",
+      "name_en": "Renal papilla",
+      "synonyms": [],
+      "definition": "Apex of a renal pyramid, perforated by the openings of the papillary ducts, which empty into a minor calyx."
+    },
+    {
+      "id": "calix_renalis_minor",
+      "type": "part",
+      "name_la": "Calix renalis minor",
+      "name_en": "Minor calyx",
+      "synonyms": [
+        "Minor calix"
+      ],
+      "definition": "Cup that receives one or more renal papillae."
+    },
+    {
+      "id": "calix_renalis_major",
+      "type": "part",
+      "name_la": "Calix renalis major",
+      "name_en": "Major calyx",
+      "synonyms": [
+        "Major calix"
+      ],
+      "definition": "Two or three per kidney, each formed by several minor calyces; they open into the renal pelvis."
+    },
+    {
+      "id": "pelvis_renalis",
+      "type": "part",
+      "name_la": "Pelvis renalis",
+      "name_en": "Renal pelvis",
+      "synonyms": [],
+      "definition": "Funnel formed by the major calyces in the renal sinus; it narrows into the ureter at the pelviureteric junction, partly outside the hilum."
+    },
+    {
+      "id": "sinus_renalis",
+      "type": "space",
+      "name_la": "Sinus renalis",
+      "name_en": "Renal sinus",
+      "synonyms": [],
+      "definition": "Cavity inside the kidney, opening at the hilum, containing the pelvis, calyces, branching vessels and nerves embedded in fat."
+    },
+    {
+      "id": "junctio_pelviureterica",
+      "type": "part",
+      "name_la": "Junctio pelviureterica",
+      "name_en": "Pelviureteric junction",
+      "synonyms": [
+        "PUJ",
+        "Ureteropelvic junction",
+        "UPJ"
+      ],
+      "definition": "Where the renal pelvis becomes the ureter; the first natural narrowing of the upper urinary tract.",
+      "review_notes": [
+        "Not a Terminologia Anatomica 2 term; Latin given descriptively. Check."
+      ]
+    },
+    {
+      "id": "fascia_renalis",
+      "type": "fascia",
+      "name_la": "Fascia renalis",
+      "name_en": "Renal fascia",
+      "synonyms": [
+        "Gerota's fascia",
+        "Gerota fascia",
+        "Perirenal fascia"
+      ],
+      "definition": "Condensed extraperitoneal connective tissue with an anterior and a posterior layer around the kidney, suprarenal gland and perirenal fat. Laterally the layers fuse and continue forwards behind the colon as the lateroconal fascia; above they blend with the fascia of the diaphragm; below they are only loosely joined around the ureter."
+    },
+    {
+      "id": "spatium_perirenale",
+      "type": "space",
+      "name_la": "Spatium perirenale",
+      "name_en": "Perirenal space",
+      "synonyms": [
+        "Perinephric space"
+      ],
+      "definition": "Space inside the renal fascia, filled by perirenal fat (capsula adiposa renis). Contains the kidney, suprarenal gland, renal vessels and the upper ureter.",
+      "review_notes": [
+        "Not a Terminologia Anatomica 2 term; Latin given descriptively. Check."
+      ]
+    },
+    {
+      "id": "spatium_pararenale_anterius",
+      "type": "space",
+      "name_la": "Spatium pararenale anterius",
+      "name_en": "Anterior pararenal space",
+      "synonyms": [],
+      "definition": "Between the posterior parietal peritoneum and the anterior layer of the renal fascia. Contains the pancreas, the retroperitoneal duodenum and the ascending and descending colon.",
+      "review_notes": [
+        "Not a Terminologia Anatomica 2 term; Latin given descriptively. Check."
+      ]
+    },
+    {
+      "id": "spatium_pararenale_posterius",
+      "type": "space",
+      "name_la": "Spatium pararenale posterius",
+      "name_en": "Posterior pararenal space",
+      "synonyms": [],
+      "definition": "Between the posterior layer of the renal fascia and the transversalis fascia over psoas and quadratus lumborum. Contains only fat (corpus adiposum pararenale), continuous with the extraperitoneal fat of the flank.",
+      "review_notes": [
+        "Not a Terminologia Anatomica 2 term; Latin given descriptively. Check."
+      ]
+    },
+    {
+      "id": "m_psoas_major",
+      "type": "muscle",
+      "name_la": "M. psoas major",
+      "name_en": "Psoas major",
+      "synonyms": [
+        "Psoas"
+      ],
+      "origin": "Sides of the bodies of T12 to L5 and the intervening discs, and the transverse processes of the lumbar vertebrae",
+      "insertion": "Lesser trochanter of the femur, by a tendon shared with iliacus (iliopsoas)",
+      "innervation": "Anterior rami of the lumbar nerves (L1 to L3)",
+      "action": "Flexes the hip; acting from below, flexes the trunk and bends it to the same side",
+      "refs": [
+        "m_iliacus",
+        "plexus_lumbalis"
+      ],
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Hypaxial myotomes of the lumbar somites"
+      },
+      "review_notes": [
+        "Some sources extend the nerve supply to L4."
+      ]
+    },
+    {
+      "id": "m_quadratus_lumborum",
+      "type": "muscle",
+      "name_la": "M. quadratus lumborum",
+      "name_en": "Quadratus lumborum",
+      "synonyms": [],
+      "origin": "Medial half of the lower border of the 12th rib and the tips of the lumbar transverse processes",
+      "insertion": "Iliolumbar ligament and the internal lip of the iliac crest",
+      "innervation": "Anterior rami of T12 and L1 to L4",
+      "action": "Fixes the 12th rib during inspiration; extends and bends the lumbar spine to the same side",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Hypaxial myotomes of the lumbar somites"
+      }
+    },
+    {
+      "id": "m_iliacus",
+      "type": "muscle",
+      "name_la": "M. iliacus",
+      "name_en": "Iliacus",
+      "synonyms": [],
+      "origin": "Upper two-thirds of the iliac fossa and the ala of the sacrum",
+      "insertion": "Lesser trochanter of the femur with the psoas tendon, and the shaft just below it",
+      "innervation": "Femoral nerve (L2 to L4)",
+      "action": "Flexes the hip with psoas major",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Hypaxial myotomes of the lumbar somites"
+      }
+    },
+    {
+      "id": "diaphragma",
+      "type": "muscle",
+      "name_la": "Diaphragma",
+      "name_en": "Diaphragm",
+      "synonyms": [],
+      "origin": "Xiphoid process, inner surfaces of the lower six costal cartilages, and the lumbar vertebrae by the crura and arcuate ligaments",
+      "insertion": "Central tendon",
+      "innervation": "Phrenic nerves (C3 to C5)",
+      "action": "Main muscle of inspiration"
+    },
+    {
+      "id": "crus_dextrum_diaphragmatis",
+      "type": "muscle",
+      "name_la": "Crus dextrum diaphragmatis",
+      "name_en": "Right crus of the diaphragm",
+      "synonyms": [],
+      "short_la": "Crus dextrum",
+      "short_en": "Right crus",
+      "definition": "Lumbar origin of the diaphragm from the bodies and discs of L1 to L3. Longer and broader than the left crus; its fibres surround the oesophageal hiatus."
+    },
+    {
+      "id": "crus_sinistrum_diaphragmatis",
+      "type": "muscle",
+      "name_la": "Crus sinistrum diaphragmatis",
+      "name_en": "Left crus of the diaphragm",
+      "synonyms": [],
+      "short_la": "Crus sinistrum",
+      "short_en": "Left crus",
+      "definition": "Lumbar origin of the diaphragm from the bodies and discs of L1 and L2."
+    },
+    {
+      "id": "lig_arcuatum_medianum",
+      "type": "ligament",
+      "name_la": "Ligamentum arcuatum medianum",
+      "name_en": "Median arcuate ligament",
+      "synonyms": [],
+      "short_la": "Lig. arcuatum medianum",
+      "definition": "Fibrous arch joining the two crura in front of the aorta at about T12; the roof of the aortic hiatus."
+    },
+    {
+      "id": "lig_arcuatum_mediale",
+      "type": "ligament",
+      "name_la": "Ligamentum arcuatum mediale",
+      "name_en": "Medial arcuate ligament",
+      "synonyms": [],
+      "short_la": "Lig. arcuatum mediale",
+      "definition": "Thickened fascia over the top of psoas major, from the body of L1 or L2 to the transverse process of L1."
+    },
+    {
+      "id": "lig_arcuatum_laterale",
+      "type": "ligament",
+      "name_la": "Ligamentum arcuatum laterale",
+      "name_en": "Lateral arcuate ligament",
+      "synonyms": [],
+      "short_la": "Lig. arcuatum laterale",
+      "definition": "Thickened fascia over the top of quadratus lumborum, from the transverse process of L1 to the 12th rib."
+    },
+    {
+      "id": "hiatus_aorticus",
+      "type": "opening",
+      "name_la": "Hiatus aorticus",
+      "name_en": "Aortic hiatus",
+      "synonyms": [],
+      "definition": "Opening behind the median arcuate ligament at T12 for the aorta, the thoracic duct and often the azygos vein."
+    },
+    {
+      "id": "plexus_lumbalis",
+      "type": "nerve",
+      "name_la": "Plexus lumbalis",
+      "name_en": "Lumbar plexus",
+      "synonyms": [],
+      "roots": "Anterior rami of L1 to L4, often with a contribution from T12",
+      "course": "Forms within psoas major; its branches leave the lateral border, the anterior surface and the medial border of the muscle"
+    },
+    {
+      "id": "n_genitofemoralis",
+      "type": "nerve",
+      "name_la": "N. genitofemoralis",
+      "name_en": "Genitofemoral nerve",
+      "synonyms": [],
+      "roots": "L1, L2",
+      "course": "Pierces psoas major and runs down on its anterior surface, behind the peritoneum; divides into genital and femoral branches",
+      "territory": "Genital branch: cremaster and skin of the anterior scrotum or labium majus. Femoral branch: skin over the femoral triangle"
+    },
+    {
+      "id": "n_femoralis",
+      "type": "nerve",
+      "name_la": "N. femoralis",
+      "name_en": "Femoral nerve",
+      "synonyms": [],
+      "roots": "L2 to L4, posterior divisions",
+      "course": "Leaves the lateral border of psoas low down, runs in the groove between psoas and iliacus, and passes under the inguinal ligament lateral to the femoral artery",
+      "territory": "Iliacus, pectineus, sartorius, quadriceps; skin of the anterior thigh and, through the saphenous nerve, the medial leg"
+    },
+    {
+      "id": "n_obturatorius",
+      "type": "nerve",
+      "name_la": "N. obturatorius",
+      "name_en": "Obturator nerve",
+      "synonyms": [],
+      "roots": "L2 to L4, anterior divisions",
+      "course": "Leaves the medial border of psoas, runs on the lateral pelvic wall and through the obturator canal",
+      "territory": "Adductor muscles, gracilis, obturator externus; skin of the medial thigh"
+    },
+    {
+      "id": "truncus_sympathicus",
+      "type": "nerve",
+      "name_la": "Truncus sympathicus",
+      "name_en": "Sympathetic trunk",
+      "synonyms": [
+        "Lumbar sympathetic chain"
+      ],
+      "course": "Lumbar part lies on the anterolateral vertebral bodies along the medial border of psoas: on the right behind the edge of the IVC, on the left beside the aorta. Lumbar vessels usually cross it."
+    },
+    {
+      "id": "plexus_hypogastricus_superior",
+      "type": "nerve",
+      "name_la": "Plexus hypogastricus superior",
+      "name_en": "Superior hypogastric plexus",
+      "synonyms": [
+        "Presacral nerve"
+      ],
+      "course": "Network in front of the aortic bifurcation, the body of L5 and the left common iliac vein and artery; divides into the right and left hypogastric nerves",
+      "territory": "Sympathetic supply to the pelvic viscera; needed for emission and closure of the bladder neck at ejaculation"
+    },
+    {
+      "id": "aorta_abdominalis",
+      "type": "artery",
+      "name_la": "Pars abdominalis aortae",
+      "name_en": "Abdominal aorta",
+      "synonyms": [
+        "Aorta abdominalis"
+      ],
+      "short_la": "Aorta abdominalis",
+      "from": "Continuation of the thoracic aorta through the aortic hiatus at T12",
+      "course": "Descends on the lumbar vertebral bodies slightly left of the midline and divides into the common iliac arteries at L4"
+    },
+    {
+      "id": "v_cava_inferior",
+      "type": "vein",
+      "name_la": "V. cava inferior",
+      "name_en": "Inferior vena cava",
+      "synonyms": [
+        "IVC"
+      ],
+      "course": "Formed at L5 by the common iliac veins, to the right of the midline and behind the right common iliac artery. Ascends to the right of the aorta, grooves the liver and passes through the caval opening of the central tendon at T8"
+    },
+    {
+      "id": "truncus_coeliacus",
+      "type": "artery",
+      "name_la": "Truncus coeliacus",
+      "name_en": "Coeliac trunk",
+      "synonyms": [
+        "Celiac trunk",
+        "Coeliac axis"
+      ],
+      "from": "Front of the aorta at T12, just below the aortic hiatus",
+      "course": "Short trunk dividing into the left gastric, splenic and common hepatic arteries"
+    },
+    {
+      "id": "a_mesenterica_superior",
+      "type": "artery",
+      "name_la": "A. mesenterica superior",
+      "name_en": "Superior mesenteric artery",
+      "synonyms": [
+        "SMA"
+      ],
+      "from": "Front of the aorta at L1, behind the neck of the pancreas",
+      "course": "Passes in front of the left renal vein, the uncinate process and the third part of the duodenum into the root of the mesentery"
+    },
+    {
+      "id": "v_mesenterica_superior",
+      "type": "vein",
+      "name_la": "V. mesenterica superior",
+      "name_en": "Superior mesenteric vein",
+      "synonyms": [
+        "SMV"
+      ],
+      "course": "Lies to the right of the superior mesenteric artery; joins the splenic vein behind the neck of the pancreas to form the portal vein"
+    },
+    {
+      "id": "a_mesenterica_inferior",
+      "type": "artery",
+      "name_la": "A. mesenterica inferior",
+      "name_en": "Inferior mesenteric artery",
+      "synonyms": [
+        "IMA"
+      ],
+      "from": "Front of the aorta at L3, behind the third part of the duodenum",
+      "course": "Runs down and to the left; continues as the superior rectal artery across the left common iliac vessels"
+    },
+    {
+      "id": "a_renalis",
+      "type": "artery",
+      "name_la": "A. renalis",
+      "name_en": "Renal artery",
+      "synonyms": [],
+      "from": "Sides of the aorta at L1 to L2, just below the superior mesenteric artery",
+      "course": "The right is longer and passes behind the IVC. Near the hilum each divides into segmental arteries, which are end arteries"
+    },
+    {
+      "id": "a_renalis_accessoria",
+      "type": "artery",
+      "name_la": "A. renalis accessoria",
+      "name_en": "Accessory renal artery",
+      "synonyms": [
+        "Polar artery",
+        "Aberrant renal artery"
+      ],
+      "definition": "Additional renal artery, usually from the aorta above or below the main one, often entering a pole directly. Represents an embryonic renal artery that did not regress. It is an end artery to its territory.",
+      "review_notes": [
+        "Not a Terminologia Anatomica 2 term; Latin given descriptively. Check.",
+        "Frequency of multiple renal arteries is given as about a quarter to a third of people depending on the source; no number is used in questions."
+      ]
+    },
+    {
+      "id": "v_renalis_sinistra",
+      "type": "vein",
+      "name_la": "V. renalis sinistra",
+      "name_en": "Left renal vein",
+      "synonyms": [],
+      "course": "Passes in front of the aorta just below the origin of the superior mesenteric artery to reach the IVC. Receives the left suprarenal and left gonadal veins, often the left inferior phrenic vein and a lumbar (lumbar-renal) vein from behind"
+    },
+    {
+      "id": "v_renalis_dextra",
+      "type": "vein",
+      "name_la": "V. renalis dextra",
+      "name_en": "Right renal vein",
+      "synonyms": [],
+      "course": "Short; runs from the right hilum directly into the IVC"
+    },
+    {
+      "id": "a_testicularis",
+      "type": "artery",
+      "name_la": "A. testicularis",
+      "name_en": "Testicular artery",
+      "synonyms": [
+        "Gonadal artery",
+        "Ovarian artery (A. ovarica)"
+      ],
+      "from": "Front of the aorta at about L2",
+      "course": "Descends on psoas, crosses in front of the ureter and the external iliac artery to the deep inguinal ring; in women the ovarian artery enters the suspensory ligament of the ovary"
+    },
+    {
+      "id": "v_testicularis_sinistra",
+      "type": "vein",
+      "name_la": "V. testicularis sinistra",
+      "name_en": "Left testicular vein",
+      "synonyms": [
+        "Left gonadal vein",
+        "Left ovarian vein"
+      ],
+      "course": "Ascends on psoas and drains into the left renal vein at a right angle"
+    },
+    {
+      "id": "v_testicularis_dextra",
+      "type": "vein",
+      "name_la": "V. testicularis dextra",
+      "name_en": "Right testicular vein",
+      "synonyms": [
+        "Right gonadal vein",
+        "Right ovarian vein"
+      ],
+      "course": "Ascends on psoas and drains obliquely into the front of the IVC, below the right renal vein"
+    },
+    {
+      "id": "a_phrenica_inferior",
+      "type": "artery",
+      "name_la": "A. phrenica inferior",
+      "name_en": "Inferior phrenic artery",
+      "synonyms": [],
+      "from": "Aorta at T12, or the coeliac trunk",
+      "course": "Runs up on the crus to the undersurface of the diaphragm; gives the superior suprarenal arteries"
+    },
+    {
+      "id": "a_iliaca_communis",
+      "type": "artery",
+      "name_la": "A. iliaca communis",
+      "name_en": "Common iliac artery",
+      "synonyms": [],
+      "from": "Aortic bifurcation at L4",
+      "course": "Runs down and laterally and divides in front of the sacroiliac joint into the external and internal iliac arteries; the ureter crosses this bifurcation"
+    },
+    {
+      "id": "v_iliaca_communis",
+      "type": "vein",
+      "name_la": "V. iliaca communis",
+      "name_en": "Common iliac vein",
+      "synonyms": [],
+      "course": "Formed by the external and internal iliac veins; the two unite at L5 to form the IVC"
+    },
+    {
+      "id": "v_iliaca_communis_sinistra",
+      "type": "vein",
+      "name_la": "V. iliaca communis sinistra",
+      "name_en": "Left common iliac vein",
+      "synonyms": [],
+      "course": "Longer and more oblique than the right; crosses the body of L5 behind the right common iliac artery to reach the IVC"
+    },
+    {
+      "id": "a_iliaca_interna",
+      "type": "artery",
+      "name_la": "A. iliaca interna",
+      "name_en": "Internal iliac artery",
+      "synonyms": [
+        "Hypogastric artery"
+      ],
+      "from": "Common iliac artery, in front of the sacroiliac joint",
+      "course": "Descends into the pelvis to supply the pelvic viscera, perineum and gluteal region"
+    },
+    {
+      "id": "v_iliaca_externa",
+      "type": "vein",
+      "name_la": "V. iliaca externa",
+      "name_en": "External iliac vein",
+      "synonyms": [],
+      "course": "Continuation of the femoral vein above the inguinal ligament; lies medial to the external iliac artery and joins the internal iliac vein to form the common iliac vein"
+    },
+    {
+      "id": "cisterna_chyli",
+      "type": "lymphatic",
+      "name_la": "Cisterna chyli",
+      "name_en": "Cisterna chyli",
+      "synonyms": [],
+      "definition": "Lymph sac on the bodies of L1 and L2, to the right of the aorta and behind the right crus. Receives the lumbar and intestinal lymph trunks and continues as the thoracic duct through the aortic hiatus."
+    },
+    {
+      "id": "corpora_paraaortica",
+      "type": "organ",
+      "name_la": "Corpora paraaortica",
+      "name_en": "Para-aortic bodies",
+      "synonyms": [
+        "Organ of Zuckerkandl"
+      ],
+      "definition": "Small masses of chromaffin tissue beside the aorta, mainly near the origin of the inferior mesenteric artery; large in the fetus, they regress after birth. A site of extra-adrenal paraganglioma.",
+      "embryology": {
+        "germ_layer": "Neural crest",
+        "origin": "Neural crest cells",
+        "becomes": "Chromaffin cells"
+      }
+    },
+    {
+      "id": "mesoderma_intermedium",
+      "type": "embryonic_tissue",
+      "name_la": "Mesoderma intermedium",
+      "name_en": "Intermediate mesoderm",
+      "synonyms": [],
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Mesoderm between the paraxial and lateral plate mesoderm",
+        "becomes": "Nephrogenic cord: pronephros, mesonephros, metanephros; gonads and genital ducts"
+      },
+      "review_notes": [
+        "Verify the Latin term against Terminologia Embryologica."
+      ]
+    },
+    {
+      "id": "pronephros",
+      "type": "embryonic_tissue",
+      "name_la": "Pronephros",
+      "name_en": "Pronephros",
+      "synonyms": [],
+      "embryology": {
+        "germ_layer": "Mesoderm (intermediate)",
+        "origin": "Cervical part of the nephrogenic cord, week 4",
+        "becomes": "Nothing; it never functions and regresses by the end of week 4"
+      }
+    },
+    {
+      "id": "mesonephros",
+      "type": "embryonic_tissue",
+      "name_la": "Mesonephros",
+      "name_en": "Mesonephros",
+      "synonyms": [
+        "Wolffian body"
+      ],
+      "embryology": {
+        "germ_layer": "Mesoderm (intermediate)",
+        "origin": "Thoracolumbar nephrogenic cord, from week 4",
+        "becomes": "Functions briefly, then regresses; some tubules persist in males as efferent ductules of the testis"
+      }
+    },
+    {
+      "id": "metanephros",
+      "type": "embryonic_tissue",
+      "name_la": "Metanephros",
+      "name_en": "Metanephros",
+      "synonyms": [
+        "Permanent kidney primordium"
+      ],
+      "embryology": {
+        "germ_layer": "Mesoderm (intermediate)",
+        "origin": "Ureteric bud and metanephric blastema in the sacral region, week 5",
+        "becomes": "Permanent kidney"
+      }
+    },
+    {
+      "id": "ductus_mesonephricus",
+      "type": "embryonic_tissue",
+      "name_la": "Ductus mesonephricus",
+      "name_en": "Mesonephric duct",
+      "synonyms": [
+        "Wolffian duct"
+      ],
+      "embryology": {
+        "germ_layer": "Mesoderm (intermediate)",
+        "origin": "Duct draining the mesonephric tubules into the cloaca",
+        "becomes": "Ureteric bud; in males the epididymis, ductus deferens, seminal vesicle and ejaculatory duct"
+      }
+    },
+    {
+      "id": "gemma_ureterica",
+      "type": "embryonic_tissue",
+      "name_la": "Gemma ureterica",
+      "name_en": "Ureteric bud",
+      "synonyms": [
+        "Metanephric diverticulum"
+      ],
+      "embryology": {
+        "germ_layer": "Mesoderm (intermediate)",
+        "origin": "Outgrowth of the mesonephric duct near the cloaca, week 5",
+        "becomes": "Ureter, renal pelvis, major and minor calyces, collecting ducts",
+        "anomalies": "Early splitting: bifid or duplex ureter; abnormal origin: ectopic ureter; failure: renal agenesis"
+      },
+      "review_notes": [
+        "Verify the Latin term against Terminologia Embryologica."
+      ]
+    },
+    {
+      "id": "blastema_metanephricum",
+      "type": "embryonic_tissue",
+      "name_la": "Blastema metanephricum",
+      "name_en": "Metanephric blastema",
+      "synonyms": [
+        "Metanephric mesenchyme",
+        "Metanephric cap"
+      ],
+      "embryology": {
+        "germ_layer": "Mesoderm (intermediate)",
+        "origin": "Caudal part of the nephrogenic cord, induced by the ureteric bud",
+        "becomes": "Nephrons: glomerular capsule, proximal convoluted tubule, loop of Henle, distal convoluted tubule"
+      },
+      "review_notes": [
+        "Verify the Latin term against Terminologia Embryologica."
+      ]
+    },
+    {
+      "id": "nephronum",
+      "type": "embryonic_tissue",
+      "name_la": "Nephronum",
+      "name_en": "Nephron",
+      "synonyms": [],
+      "definition": "Functional unit of the kidney: renal corpuscle and tubule up to the collecting duct.",
+      "embryology": {
+        "germ_layer": "Mesoderm (intermediate)",
+        "origin": "Metanephric blastema, induced by each tip of the ureteric bud",
+        "becomes": "Glomerular capsule, proximal and distal convoluted tubules, loop of Henle"
+      },
+      "review_notes": [
+        "Nephronum is a Terminologia Histologica term; check usage."
+      ]
+    },
+    {
+      "id": "cloaca",
+      "type": "embryonic_tissue",
+      "name_la": "Cloaca",
+      "name_en": "Cloaca",
+      "synonyms": [],
+      "embryology": {
+        "germ_layer": "Endoderm",
+        "origin": "Terminal part of the hindgut",
+        "becomes": "Divided by the urorectal septum into the urogenital sinus (bladder, urethra) and the anorectal canal"
+      }
+    },
+    {
+      "id": "v_cardinalis_posterior",
+      "type": "embryonic_tissue",
+      "name_la": "V. cardinalis posterior",
+      "name_en": "Posterior cardinal vein",
+      "synonyms": [],
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Early paired veins draining the body wall",
+        "becomes": "Root of the azygos vein and the common iliac veins; most of it regresses",
+        "anomalies": "If it forms the infrarenal IVC, the right ureter passes behind the IVC (retrocaval ureter)"
+      },
+      "review_notes": [
+        "Verify the Latin term against Terminologia Embryologica."
+      ]
+    },
+    {
+      "id": "v_subcardinalis",
+      "type": "embryonic_tissue",
+      "name_la": "V. subcardinalis",
+      "name_en": "Subcardinal vein",
+      "synonyms": [],
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Paired veins medial to the mesonephros, joined by an anastomosis in front of the aorta",
+        "becomes": "Right: prerenal segment of the IVC. The anastomosis: the part of the left renal vein in front of the aorta. Left: the end of the left gonadal and left suprarenal veins"
+      },
+      "review_notes": [
+        "Verify the Latin term against Terminologia Embryologica."
+      ]
+    },
+    {
+      "id": "v_supracardinalis",
+      "type": "embryonic_tissue",
+      "name_la": "V. supracardinalis",
+      "name_en": "Supracardinal vein",
+      "synonyms": [],
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Paired veins dorsal to the aorta",
+        "becomes": "Right: postrenal (infrarenal) segment of the IVC. Above the kidneys: azygos and hemiazygos veins",
+        "anomalies": "Persistent left supracardinal vein: double or left-sided infrarenal IVC"
+      },
+      "review_notes": [
+        "Verify the Latin term against Terminologia Embryologica.",
+        "Sadler calls the caudal part of this system the sacrocardinal veins and derives the infrarenal IVC from the right sacrocardinal vein; Moore (The Developing Human) uses supracardinal. Questions follow Moore."
+      ]
+    },
+    {
+      "id": "cortex_suprarenalis",
+      "type": "part",
+      "name_la": "Cortex glandulae suprarenalis",
+      "name_en": "Suprarenal cortex",
+      "synonyms": [
+        "Adrenal cortex"
+      ],
+      "short_la": "Cortex suprarenalis",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Coelomic epithelium of the posterior abdominal wall between the root of the dorsal mesentery and the urogenital ridge",
+        "becomes": "Fetal cortex (large, regresses after birth) and the adult zones: glomerulosa, fasciculata, reticularis",
+        "anomalies": "Congenital adrenal hyperplasia"
+      },
+      "review_notes": [
+        "Not a Terminologia Anatomica 2 term; Latin given descriptively. Check."
+      ]
+    },
+    {
+      "id": "medulla_suprarenalis",
+      "type": "part",
+      "name_la": "Medulla glandulae suprarenalis",
+      "name_en": "Suprarenal medulla",
+      "synonyms": [
+        "Adrenal medulla",
+        "Medulla"
+      ],
+      "short_la": "Medulla suprarenalis",
+      "embryology": {
+        "germ_layer": "Neural crest",
+        "origin": "Neural crest cells that migrate past the aorta and are enclosed by the cortex",
+        "becomes": "Chromaffin cells secreting adrenaline and noradrenaline",
+        "anomalies": "Neuroblastoma; phaeochromocytoma"
+      },
+      "review_notes": [
+        "Not a Terminologia Anatomica 2 term; Latin given descriptively. Check."
+      ]
+    },
+    {
+      "id": "ren_arcuatus",
+      "type": "anomaly",
+      "name_la": "Ren arcuatus",
+      "name_en": "Horseshoe kidney",
+      "synonyms": [
+        "Ren soleatus"
+      ],
+      "definition": "Both kidneys joined, usually at their lower poles, by an isthmus that lies in front of the aorta and IVC, just below the origin of the inferior mesenteric artery.",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Fusion of the lower poles while the kidneys lie close together in the pelvis",
+        "becomes": "Kidney held low by the IMA, with anterior hila and ureters passing in front of the isthmus",
+        "anomalies": "Pelviureteric junction obstruction, stones, infection; associated with Turner syndrome"
+      },
+      "review_notes": [
+        "Latin term for horseshoe kidney uncertain (ren arcuatus or ren soleatus); check."
+      ]
+    },
+    {
+      "id": "zona_retroperitonealis_i",
+      "type": "region",
+      "name_la": "Zone I of the retroperitoneum",
+      "name_en": "Zone I of the retroperitoneum",
+      "synonyms": [
+        "Central zone"
+      ],
+      "short_la": "Zone I (central)",
+      "short_en": "Zone I (central)",
+      "definition": "Central retroperitoneum from the aortic hiatus to the sacral promontory: aorta, IVC, origins of the coeliac trunk, SMA and renal vessels, pancreas and duodenum.",
+      "review_notes": [
+        "Clinical trauma term; no TA2 equivalent, so the Latin field repeats the English."
+      ]
+    },
+    {
+      "id": "zona_retroperitonealis_ii",
+      "type": "region",
+      "name_la": "Zone II of the retroperitoneum",
+      "name_en": "Zone II of the retroperitoneum",
+      "synonyms": [
+        "Lateral zone",
+        "Perirenal zone"
+      ],
+      "short_la": "Zone II (lateral)",
+      "short_en": "Zone II (lateral)",
+      "definition": "Right and left lateral retroperitoneum: kidneys, renal vessels beyond their origins, and the retroperitoneal colon.",
+      "review_notes": [
+        "Clinical trauma term; no TA2 equivalent."
+      ]
+    },
+    {
+      "id": "zona_retroperitonealis_iii",
+      "type": "region",
+      "name_la": "Zone III of the retroperitoneum",
+      "name_en": "Zone III of the retroperitoneum",
+      "synonyms": [
+        "Pelvic zone"
+      ],
+      "short_la": "Zone III (pelvic)",
+      "short_en": "Zone III (pelvic)",
+      "definition": "Pelvic retroperitoneum with the iliac vessels.",
+      "review_notes": [
+        "Clinical trauma term; no TA2 equivalent."
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_retro_psoas",
+      "text": "Psoas major arises from T12 to L5 beside the vertebral bodies, joins iliacus to insert on the lesser trochanter, is supplied directly by anterior rami of L1 to L3, and flexes the hip."
+    },
+    {
+      "id": "f_retro_ql",
+      "text": "Quadratus lumborum runs lateral to psoas from the 12th rib and lumbar transverse processes to the iliolumbar ligament and iliac crest; it fixes the 12th rib and bends the trunk to its own side."
+    },
+    {
+      "id": "f_retro_crura",
+      "text": "The right crus is longer (L1 to L3) than the left (L1 to L2); they meet in front of the aorta at T12 as the median arcuate ligament."
+    },
+    {
+      "id": "f_retro_arcuate",
+      "text": "The median arcuate ligament arches over the aorta, the medial arcuate ligament over psoas major and the lateral arcuate ligament over quadratus lumborum."
+    },
+    {
+      "id": "f_retro_kidney_bed",
+      "text": "Behind the kidney lie the diaphragm, psoas major, quadratus lumborum and the transversus aponeurosis, crossed by the subcostal, iliohypogastric and ilioinguinal nerves."
+    },
+    {
+      "id": "f_retro_pleura",
+      "text": "The costodiaphragmatic recess of the pleura lies behind the upper pole of the kidney and extends below the 12th rib medially, so access above the 12th rib risks pneumothorax."
+    },
+    {
+      "id": "f_retro_kidney_level",
+      "text": "The kidneys lie at about T12 to L3, the right slightly lower because of the liver; the hila lie near the transpyloric plane at L1."
+    },
+    {
+      "id": "f_retro_relations_ant",
+      "text": "In front of the right kidney: liver, second part of the duodenum, right colic flexure and small bowel. In front of the left: stomach, spleen, tail of the pancreas, left colic flexure and jejunum."
+    },
+    {
+      "id": "f_retro_cortex_medulla",
+      "text": "The cortex lies under the capsule and dips between the pyramids as renal columns; the medulla consists of pyramids whose apices are the papillae."
+    },
+    {
+      "id": "f_retro_collecting",
+      "text": "Urine flows from the papilla into a minor calyx, then a major calyx, the renal pelvis, the pelviureteric junction and the ureter."
+    },
+    {
+      "id": "f_retro_adrenal_shape",
+      "text": "The right suprarenal gland is pyramidal and lies partly behind the IVC; the left is crescentic along the medial border of the upper pole towards the hilum."
+    },
+    {
+      "id": "f_retro_adrenal_vessels",
+      "text": "Each suprarenal gland has three arteries (from the inferior phrenic artery, aorta and renal artery) but one vein: the right is short and enters the back of the IVC, the left drains into the left renal vein."
+    },
+    {
+      "id": "f_retro_adrenal_separate",
+      "text": "The suprarenal gland lies in its own compartment of the renal fascia and develops separately from the kidney, so it stays in place in renal agenesis or ectopia and after simple nephrectomy."
+    },
+    {
+      "id": "f_retro_aorta_levels",
+      "text": "Coeliac trunk T12, superior mesenteric artery L1, renal arteries L1 to L2, gonadal arteries L2, inferior mesenteric artery L3, aortic bifurcation L4."
+    },
+    {
+      "id": "f_retro_aorta_branches",
+      "text": "The abdominal aorta has unpaired anterior gut branches (coeliac, SMA, IMA), paired lateral branches (inferior phrenic, middle suprarenal, renal, gonadal), paired lumbar arteries and the median sacral artery."
+    },
+    {
+      "id": "f_retro_ivc",
+      "text": "The IVC is formed at L5 by the common iliac veins, to the right of the midline and behind the right common iliac artery; it passes through the central tendon at T8."
+    },
+    {
+      "id": "f_retro_lrv",
+      "text": "The left renal vein is long and crosses in front of the aorta just below the origin of the SMA; it marks the upper limit of the infrarenal aorta and can be divided near the IVC because its tributaries drain the kidney."
+    },
+    {
+      "id": "f_retro_rra",
+      "text": "The right renal artery is longer than the left and passes behind the IVC."
+    },
+    {
+      "id": "f_retro_gonadal_veins",
+      "text": "The right gonadal vein drains into the IVC; the left drains into the left renal vein at a right angle."
+    },
+    {
+      "id": "f_retro_lumbar_vein",
+      "text": "The left renal vein often receives a lumbar (lumbar-renal) vein from behind, which must be tied before the vein or kidney is mobilised."
+    },
+    {
+      "id": "f_retro_cisterna",
+      "text": "The cisterna chyli lies on L1 and L2 to the right of the aorta, behind the right crus; injury to it or the lumbar lymph trunks causes chylous ascites."
+    },
+    {
+      "id": "f_retro_plexus_psoas",
+      "text": "From the lateral border of psoas: iliohypogastric, ilioinguinal, lateral femoral cutaneous and femoral nerves; from its anterior surface: genitofemoral; from its medial border: obturator nerve and lumbosacral trunk."
+    },
+    {
+      "id": "f_retro_plexus_roots",
+      "text": "Iliohypogastric and ilioinguinal L1; genitofemoral L1, L2; lateral femoral cutaneous L2, L3; femoral and obturator L2 to L4."
+    },
+    {
+      "id": "f_retro_genitofemoral",
+      "text": "The genitofemoral nerve pierces psoas and runs on its front; its genital branch supplies cremaster and anterior scrotal or labial skin, its femoral branch the skin over the femoral triangle."
+    },
+    {
+      "id": "f_retro_sympathetic",
+      "text": "The lumbar sympathetic trunk lies on the vertebral bodies along the medial border of psoas, behind the IVC on the right and beside the aorta on the left."
+    },
+    {
+      "id": "f_retro_hypogastric",
+      "text": "The superior hypogastric plexus lies in front of the aortic bifurcation, L5 and the left common iliac vessels; injury causes retrograde ejaculation."
+    },
+    {
+      "id": "f_retro_ureter_pain",
+      "text": "Ureteric pain travels with visceral afferents to T11 to L2, so it moves from loin to groin and scrotum or labium as a stone descends."
+    },
+    {
+      "id": "f_retro_gerota",
+      "text": "The renal fascia encloses the kidney, suprarenal gland and perirenal fat; it is closed above and laterally but only loosely joined below, around the ureter.",
+      "review_notes": [
+        "Sources differ on how the renal fascia closes inferiorly and medially; wording follows Moore."
+      ]
+    },
+    {
+      "id": "f_retro_spaces",
+      "text": "Anterior pararenal space: pancreas, retroperitoneal duodenum, ascending and descending colon. Perirenal space: kidney, suprarenal gland, perirenal fat. Posterior pararenal space: fat only."
+    },
+    {
+      "id": "f_retro_grey_turner",
+      "text": "Blood or exudate in the retroperitoneum can track to the skin of the flank (Grey Turner's sign), as in haemorrhagic pancreatitis or a ruptured aneurysm."
+    },
+    {
+      "id": "f_retro_hilum",
+      "text": "At the hilum, from front to back: renal vein, renal artery, renal pelvis."
+    },
+    {
+      "id": "f_retro_segments",
+      "text": "Segmental renal arteries are end arteries, so blocking one infarcts its segment; the veins anastomose freely. Brödel's line, just behind the lateral border, is relatively avascular."
+    },
+    {
+      "id": "f_retro_ureter_narrowings",
+      "text": "The ureter narrows at the pelviureteric junction, where it crosses the iliac vessels at the pelvic brim, and in the bladder wall (the narrowest); stones lodge there."
+    },
+    {
+      "id": "f_retro_ureter_course",
+      "text": "The ureter descends on psoas, in line with the tips of the lumbar transverse processes, and crosses the bifurcation of the common iliac artery at the pelvic brim."
+    },
+    {
+      "id": "f_retro_ureter_crossings",
+      "text": "The gonadal vessels cross in front of both ureters. The right ureter is also crossed by the right colic and ileocolic vessels and the root of the mesentery; the left passes under the root of the sigmoid mesocolon."
+    },
+    {
+      "id": "f_retro_ureter_blood",
+      "text": "Arteries reach the abdominal ureter from the medial side and the pelvic ureter from the lateral side; stripping the ureter of its adventitia causes ischaemic stricture."
+    },
+    {
+      "id": "f_retro_ureter_id",
+      "text": "At operation the ureter is recognised by peristalsis when gently pinched and by its crossing of the iliac bifurcation; it stays behind the fascia of Toldt during colonic mobilisation."
+    },
+    {
+      "id": "f_retro_three_kidneys",
+      "text": "Intermediate mesoderm forms three kidney systems in sequence: pronephros (week 4, regresses), mesonephros (works briefly, leaves its duct) and metanephros (week 5, permanent)."
+    },
+    {
+      "id": "f_retro_bud_blastema",
+      "text": "The ureteric bud forms the ureter, renal pelvis, calyces and collecting ducts; the metanephric blastema forms the nephrons. Each induces the other."
+    },
+    {
+      "id": "f_retro_ascent",
+      "text": "The kidneys rise from the pelvis to the lumbar region by about week 9, their hila turn from anterior to medial, and they take arteries from ever higher levels while the lower ones regress."
+    },
+    {
+      "id": "f_retro_accessory",
+      "text": "Accessory renal arteries are embryonic arteries that did not regress; they are end arteries, and a lower-pole vessel can cross and obstruct the pelviureteric junction."
+    },
+    {
+      "id": "f_retro_horseshoe",
+      "text": "In a horseshoe kidney the lower poles fuse; the isthmus is held below the IMA, the hila face forwards, and the ureters pass in front of the isthmus, favouring obstruction and stones."
+    },
+    {
+      "id": "f_retro_agenesis",
+      "text": "Bilateral renal agenesis causes oligohydramnios and the Potter sequence, with fatal pulmonary hypoplasia; unilateral agenesis is often silent, with an enlarged single kidney."
+    },
+    {
+      "id": "f_retro_duplex",
+      "text": "In a complete duplex kidney the upper-pole ureter opens lower and more medially and tends to obstruct or be ectopic; the lower-pole ureter tends to reflux (Weigert–Meyer rule)."
+    },
+    {
+      "id": "f_retro_adrenal_origin",
+      "text": "The suprarenal cortex comes from coelomic mesoderm, the medulla from neural crest; cortical disorders include congenital adrenal hyperplasia, medullary tumours include phaeochromocytoma and neuroblastoma."
+    },
+    {
+      "id": "f_retro_ivc_dev",
+      "text": "The IVC is built from several embryonic veins: hepatic segment from the right vitelline vein, prerenal from the right subcardinal, renal from a subcardinal–supracardinal anastomosis, postrenal from the right supracardinal. The left renal vein crosses the aorta along the intersubcardinal anastomosis.",
+      "review_notes": [
+        "Sadler names the source of the infrarenal segment the sacrocardinal vein; Moore uses supracardinal. Check which wording to teach."
+      ]
+    },
+    {
+      "id": "f_retro_ivc_variants",
+      "text": "Persistence or regression of the wrong embryonic vein gives a double or left-sided IVC, azygos continuation, a retroaortic or circumaortic left renal vein, or a retrocaval ureter."
+    },
+    {
+      "id": "f_retro_aaa",
+      "text": "An abdominal aortic aneurysm is a diameter of 3.0 cm or more, usually infrarenal; elective repair is offered at 5.5 cm in men (many guidelines use 5.0 cm in women), with rapid growth or with symptoms.",
+      "review_notes": [
+        "Thresholds follow ESVS 2024 (5.5 cm men, consider 5.0 cm women; growth of 1 cm or more per year). NICE NG156 uses 5.5 cm for both sexes. Check which guideline applies locally."
+      ]
+    },
+    {
+      "id": "f_retro_aaa_rupture",
+      "text": "A ruptured AAA usually bleeds into the left retroperitoneum, which may contain it briefly; treat with permissive hypotension and rapid proximal control, supracoeliac if the neck is buried in haematoma."
+    },
+    {
+      "id": "f_retro_nutcracker",
+      "text": "In nutcracker syndrome the left renal vein is squeezed between the SMA and the aorta, causing haematuria, left flank pain and left gonadal vein reflux."
+    },
+    {
+      "id": "f_retro_may_thurner",
+      "text": "In May–Thurner syndrome the left common iliac vein is compressed between the right common iliac artery and L5, predisposing to left iliofemoral thrombosis."
+    },
+    {
+      "id": "f_retro_varicocele",
+      "text": "Varicoceles are usually left-sided because of the long left gonadal vein entering the left renal vein at a right angle; a new varicocele that does not empty lying down suggests a renal tumour or retroperitoneal mass."
+    },
+    {
+      "id": "f_retro_puj",
+      "text": "Pelviureteric junction obstruction is caused by an aperistaltic segment or a crossing lower-pole vessel; it gives loin pain after a fluid load and is treated by pyeloplasty."
+    },
+    {
+      "id": "f_retro_rpf",
+      "text": "Retroperitoneal fibrosis forms a plaque around the infrarenal aorta that encases the ureters and pulls them medially, causing obstruction."
+    },
+    {
+      "id": "f_retro_psoas_abscess",
+      "text": "A psoas abscess may be primary (haematogenous) or spread from the spine, Crohn's disease, appendix or colon; the hip is held flexed, extension hurts, and pus can track to the groin below the inguinal ligament."
+    },
+    {
+      "id": "f_retro_sarcoma",
+      "text": "Liposarcoma is the most common primary retroperitoneal sarcoma; treat by complete en bloc resection, often with adjacent organs, after a percutaneous core biopsy through the retroperitoneum.",
+      "review_notes": [
+        "Based on the Trans-Atlantic RPS Working Group consensus (2015)."
+      ]
+    },
+    {
+      "id": "f_retro_rcc_ivc",
+      "text": "Renal cell carcinoma can grow as a tumour thrombus along the renal vein into the IVC, as far as the right atrium; its upper limit must be imaged before nephrectomy."
+    },
+    {
+      "id": "f_retro_zones",
+      "text": "Retroperitoneal zones: I central (aorta, IVC, visceral artery origins, pancreas, duodenum), II lateral (kidneys and colon), III pelvic (iliac vessels)."
+    },
+    {
+      "id": "f_retro_zone_rules",
+      "text": "Zone I haematomas are always explored. Zones II and III are explored after penetrating injury; after blunt injury only if expanding, pulsatile or ruptured, and pelvic bleeding is managed by packing or angioembolisation.",
+      "review_notes": [
+        "Selective non-operative management of penetrating flank injuries is increasingly used; the rule here is the classic teaching."
+      ]
+    },
+    {
+      "id": "f_retro_kocher",
+      "text": "A Kocher manoeuvre mobilises the duodenum and pancreatic head medially, exposing the IVC and right renal vein behind them."
+    },
+    {
+      "id": "f_retro_cattell",
+      "text": "A right medial visceral rotation (Cattell–Braasch) mobilises the right colon and the root of the mesentery with a Kocher manoeuvre, exposing the infrarenal aorta, IVC and iliac vessels."
+    },
+    {
+      "id": "f_retro_mattox",
+      "text": "A left medial visceral rotation (Mattox) turns the left colon, spleen, tail of the pancreas and stomach medially, exposing the aorta from the hiatus to the bifurcation with the coeliac trunk, SMA and left renal artery."
+    },
+    {
+      "id": "f_retro_aaa_exposure",
+      "text": "In transperitoneal infrarenal aortic exposure, the small bowel goes to the right, the duodenum is freed from the aorta, the left renal vein marks the upper limit of the neck and the ureters cross the iliac bifurcations."
+    },
+    {
+      "id": "f_retro_colon_ischaemia",
+      "text": "After aortic repair the sigmoid colon can become ischaemic if IMA flow is lost and collaterals are poor; it presents with bloody diarrhoea and is diagnosed by sigmoidoscopy."
+    },
+    {
+      "id": "f_retro_duodenum_aorta",
+      "text": "The third and fourth parts of the duodenum lie directly on the infrarenal aorta; after graft repair an aortoenteric fistula announces itself with a herald bleed."
+    },
+    {
+      "id": "f_retro_nephrectomy",
+      "text": "In radical nephrectomy the renal artery is tied before the vein; on the left the gonadal, suprarenal and lumbar tributaries of the renal vein are tied, on the right the short renal vein is close to the IVC."
+    },
+    {
+      "id": "f_retro_flank_nerve",
+      "text": "A flank incision near the 12th rib can injure the subcostal nerve, giving numbness and a bulging, weak flank."
+    }
+  ],
+  "images": [
+    {
+      "id": "img_retro_wall",
+      "kind": "schematic_svg",
+      "description": "Schematic anterior view of the posterior abdominal wall with the viscera removed: diaphragm with crura and arcuate ligaments, psoas major, quadratus lumborum, iliacus, transversus abdominis, sympathetic trunks and the branches of the lumbar plexus.",
+      "candidate_sources": "Drawn in-house as SVG (app/figures/retro.js)",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_retro_vessels",
+      "kind": "schematic_svg",
+      "description": "Schematic anterior view of the abdominal aorta and IVC with their branches and tributaries, kidneys, suprarenal glands, renal pelves and ureters, with vertebral levels.",
+      "candidate_sources": "Drawn in-house as SVG (app/figures/retro.js)",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_retro_kidney",
+      "kind": "schematic_svg",
+      "description": "Schematic coronal section of the right kidney: capsule, cortex, pyramids, columns, papillae, minor and major calyces, pelvis, sinus, pelviureteric junction, ureter, renal artery and vein.",
+      "candidate_sources": "Drawn in-house as SVG (app/figures/retro.js)",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_retro_axial",
+      "kind": "schematic_svg",
+      "description": "Schematic transverse section at L2 in CT orientation: peritoneum, anterior pararenal, perirenal and posterior pararenal spaces, renal fascia, kidneys, aorta, IVC, SMA, SMV, left renal vein, pancreas, duodenum, colon, psoas and quadratus lumborum.",
+      "candidate_sources": "Drawn in-house as SVG (app/figures/retro.js)",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_retro_dev",
+      "kind": "schematic_svg",
+      "description": "Four-stage schematic of development: 1 pronephros, mesonephros and metanephros along the nephrogenic cord; 2 ureteric bud branching in the metanephric blastema; 3 ascent of the kidneys with transient and accessory arteries; 4 transverse section showing the origin of the suprarenal cortex and medulla.",
+      "candidate_sources": "Drawn in-house as SVG (app/figures/retro.js)",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_retro_horseshoe",
+      "kind": "schematic_svg",
+      "description": "Schematic horseshoe kidney with the isthmus below the IMA and the ureters passing in front of it.",
+      "candidate_sources": "Drawn in-house as SVG (app/figures/retro.js)",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_retro_zones",
+      "kind": "schematic_svg",
+      "description": "Schematic of the three trauma zones of the retroperitoneum.",
+      "candidate_sources": "Drawn in-house as SVG (app/figures/retro.js)",
+      "status": "schematic drawn"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "retro_l1",
+      "tier": 1,
+      "title": "The posterior abdominal wall",
+      "goal": "Name the muscles and parts of the diaphragm that form the floor of the retroperitoneum."
+    },
+    {
+      "id": "retro_l2",
+      "tier": 1,
+      "title": "Kidneys and suprarenal glands",
+      "goal": "Place the kidneys and suprarenal glands and read the kidney in section."
+    },
+    {
+      "id": "retro_l3",
+      "tier": 2,
+      "title": "Aorta and inferior vena cava",
+      "goal": "Know the aortic branches by level and the asymmetric tributaries of the IVC."
+    },
+    {
+      "id": "retro_l4",
+      "tier": 2,
+      "title": "Nerves of the posterior wall",
+      "goal": "Place each branch of the lumbar plexus by its relation to psoas."
+    },
+    {
+      "id": "retro_l5",
+      "tier": 3,
+      "title": "Renal fascia and the retroperitoneal spaces",
+      "goal": "Know the three spaces behind the peritoneum and where fluid collects."
+    },
+    {
+      "id": "retro_l6",
+      "tier": 3,
+      "title": "The hilum and the course of the ureter",
+      "goal": "Know what lies where at the hilum and along the ureter, and why stones stick where they do."
+    },
+    {
+      "id": "retro_l7",
+      "tier": 4,
+      "title": "Development of the kidneys and ureters",
+      "goal": "Trace the permanent kidney from intermediate mesoderm and explain its common anomalies."
+    },
+    {
+      "id": "retro_l8",
+      "tier": 4,
+      "title": "Suprarenal glands and great veins: development",
+      "goal": "Explain the double origin of the suprarenal gland and the venous variants met at surgery."
+    },
+    {
+      "id": "retro_l9",
+      "tier": 5,
+      "title": "Pathology of the retroperitoneum",
+      "goal": "Recognise aneurysm, vascular compression, obstruction and retroperitoneal masses from their anatomy."
+    },
+    {
+      "id": "retro_l10",
+      "tier": 6,
+      "title": "Exposing the retroperitoneum",
+      "goal": "Choose the right manoeuvre and know when to open a retroperitoneal haematoma."
+    },
+    {
+      "id": "retro_l11",
+      "tier": 6,
+      "title": "Aorta, kidney and ureter in the operating room",
+      "goal": "Know the steps, landmarks and structures at risk in aortic, renal and colonic surgery."
+    }
+  ],
+  "questions": [
+    {
+      "id": "retro_x01",
+      "lesson": "retro_l1",
+      "type": "explore",
+      "prompt": "The posterior abdominal wall with all viscera removed. Step through what forms it.",
+      "image": "img_retro_wall",
+      "stages": [
+        {
+          "highlight": [
+            "m_psoas_major",
+            "m_quadratus_lumborum",
+            "m_iliacus",
+            "m_transversus"
+          ],
+          "title": "A floor of muscle",
+          "text": "Behind the retroperitoneal fat the wall is muscle: {{s:m_psoas_major}} beside the vertebral bodies, {{s:m_quadratus_lumborum}} lateral to it, {{s:m_iliacus}} in the iliac fossa and {{s:m_transversus}} further out."
+        },
+        {
+          "highlight": [
+            "crus_dextrum_diaphragmatis",
+            "crus_sinistrum_diaphragmatis"
+          ],
+          "title": "The lumbar part of the diaphragm",
+          "text": "The crura anchor the diaphragm to the lumbar spine. The right crus is longer and reaches L3; the left stops at L2."
+        },
+        {
+          "highlight": [
+            "lig_arcuatum_medianum",
+            "lig_arcuatum_mediale",
+            "lig_arcuatum_laterale"
+          ],
+          "title": "Three arches",
+          "text": "Where the diaphragm passes over a structure it forms an arch: the median one over the aorta, the medial one over psoas and the lateral one over quadratus lumborum."
+        },
+        {
+          "highlight": [
+            "diaphragma",
+            "m_psoas_major",
+            "m_quadratus_lumborum",
+            "m_transversus"
+          ],
+          "title": "The bed of the kidney",
+          "text": "Each kidney lies on these muscles. Its upper pole rests on the diaphragm, which separates it from the pleura and the 12th rib."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "retro_q01",
+      "lesson": "retro_l1",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:m_psoas_major}}.",
+      "image": "img_retro_wall",
+      "target": "m_psoas_major",
+      "explanation": "It lies beside the lumbar vertebral bodies and runs under the inguinal ligament to the lesser trochanter.",
+      "tests": [
+        "f_retro_psoas"
+      ]
+    },
+    {
+      "id": "retro_q02",
+      "lesson": "retro_l1",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:m_quadratus_lumborum}}.",
+      "image": "img_retro_wall",
+      "target": "m_quadratus_lumborum",
+      "explanation": "It lies lateral to psoas, between the 12th rib and the iliac crest.",
+      "tests": [
+        "f_retro_ql"
+      ]
+    },
+    {
+      "id": "retro_q03",
+      "lesson": "retro_l1",
+      "type": "mcq",
+      "prompt": "Where does {{s:m_psoas_major}} insert?",
+      "options": [
+        "On the lesser trochanter of the femur, together with iliacus",
+        "On the greater trochanter of the femur",
+        "On the iliac crest",
+        "On the anterior inferior iliac spine"
+      ],
+      "correct": 0,
+      "explanation": "Psoas and iliacus share a tendon (iliopsoas) that passes under the inguinal ligament; together they are the main flexors of the hip.",
+      "tests": [
+        "f_retro_psoas"
+      ]
+    },
+    {
+      "id": "retro_q04",
+      "lesson": "retro_l1",
+      "type": "mcq",
+      "prompt": "Which statement about the crura of the diaphragm is correct?",
+      "options": [
+        "The right crus is longer and arises from L1 to L3",
+        "The left crus is longer and arises from L1 to L3",
+        "Both crura arise only from L1",
+        "The crura arise from the 12th ribs"
+      ],
+      "correct": 0,
+      "explanation": "The two crura meet in front of the aorta as the median arcuate ligament at about T12.",
+      "tests": [
+        "f_retro_crura"
+      ]
+    },
+    {
+      "id": "retro_q05",
+      "lesson": "retro_l1",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:lig_arcuatum_medianum}}.",
+      "image": "img_retro_wall",
+      "target": "lig_arcuatum_medianum",
+      "explanation": "It joins the crura in front of the aorta at about T12. If it lies low, it can compress the coeliac trunk (median arcuate ligament syndrome).",
+      "tests": [
+        "f_retro_arcuate",
+        "f_retro_crura"
+      ]
+    },
+    {
+      "id": "retro_q06",
+      "lesson": "retro_l1",
+      "type": "match",
+      "prompt": "Match each part of the diaphragm to its relation.",
+      "pairs": [
+        [
+          "{{s:lig_arcuatum_medianum}}",
+          "Arches over the aorta"
+        ],
+        [
+          "{{s:lig_arcuatum_mediale}}",
+          "Arches over {{s:m_psoas_major}}"
+        ],
+        [
+          "{{s:lig_arcuatum_laterale}}",
+          "Arches over {{s:m_quadratus_lumborum}}"
+        ],
+        [
+          "{{s:crus_dextrum_diaphragmatis}}",
+          "Arises from the bodies of L1 to L3"
+        ]
+      ],
+      "explanation": "The medial and lateral arcuate ligaments are thickenings of the fascia over the two muscles.",
+      "tests": [
+        "f_retro_arcuate",
+        "f_retro_crura"
+      ]
+    },
+    {
+      "id": "retro_q07",
+      "lesson": "retro_l1",
+      "type": "typed",
+      "prompt": "Name the muscle that runs from the 12th rib to the iliac crest, lateral to psoas. (Latin or English)",
+      "answer_structure": "m_quadratus_lumborum",
+      "explanation": "Quadratus lumborum fixes the 12th rib during inspiration and bends the trunk to its own side.",
+      "tests": [
+        "f_retro_ql"
+      ]
+    },
+    {
+      "id": "retro_q08",
+      "lesson": "retro_l1",
+      "type": "mcq",
+      "prompt": "How is {{s:m_psoas_major}} innervated?",
+      "options": [
+        "Directly by anterior rami of L1 to L3",
+        "By the femoral nerve alone",
+        "By the obturator nerve",
+        "By posterior rami of the lumbar nerves"
+      ],
+      "correct": 0,
+      "explanation": "Psoas takes short twigs straight from the lumbar plexus inside it; {{s:m_iliacus}}, by contrast, is supplied by the femoral nerve.",
+      "tests": [
+        "f_retro_psoas"
+      ],
+      "review_notes": [
+        "Some sources extend the supply to L4."
+      ]
+    },
+    {
+      "id": "retro_q09",
+      "lesson": "retro_l1",
+      "type": "mcq",
+      "prompt": "Which set of structures forms the posterior bed of the kidney?",
+      "options": [
+        "Diaphragm, psoas major, quadratus lumborum and the transversus aponeurosis",
+        "Psoas major, iliacus, erector spinae and latissimus dorsi",
+        "Diaphragm, external oblique, internal oblique and rectus abdominis",
+        "Quadratus lumborum, piriformis, psoas minor and iliacus"
+      ],
+      "correct": 0,
+      "explanation": "The subcostal, iliohypogastric and ilioinguinal nerves cross this bed, so a perinephric abscess or a flank incision can irritate or injure them.",
+      "tests": [
+        "f_retro_kidney_bed"
+      ]
+    },
+    {
+      "id": "retro_x02",
+      "lesson": "retro_l2",
+      "type": "explore",
+      "prompt": "A coronal section through the right kidney. Follow it from the capsule to the ureter.",
+      "image": "img_retro_kidney",
+      "stages": [
+        {
+          "highlight": [
+            "capsula_fibrosa_renis",
+            "cortex_renalis"
+          ],
+          "title": "Capsule and cortex",
+          "text": "A tough {{s:capsula_fibrosa_renis}} wraps the kidney. Under it, the {{s:cortex_renalis}} holds the glomeruli and convoluted tubules."
+        },
+        {
+          "highlight": [
+            "pyramis_renalis",
+            "columna_renalis"
+          ],
+          "title": "Pyramids and columns",
+          "text": "The medulla is divided into pyramids. Cortex dips between them as the renal columns, which carry the interlobar vessels."
+        },
+        {
+          "highlight": [
+            "papilla_renalis",
+            "calix_renalis_minor"
+          ],
+          "title": "From papilla to calyx",
+          "text": "Each pyramid ends in a papilla, which drains into a cup-shaped minor calyx."
+        },
+        {
+          "highlight": [
+            "calix_renalis_major",
+            "pelvis_renalis",
+            "junctio_pelviureterica"
+          ],
+          "title": "Towards the ureter",
+          "text": "Minor calyces join into two or three major calyces, which open into the renal pelvis. The pelvis narrows into the ureter at the pelviureteric junction."
+        },
+        {
+          "highlight": [
+            "sinus_renalis",
+            "a_renalis",
+            "v_renalis_dextra"
+          ],
+          "title": "Sinus and hilum",
+          "text": "Calyces, pelvis and branching vessels lie in fat in the renal sinus, which opens medially at the hilum."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "retro_q10",
+      "lesson": "retro_l2",
+      "type": "identify_image",
+      "prompt": "Tap a {{s:papilla_renalis}}.",
+      "image": "img_retro_kidney",
+      "target": "papilla_renalis",
+      "explanation": "The apex of a pyramid, where the collecting ducts open into a minor calyx.",
+      "tests": [
+        "f_retro_collecting",
+        "f_retro_cortex_medulla"
+      ]
+    },
+    {
+      "id": "retro_q11",
+      "lesson": "retro_l2",
+      "type": "identify_image",
+      "prompt": "Tap a {{s:columna_renalis}}.",
+      "image": "img_retro_kidney",
+      "target": "columna_renalis",
+      "explanation": "A column of cortex between two pyramids; the interlobar vessels run in it.",
+      "tests": [
+        "f_retro_cortex_medulla"
+      ]
+    },
+    {
+      "id": "retro_q12",
+      "lesson": "retro_l2",
+      "type": "order",
+      "prompt": "Put the path of urine in order, from where it leaves the pyramid.",
+      "items": [
+        "{{s:papilla_renalis}}",
+        "{{s:calix_renalis_minor}}",
+        "{{s:calix_renalis_major}}",
+        "{{s:pelvis_renalis}}",
+        "{{s:junctio_pelviureterica}}",
+        "{{s:ureter}}"
+      ],
+      "explanation": "Stones can form anywhere along this path, but they tend to stick where it narrows.",
+      "tests": [
+        "f_retro_collecting"
+      ]
+    },
+    {
+      "id": "retro_q13",
+      "lesson": "retro_l2",
+      "type": "mcq",
+      "prompt": "At which vertebral levels do the kidneys usually lie?",
+      "options": [
+        "About T12 to L3, the right slightly lower",
+        "About T10 to L1, the left slightly lower",
+        "About L2 to L5, both at the same height",
+        "About T12 to L3, the left slightly lower"
+      ],
+      "correct": 0,
+      "explanation": "The liver pushes the right kidney down a little. Both kidneys move a few centimetres with breathing.",
+      "tests": [
+        "f_retro_kidney_level"
+      ]
+    },
+    {
+      "id": "retro_q14",
+      "lesson": "retro_l2",
+      "type": "mcq",
+      "prompt": "At about which level does the hilum of the left kidney lie?",
+      "options": [
+        "L1, close to the transpyloric plane",
+        "T10",
+        "L3",
+        "L5"
+      ],
+      "correct": 0,
+      "explanation": "The right hilum lies a little lower. The transpyloric plane is a useful surface landmark for both hila.",
+      "tests": [
+        "f_retro_kidney_level"
+      ]
+    },
+    {
+      "id": "retro_q15",
+      "lesson": "retro_l2",
+      "type": "identify_image",
+      "prompt": "Tap a {{s:glandula_suprarenalis}}.",
+      "image": "img_retro_vessels",
+      "target": "glandula_suprarenalis",
+      "explanation": "The right gland is pyramidal and tucked behind the IVC; the left is crescent-shaped along the upper medial border of the kidney.",
+      "tests": [
+        "f_retro_adrenal_shape"
+      ]
+    },
+    {
+      "id": "retro_q16",
+      "lesson": "retro_l2",
+      "type": "mcq",
+      "prompt": "Which description fits the right {{s:glandula_suprarenalis}}?",
+      "options": [
+        "Pyramidal, on the upper pole, partly behind the inferior vena cava",
+        "Crescent-shaped, along the medial border down to the hilum",
+        "In front of the pancreas",
+        "Inside the renal sinus"
+      ],
+      "correct": 0,
+      "explanation": "This position explains why the right suprarenal vein is so short: it runs straight into the back of the IVC.",
+      "tests": [
+        "f_retro_adrenal_shape",
+        "f_retro_adrenal_vessels"
+      ]
+    },
+    {
+      "id": "retro_q17",
+      "lesson": "retro_l2",
+      "type": "sort",
+      "prompt": "Sort each organ by the kidney it lies in front of.",
+      "categories": [
+        {
+          "id": "rk",
+          "label": "Right kidney"
+        },
+        {
+          "id": "lk",
+          "label": "Left kidney"
+        }
+      ],
+      "items": [
+        {
+          "text": "Liver",
+          "cat": "rk"
+        },
+        {
+          "text": "Second part of the duodenum",
+          "cat": "rk"
+        },
+        {
+          "text": "Right colic (hepatic) flexure",
+          "cat": "rk"
+        },
+        {
+          "text": "Stomach",
+          "cat": "lk"
+        },
+        {
+          "text": "Spleen",
+          "cat": "lk"
+        },
+        {
+          "text": "Tail of the pancreas",
+          "cat": "lk"
+        },
+        {
+          "text": "Left colic (splenic) flexure",
+          "cat": "lk"
+        },
+        {
+          "text": "Jejunum",
+          "cat": "lk"
+        }
+      ],
+      "explanation": "These relations tell you what a large renal tumour may invade and what a misplaced nephrostomy needle may hit.",
+      "tests": [
+        "f_retro_relations_ant"
+      ]
+    },
+    {
+      "id": "retro_q18",
+      "lesson": "retro_l2",
+      "type": "mcq",
+      "context": "A percutaneous nephrostomy needle is passed into the upper pole of the kidney above the 12th rib.",
+      "prompt": "Which complication is the main risk of this approach?",
+      "options": [
+        "Pneumothorax, because the pleura extends behind the upper pole",
+        "Injury to the inferior vena cava",
+        "Perforation of the ascending colon",
+        "Injury to the femoral nerve"
+      ],
+      "correct": 0,
+      "explanation": "The costodiaphragmatic recess reaches below the 12th rib behind the kidney. Access below the 12th rib avoids it.",
+      "tests": [
+        "f_retro_pleura",
+        "f_retro_kidney_bed"
+      ]
+    },
+    {
+      "id": "retro_x03",
+      "lesson": "retro_l3",
+      "type": "explore",
+      "prompt": "The great vessels with the gut removed. Step through their branches and tributaries.",
+      "image": "img_retro_vessels",
+      "stages": [
+        {
+          "highlight": [
+            "aorta_abdominalis"
+          ],
+          "title": "Entry and end",
+          "text": "The aorta enters the abdomen through the aortic hiatus at T12 and divides at L4, slightly to the left of the midline."
+        },
+        {
+          "highlight": [
+            "truncus_coeliacus",
+            "a_mesenterica_superior",
+            "a_mesenterica_inferior"
+          ],
+          "title": "Three gut arteries",
+          "text": "Three unpaired arteries leave its front: the coeliac trunk (T12), the superior mesenteric artery (L1) and the inferior mesenteric artery (L3)."
+        },
+        {
+          "highlight": [
+            "a_phrenica_inferior",
+            "a_renalis"
+          ],
+          "title": "Paired branches",
+          "text": "Paired branches leave its sides: inferior phrenic, middle suprarenal, renal (L1 to L2) and gonadal (L2). Four pairs of lumbar arteries leave its back."
+        },
+        {
+          "highlight": [
+            "v_cava_inferior",
+            "v_iliaca_communis",
+            "v_iliaca_communis_sinistra"
+          ],
+          "title": "The inferior vena cava",
+          "text": "The IVC forms at L5, to the right of the aorta and behind the right common iliac artery, and leaves through the central tendon at T8."
+        },
+        {
+          "highlight": [
+            "v_renalis_sinistra",
+            "a_mesenterica_superior",
+            "a_renalis"
+          ],
+          "title": "Crossings",
+          "text": "The left renal vein crosses in front of the aorta just below the origin of the SMA. The right renal artery passes behind the IVC."
+        },
+        {
+          "highlight": [
+            "v_testicularis_sinistra",
+            "v_testicularis_dextra",
+            "glandula_suprarenalis"
+          ],
+          "title": "Asymmetric drainage",
+          "text": "On the right, the gonadal and suprarenal veins drain straight into the IVC. On the left, they drain into the left renal vein."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "retro_q19",
+      "lesson": "retro_l3",
+      "type": "order",
+      "prompt": "Order these aortic branches from the highest origin to the lowest.",
+      "items": [
+        "{{s:a_phrenica_inferior}}",
+        "{{s:truncus_coeliacus}}",
+        "{{s:a_mesenterica_superior}}",
+        "{{s:a_renalis}}",
+        "{{s:a_testicularis}}",
+        "{{s:a_mesenterica_inferior}}",
+        "{{s:a_iliaca_communis}}"
+      ],
+      "explanation": "Levels vary by about one vertebra between people; the sequence is constant.",
+      "tests": [
+        "f_retro_aorta_levels"
+      ]
+    },
+    {
+      "id": "retro_q20",
+      "lesson": "retro_l3",
+      "type": "match",
+      "prompt": "Match each landmark to its usual vertebral level.",
+      "pairs": [
+        [
+          "{{s:truncus_coeliacus}}",
+          "T12"
+        ],
+        [
+          "{{s:a_mesenterica_superior}}",
+          "L1"
+        ],
+        [
+          "{{s:a_mesenterica_inferior}}",
+          "L3"
+        ],
+        [
+          "Aortic bifurcation",
+          "L4"
+        ],
+        [
+          "Formation of the {{s:v_cava_inferior}}",
+          "L5"
+        ]
+      ],
+      "explanation": "The aortic bifurcation projects onto the umbilicus or just below it in a slim person.",
+      "tests": [
+        "f_retro_aorta_levels",
+        "f_retro_ivc"
+      ]
+    },
+    {
+      "id": "retro_q21",
+      "lesson": "retro_l3",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:v_renalis_sinistra}}.",
+      "image": "img_retro_vessels",
+      "target": "v_renalis_sinistra",
+      "explanation": "It crosses in front of the aorta, just below the origin of the SMA.",
+      "tests": [
+        "f_retro_lrv"
+      ]
+    },
+    {
+      "id": "retro_q22",
+      "lesson": "retro_l3",
+      "type": "mcq",
+      "prompt": "Which vessel passes behind the inferior vena cava?",
+      "options": [
+        "The right renal artery",
+        "The left renal vein",
+        "The right gonadal vein",
+        "The superior mesenteric artery"
+      ],
+      "correct": 0,
+      "explanation": "Because the aorta lies to the left, the right renal artery is the longer one and runs behind the IVC to reach the right hilum.",
+      "tests": [
+        "f_retro_rra"
+      ]
+    },
+    {
+      "id": "retro_q23",
+      "lesson": "retro_l3",
+      "type": "sort",
+      "prompt": "Where does each vein drain?",
+      "categories": [
+        {
+          "id": "ivc",
+          "label": "Directly into the IVC"
+        },
+        {
+          "id": "lrv",
+          "label": "Into the left renal vein"
+        }
+      ],
+      "items": [
+        {
+          "text": "Right gonadal vein",
+          "cat": "ivc"
+        },
+        {
+          "text": "Left gonadal vein",
+          "cat": "lrv"
+        },
+        {
+          "text": "Right suprarenal vein",
+          "cat": "ivc"
+        },
+        {
+          "text": "Left suprarenal vein",
+          "cat": "lrv"
+        },
+        {
+          "text": "Right renal vein",
+          "cat": "ivc"
+        },
+        {
+          "text": "Hepatic veins",
+          "cat": "ivc"
+        },
+        {
+          "text": "Lumbar-renal vein on the left",
+          "cat": "lrv"
+        }
+      ],
+      "explanation": "The asymmetry comes from how the left renal vein forms in the embryo (see the Development lessons).",
+      "tests": [
+        "f_retro_gonadal_veins",
+        "f_retro_adrenal_vessels",
+        "f_retro_lumbar_vein"
+      ]
+    },
+    {
+      "id": "retro_q24",
+      "lesson": "retro_l3",
+      "type": "mcq",
+      "prompt": "Where and how is the {{s:v_cava_inferior}} formed?",
+      "options": [
+        "At L5, by the union of the common iliac veins, to the right of the midline",
+        "At L4, by the union of the external iliac veins, in the midline",
+        "At L3, by the union of the renal veins",
+        "At the sacral promontory, to the left of the aorta"
+      ],
+      "correct": 0,
+      "explanation": "The right common iliac artery crosses in front of this junction. The IVC leaves the abdomen through the central tendon at T8.",
+      "tests": [
+        "f_retro_ivc"
+      ]
+    },
+    {
+      "id": "retro_q25",
+      "lesson": "retro_l3",
+      "type": "typed",
+      "prompt": "Which unpaired artery leaves the front of the aorta at L1? (Latin or English)",
+      "answer_structure": "a_mesenterica_superior",
+      "explanation": "The SMA arises behind the neck of the pancreas and runs down in front of the left renal vein and the third part of the duodenum.",
+      "tests": [
+        "f_retro_aorta_levels",
+        "f_retro_aorta_branches"
+      ]
+    },
+    {
+      "id": "retro_q26",
+      "lesson": "retro_l3",
+      "type": "mcq",
+      "prompt": "Which list contains only paired branches of the abdominal aorta?",
+      "options": [
+        "Inferior phrenic, middle suprarenal, renal, gonadal and lumbar arteries",
+        "Coeliac trunk, superior and inferior mesenteric arteries",
+        "Renal, splenic, gonadal and median sacral arteries",
+        "Inferior phrenic, left gastric, renal and lumbar arteries"
+      ],
+      "correct": 0,
+      "explanation": "The unpaired branches supply the gut, which developed in the midline; the paired branches supply paired structures of the body wall and urogenital ridge.",
+      "tests": [
+        "f_retro_aorta_branches"
+      ]
+    },
+    {
+      "id": "retro_q27",
+      "lesson": "retro_l3",
+      "type": "mcq",
+      "prompt": "Where does the {{s:cisterna_chyli}} lie?",
+      "options": [
+        "On L1 and L2, to the right of the aorta, behind the right crus",
+        "In front of the pancreas at L1",
+        "Beside the left renal hilum",
+        "In front of the aortic bifurcation"
+      ],
+      "correct": 0,
+      "explanation": "It collects lymph from the legs, pelvis and gut and continues upwards as the thoracic duct through the aortic hiatus.",
+      "tests": [
+        "f_retro_cisterna"
+      ]
+    },
+    {
+      "id": "retro_x04",
+      "lesson": "retro_l4",
+      "type": "explore",
+      "prompt": "The nerves of the posterior wall. Use psoas as your map.",
+      "image": "img_retro_wall",
+      "stages": [
+        {
+          "highlight": [
+            "m_psoas_major"
+          ],
+          "title": "A plexus inside a muscle",
+          "text": "The {{s:plexus_lumbalis}} forms from the anterior rami of L1 to L4 inside psoas major. Its branches leave the muscle at three borders, which is the easiest way to remember them."
+        },
+        {
+          "highlight": [
+            "n_iliohypogastricus",
+            "n_ilioinguinalis",
+            "n_cutaneus_femoris_lateralis",
+            "n_femoralis"
+          ],
+          "title": "Lateral border",
+          "text": "Four nerves leave the lateral border: iliohypogastric and ilioinguinal (L1) across quadratus lumborum, the lateral femoral cutaneous nerve towards the anterior superior iliac spine, and the femoral nerve in the groove between psoas and iliacus."
+        },
+        {
+          "highlight": [
+            "n_genitofemoralis"
+          ],
+          "title": "Front of the muscle",
+          "text": "Only the genitofemoral nerve (L1, L2) pierces psoas and runs down on its front."
+        },
+        {
+          "highlight": [
+            "n_obturatorius"
+          ],
+          "title": "Medial border",
+          "text": "The obturator nerve (L2 to L4) and the lumbosacral trunk leave the medial border and go down into the pelvis."
+        },
+        {
+          "highlight": [
+            "truncus_sympathicus"
+          ],
+          "title": "Sympathetic trunk",
+          "text": "The lumbar sympathetic trunk lies on the vertebral bodies along the medial edge of psoas: behind the IVC on the right, beside the aorta on the left."
+        },
+        {
+          "highlight": [
+            "n_subcostalis"
+          ],
+          "title": "Subcostal nerve",
+          "text": "T12 runs below the 12th rib, behind the kidney, before it enters the abdominal wall."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "retro_q28",
+      "lesson": "retro_l4",
+      "type": "sort",
+      "prompt": "Where does each nerve leave {{s:m_psoas_major}}?",
+      "categories": [
+        {
+          "id": "lat",
+          "label": "Lateral border"
+        },
+        {
+          "id": "ant",
+          "label": "Anterior surface"
+        },
+        {
+          "id": "med",
+          "label": "Medial border"
+        }
+      ],
+      "items": [
+        {
+          "text": "{{s:n_iliohypogastricus}}",
+          "cat": "lat"
+        },
+        {
+          "text": "{{s:n_ilioinguinalis}}",
+          "cat": "lat"
+        },
+        {
+          "text": "{{s:n_cutaneus_femoris_lateralis}}",
+          "cat": "lat"
+        },
+        {
+          "text": "{{s:n_femoralis}}",
+          "cat": "lat"
+        },
+        {
+          "text": "{{s:n_genitofemoralis}}",
+          "cat": "ant"
+        },
+        {
+          "text": "{{s:n_obturatorius}}",
+          "cat": "med"
+        },
+        {
+          "text": "Lumbosacral trunk",
+          "cat": "med"
+        }
+      ],
+      "explanation": "Psoas is the landmark: lateral, anterior and medial borders each give their own nerves.",
+      "tests": [
+        "f_retro_plexus_psoas"
+      ]
+    },
+    {
+      "id": "retro_q29",
+      "lesson": "retro_l4",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:n_genitofemoralis}}.",
+      "image": "img_retro_wall",
+      "target": "n_genitofemoralis",
+      "explanation": "The only branch that runs on the front of psoas; it can be mistaken for the sympathetic trunk or the ureter.",
+      "tests": [
+        "f_retro_plexus_psoas",
+        "f_retro_genitofemoral"
+      ]
+    },
+    {
+      "id": "retro_q30",
+      "lesson": "retro_l4",
+      "type": "match",
+      "prompt": "Match each nerve to its roots.",
+      "pairs": [
+        [
+          "{{s:n_iliohypogastricus}}",
+          "L1 (with T12)"
+        ],
+        [
+          "{{s:n_genitofemoralis}}",
+          "L1, L2"
+        ],
+        [
+          "{{s:n_cutaneus_femoris_lateralis}}",
+          "L2, L3"
+        ],
+        [
+          "{{s:n_femoralis}}",
+          "L2 to L4, posterior divisions"
+        ],
+        [
+          "{{s:n_obturatorius}}",
+          "L2 to L4, anterior divisions"
+        ]
+      ],
+      "explanation": "The ilioinguinal nerve shares the root of the iliohypogastric (L1).",
+      "tests": [
+        "f_retro_plexus_roots"
+      ]
+    },
+    {
+      "id": "retro_q31",
+      "lesson": "retro_l4",
+      "type": "mcq",
+      "prompt": "Which nerve carries the motor limb of the cremasteric reflex?",
+      "options": [
+        "The genital branch of the genitofemoral nerve",
+        "The ilioinguinal nerve",
+        "The iliohypogastric nerve",
+        "The obturator nerve"
+      ],
+      "correct": 0,
+      "explanation": "Stroking the upper medial thigh lifts the testis. The sensory limb comes from the skin of the upper medial thigh (femoral branch of the genitofemoral and the ilioinguinal nerve).",
+      "tests": [
+        "f_retro_genitofemoral"
+      ],
+      "review_notes": [
+        "Sources differ on which nerve carries the sensory limb; check the wording."
+      ]
+    },
+    {
+      "id": "retro_q32",
+      "lesson": "retro_l4",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:truncus_sympathicus}}.",
+      "image": "img_retro_wall",
+      "target": "truncus_sympathicus",
+      "explanation": "It lies on the vertebral bodies along the medial border of psoas, with a ganglion at most levels.",
+      "tests": [
+        "f_retro_sympathetic"
+      ]
+    },
+    {
+      "id": "retro_q33",
+      "lesson": "retro_l4",
+      "type": "mcq",
+      "prompt": "During a right lumbar sympathectomy, where do you look for the trunk?",
+      "options": [
+        "On the vertebral bodies along the medial border of psoas, just behind the edge of the IVC",
+        "On the front of psoas, lateral to the ureter",
+        "Inside the renal fascia",
+        "On quadratus lumborum below the 12th rib"
+      ],
+      "correct": 0,
+      "explanation": "The genitofemoral nerve on psoas is the classic look-alike, and lumbar veins crossing the trunk must be controlled.",
+      "tests": [
+        "f_retro_sympathetic"
+      ]
+    },
+    {
+      "id": "retro_q34",
+      "lesson": "retro_l4",
+      "type": "mcq",
+      "context": "A man has colicky pain that started in his right loin and now spreads to the groin and scrotum.",
+      "prompt": "Why is ureteric pain felt in the groin and scrotum?",
+      "options": [
+        "Visceral afferents from the ureter enter the cord at T11 to L2, segments that also supply the skin of the loin, groin and scrotum",
+        "The stone irritates the femoral nerve",
+        "The ureter shares a sheath with the testicular artery",
+        "The pain spreads through the peritoneum"
+      ],
+      "correct": 0,
+      "explanation": "As the stone moves down, the pain moves from loin (T11, T12) to groin and scrotum or labium (L1, L2), partly the territory of the genitofemoral nerve.",
+      "tests": [
+        "f_retro_ureter_pain",
+        "f_retro_genitofemoral"
+      ]
+    },
+    {
+      "id": "retro_q35",
+      "lesson": "retro_l4",
+      "type": "typed",
+      "prompt": "Which nerve leaves the medial border of psoas and runs through the pelvis to the medial thigh? (Latin or English)",
+      "answer_structure": "n_obturatorius",
+      "explanation": "It runs on the lateral pelvic wall to the obturator canal, so it is at risk in pelvic lymph node dissection.",
+      "tests": [
+        "f_retro_plexus_psoas",
+        "f_retro_plexus_roots"
+      ]
+    },
+    {
+      "id": "retro_x05",
+      "lesson": "retro_l5",
+      "type": "explore",
+      "prompt": "A transverse section at L2, seen from below as on CT. Step through the compartments behind the peritoneum.",
+      "image": "img_retro_axial",
+      "stages": [
+        {
+          "highlight": [
+            "cavitas_peritonealis",
+            "peritoneum_parietale"
+          ],
+          "title": "Reading the section",
+          "text": "You look from the feet, so the patient's right is on your left. Everything behind the posterior parietal peritoneum is retroperitoneal."
+        },
+        {
+          "highlight": [
+            "spatium_pararenale_anterius",
+            "colon_ascendens",
+            "colon_descendens",
+            "duodenum",
+            "pancreas"
+          ],
+          "title": "Anterior pararenal space",
+          "text": "Between the peritoneum and the front of the renal fascia lie the retroperitoneal gut organs: duodenum, pancreas, ascending and descending colon."
+        },
+        {
+          "highlight": [
+            "fascia_renalis",
+            "spatium_perirenale",
+            "ren"
+          ],
+          "title": "Perirenal space",
+          "text": "The renal fascia encloses the kidney, the suprarenal gland and the perirenal fat. Laterally its two layers fuse and continue forwards behind the colon."
+        },
+        {
+          "highlight": [
+            "spatium_pararenale_posterius"
+          ],
+          "title": "Posterior pararenal space",
+          "text": "Behind the renal fascia there is only fat, continuous with the extraperitoneal fat of the flank."
+        },
+        {
+          "highlight": [
+            "v_renalis_sinistra",
+            "a_mesenterica_superior",
+            "aorta_abdominalis"
+          ],
+          "title": "A vascular nutcracker",
+          "text": "The left renal vein passes between the SMA in front and the aorta behind on its way to the IVC."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "retro_q36",
+      "lesson": "retro_l5",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:fascia_renalis}}.",
+      "image": "img_retro_axial",
+      "target": "fascia_renalis",
+      "explanation": "It encloses the kidney and perirenal fat; laterally it continues forwards behind the colon.",
+      "tests": [
+        "f_retro_gerota"
+      ]
+    },
+    {
+      "id": "retro_q37",
+      "lesson": "retro_l5",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:spatium_pararenale_anterius}}.",
+      "image": "img_retro_axial",
+      "target": "spatium_pararenale_anterius",
+      "explanation": "It lies between the posterior peritoneum and the anterior layer of the renal fascia and holds the colon, duodenum and pancreas.",
+      "tests": [
+        "f_retro_spaces"
+      ]
+    },
+    {
+      "id": "retro_q38",
+      "lesson": "retro_l5",
+      "type": "sort",
+      "prompt": "Sort each content into its retroperitoneal space.",
+      "categories": [
+        {
+          "id": "aps",
+          "label": "Anterior pararenal"
+        },
+        {
+          "id": "prs",
+          "label": "Perirenal"
+        },
+        {
+          "id": "pps",
+          "label": "Posterior pararenal"
+        }
+      ],
+      "items": [
+        {
+          "text": "Pancreas",
+          "cat": "aps"
+        },
+        {
+          "text": "Second part of the duodenum",
+          "cat": "aps"
+        },
+        {
+          "text": "Descending colon",
+          "cat": "aps"
+        },
+        {
+          "text": "Kidney",
+          "cat": "prs"
+        },
+        {
+          "text": "Suprarenal gland",
+          "cat": "prs"
+        },
+        {
+          "text": "Renal vessels near the hilum",
+          "cat": "prs"
+        },
+        {
+          "text": "Fat only, continuous with the flank",
+          "cat": "pps"
+        }
+      ],
+      "explanation": "Which space a collection lies in tells you which organ it came from.",
+      "tests": [
+        "f_retro_spaces"
+      ]
+    },
+    {
+      "id": "retro_q39",
+      "lesson": "retro_l5",
+      "type": "mcq",
+      "context": "A man with acute pancreatitis has a peripancreatic fluid collection on CT.",
+      "prompt": "In which space does the fluid first collect?",
+      "options": [
+        "Anterior pararenal space",
+        "Perirenal space",
+        "Posterior pararenal space",
+        "Space of Retzius"
+      ],
+      "correct": 0,
+      "explanation": "The pancreas lies in the anterior pararenal space, so its exudate spreads there first, often along the descending colon; the renal fascia usually keeps it out of the perirenal space.",
+      "tests": [
+        "f_retro_spaces"
+      ]
+    },
+    {
+      "id": "retro_q40",
+      "lesson": "retro_l5",
+      "type": "mcq",
+      "prompt": "The suprarenal gland lies inside the renal fascia. Why does it stay in place when the kidney is missing or ectopic?",
+      "options": [
+        "It sits in its own fascial compartment and develops separately from the kidney",
+        "It is fixed to the diaphragm by a tendon",
+        "It is supplied only by the inferior phrenic artery",
+        "It actually lies outside the renal fascia"
+      ],
+      "correct": 0,
+      "explanation": "In renal agenesis or a pelvic kidney the suprarenal gland is usually in its normal place, and in a simple nephrectomy it can be left behind.",
+      "tests": [
+        "f_retro_gerota",
+        "f_retro_adrenal_separate"
+      ]
+    },
+    {
+      "id": "retro_q41",
+      "lesson": "retro_l5",
+      "type": "mcq",
+      "prompt": "Which way can a perirenal collection, such as a urinoma, most easily spread?",
+      "options": [
+        "Downwards along the ureter, where the renal fascia is only loosely closed",
+        "Freely across the midline into the opposite perirenal space",
+        "Upwards into the thorax through the aortic hiatus",
+        "Forwards into the peritoneal cavity"
+      ],
+      "correct": 0,
+      "explanation": "Above and laterally the fascia is closed. Whether the two perirenal spaces communicate across the midline is debated.",
+      "tests": [
+        "f_retro_gerota"
+      ],
+      "review_notes": [
+        "How the renal fascia closes inferiorly and medially is described differently between sources; wording follows Moore."
+      ]
+    },
+    {
+      "id": "retro_q42",
+      "lesson": "retro_l5",
+      "type": "identify_image",
+      "prompt": "Tap the vein that passes between the SMA and the aorta.",
+      "image": "img_retro_axial",
+      "target": "v_renalis_sinistra",
+      "explanation": "This is the left renal vein; compression here is the nutcracker phenomenon.",
+      "tests": [
+        "f_retro_lrv",
+        "f_retro_nutcracker"
+      ]
+    },
+    {
+      "id": "retro_q43",
+      "lesson": "retro_l5",
+      "type": "typed",
+      "prompt": "Name the fascial envelope around the kidney, suprarenal gland and perirenal fat. (Latin, English or eponym)",
+      "answer_structure": "fascia_renalis",
+      "explanation": "Fascia renalis, the renal fascia, often called Gerota's fascia.",
+      "tests": [
+        "f_retro_gerota"
+      ]
+    },
+    {
+      "id": "retro_q44",
+      "lesson": "retro_l5",
+      "type": "mcq",
+      "context": "A woman with severe acute pancreatitis develops bluish discolouration of both flanks on day 3.",
+      "prompt": "What does this sign tell you?",
+      "options": [
+        "Blood-stained retroperitoneal fluid has tracked to the skin of the flank (Grey Turner's sign)",
+        "Bleeding into the rectus sheath",
+        "Bruising from a seat belt",
+        "Fluid in the lesser sac"
+      ],
+      "correct": 0,
+      "explanation": "Around the umbilicus the same process is called Cullen's sign. Both are late and non-specific: they also occur with a ruptured aneurysm or retroperitoneal bleeding after trauma.",
+      "tests": [
+        "f_retro_grey_turner",
+        "f_retro_spaces"
+      ]
+    },
+    {
+      "id": "retro_q45",
+      "lesson": "retro_l5",
+      "type": "mcq",
+      "context": "CT shows a large tumour of the upper pole of the left kidney breaching the renal fascia anteriorly.",
+      "prompt": "Which organs lie in front of it and may need to be removed with it?",
+      "options": [
+        "Spleen, tail of the pancreas and left colic flexure",
+        "Liver and second part of the duodenum",
+        "Caecum and appendix",
+        "Bladder and sigmoid colon"
+      ],
+      "correct": 0,
+      "explanation": "On the right, the corresponding organs are the liver, the duodenum and the right colic flexure.",
+      "tests": [
+        "f_retro_relations_ant"
+      ]
+    },
+    {
+      "id": "retro_q46",
+      "lesson": "retro_l6",
+      "type": "order",
+      "prompt": "Put the structures at the renal hilum in order, from front to back.",
+      "items": [
+        "Renal vein",
+        "{{s:a_renalis}}",
+        "{{s:pelvis_renalis}}"
+      ],
+      "explanation": "Vein, artery, pelvis (VAP). A posterior segmental artery often runs behind the pelvis, which matters in pyeloplasty.",
+      "tests": [
+        "f_retro_hilum"
+      ]
+    },
+    {
+      "id": "retro_q47",
+      "lesson": "retro_l6",
+      "type": "mcq",
+      "prompt": "A branch of the renal artery to one segment is blocked. What happens?",
+      "options": [
+        "That segment infarcts, because segmental arteries are end arteries",
+        "Nothing, because neighbouring segments take over",
+        "The whole kidney infarcts",
+        "Only the medulla is affected"
+      ],
+      "correct": 0,
+      "explanation": "The veins, in contrast, anastomose freely, so one segmental vein can be tied without harm.",
+      "tests": [
+        "f_retro_segments"
+      ]
+    },
+    {
+      "id": "retro_q48",
+      "lesson": "retro_l6",
+      "type": "mcq",
+      "prompt": "In an open operation for a large staghorn stone, the kidney is opened along Brödel's line. Why there?",
+      "options": [
+        "It runs between the anterior and posterior arterial territories and is relatively avascular",
+        "It is where the renal vein enters",
+        "The cortex is thickest there",
+        "It avoids the renal pelvis"
+      ],
+      "correct": 0,
+      "explanation": "The line lies just behind the lateral convex border, because the anterior segments supply more of the kidney than the posterior one.",
+      "tests": [
+        "f_retro_segments"
+      ]
+    },
+    {
+      "id": "retro_q49",
+      "lesson": "retro_l6",
+      "type": "mcq",
+      "prompt": "Where are the three natural narrowings of the ureter?",
+      "options": [
+        "The pelviureteric junction, the crossing of the iliac vessels at the pelvic brim, and its passage through the bladder wall",
+        "The renal sinus, the crossing of the gonadal vessels and the bladder neck",
+        "The hilum, the crossing of the duodenum and the urethra",
+        "The calyces, the pelvic brim and the ischial spine"
+      ],
+      "correct": 0,
+      "explanation": "The passage through the bladder wall is the narrowest.",
+      "tests": [
+        "f_retro_ureter_narrowings"
+      ]
+    },
+    {
+      "id": "retro_q50",
+      "lesson": "retro_l6",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:ureter}}.",
+      "image": "img_retro_vessels",
+      "target": "ureter",
+      "explanation": "It runs down on psoas, crossed in front by the gonadal vessels, and crosses the iliac bifurcation at the pelvic brim.",
+      "tests": [
+        "f_retro_ureter_course",
+        "f_retro_ureter_crossings"
+      ]
+    },
+    {
+      "id": "retro_q51",
+      "lesson": "retro_l6",
+      "type": "mcq",
+      "prompt": "Which vessels cross in front of the ureter in the abdomen, on both sides?",
+      "options": [
+        "The gonadal vessels",
+        "The renal arteries",
+        "The lumbar arteries",
+        "The common iliac veins"
+      ],
+      "correct": 0,
+      "explanation": "They cross at about L3 to L4. In a left colectomy the gonadal vein is the structure most often confused with the ureter.",
+      "tests": [
+        "f_retro_ureter_crossings",
+        "f_retro_ureter_id"
+      ]
+    },
+    {
+      "id": "retro_q52",
+      "lesson": "retro_l6",
+      "type": "match",
+      "prompt": "Match each structure to its relation with the ureter.",
+      "pairs": [
+        [
+          "{{s:m_psoas_major}}",
+          "Lies behind the abdominal ureter"
+        ],
+        [
+          "Gonadal vessels",
+          "Cross it from in front"
+        ],
+        [
+          "Root of the {{s:mesocolon_sigmoideum}}",
+          "Lies over the left ureter at the pelvic brim"
+        ],
+        [
+          "{{s:radix_mesenterii}} and ileocolic vessels",
+          "Cross the right ureter from in front"
+        ],
+        [
+          "Tips of the lumbar transverse processes",
+          "Mark its line on a plain radiograph"
+        ]
+      ],
+      "explanation": "Know these and you can find the ureter from any side.",
+      "tests": [
+        "f_retro_ureter_course",
+        "f_retro_ureter_crossings"
+      ]
+    },
+    {
+      "id": "retro_q53",
+      "lesson": "retro_l6",
+      "type": "mcq",
+      "prompt": "From which side do the arteries reach the ureter in the abdomen?",
+      "options": [
+        "From the medial side, so the peritoneum is opened lateral to the abdominal ureter",
+        "From the lateral side, so the peritoneum is opened medial to it",
+        "Only from above, from the renal artery",
+        "From behind, through psoas"
+      ],
+      "correct": 0,
+      "explanation": "In the pelvis the pattern reverses: branches of the internal iliac artery arrive from the lateral side.",
+      "tests": [
+        "f_retro_ureter_blood"
+      ]
+    },
+    {
+      "id": "retro_q54",
+      "lesson": "retro_l6",
+      "type": "mcq",
+      "context": "During an aortoiliac operation, the left ureter has to be mobilised over a long segment.",
+      "prompt": "How do you keep it alive?",
+      "options": [
+        "Lift it with its surrounding tissue and adventitia, and do not skeletonise it",
+        "Strip it clean so it can be seen clearly",
+        "Divide the gonadal artery to free it",
+        "Lift it only by its medial tissue"
+      ],
+      "correct": 0,
+      "explanation": "Its longitudinal arteries run in the adventitia. A stripped ureter can necrose and leak or narrow weeks later.",
+      "tests": [
+        "f_retro_ureter_blood"
+      ]
+    },
+    {
+      "id": "retro_q55",
+      "lesson": "retro_l6",
+      "type": "identify_image",
+      "prompt": "Tap the narrowing where the pelvis becomes the ureter.",
+      "image": "img_retro_kidney",
+      "target": "junctio_pelviureterica",
+      "explanation": "The pelviureteric junction is the first narrowing, and the site of congenital obstruction.",
+      "tests": [
+        "f_retro_ureter_narrowings",
+        "f_retro_puj"
+      ]
+    },
+    {
+      "id": "retro_q56",
+      "lesson": "retro_l6",
+      "type": "mcq",
+      "context": "A 35-year-old man's colic started in the loin and has now moved to the groin and scrotum, and he feels an urgent need to pass urine.",
+      "prompt": "Where is the stone now most likely to be?",
+      "options": [
+        "At the vesicoureteric junction",
+        "At the pelviureteric junction",
+        "In a minor calyx",
+        "In the renal pelvis"
+      ],
+      "correct": 0,
+      "explanation": "As the stone descends, the pain moves from loin to groin; bladder symptoms appear when it reaches the ureter inside the bladder wall, the narrowest point.",
+      "tests": [
+        "f_retro_ureter_pain",
+        "f_retro_ureter_narrowings"
+      ]
+    },
+    {
+      "id": "retro_x06",
+      "lesson": "retro_l7",
+      "type": "explore",
+      "prompt": "How the permanent kidney forms, and why it ends up where it does.",
+      "image": "img_retro_dev",
+      "stages": [
+        {
+          "stage": 1,
+          "highlight": [
+            "mesoderma_intermedium"
+          ],
+          "title": "One cord, three kidneys",
+          "text": "The kidneys come from intermediate mesoderm, which forms a nephrogenic cord on each side of the posterior body wall. Three kidney systems appear one after another, from head to tail."
+        },
+        {
+          "stage": 1,
+          "highlight": [
+            "pronephros"
+          ],
+          "title": "Pronephros",
+          "text": "In week 4 a few tubules appear in the neck region. They never work and soon disappear."
+        },
+        {
+          "stage": 1,
+          "highlight": [
+            "mesonephros",
+            "ductus_mesonephricus"
+          ],
+          "title": "Mesonephros",
+          "text": "Lower down, the mesonephros forms tubules that drain into the mesonephric (Wolffian) duct, which reaches the cloaca. It works briefly, then regresses; in males the duct survives as the epididymis and ductus deferens."
+        },
+        {
+          "stage": 1,
+          "highlight": [
+            "gemma_ureterica",
+            "blastema_metanephricum"
+          ],
+          "title": "Metanephros",
+          "text": "In week 5 the ureteric bud grows out of the mesonephric duct into the metanephric blastema at the caudal end of the cord. This becomes the permanent kidney."
+        },
+        {
+          "stage": 2,
+          "highlight": [
+            "gemma_ureterica",
+            "blastema_metanephricum",
+            "nephronum"
+          ],
+          "title": "Two tissues, one kidney",
+          "text": "The bud branches again and again; each tip makes the blastema around it form a nephron, and the blastema keeps the bud branching. The bud makes the drainage system, the blastema the nephrons."
+        },
+        {
+          "stage": 3,
+          "highlight": [
+            "metanephros",
+            "a_renalis"
+          ],
+          "title": "Ascent",
+          "text": "The kidneys start in the pelvis, close together, and reach the lumbar region by about week 9, mainly because the body below them grows. As they rise, they take arteries from ever higher levels."
+        },
+        {
+          "stage": 3,
+          "highlight": [
+            "a_renalis_accessoria",
+            "a_mesenterica_inferior"
+          ],
+          "title": "Arteries that stay",
+          "text": "Normally the lower arteries regress. If one persists, it becomes an accessory renal artery. The IMA is the obstacle that can stop fused kidneys from rising."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "retro_q57",
+      "lesson": "retro_l7",
+      "type": "order",
+      "prompt": "Put these events of kidney development in order.",
+      "items": [
+        "The pronephros appears in the neck region and regresses",
+        "The mesonephros forms, with its duct reaching the cloaca",
+        "The ureteric bud grows out of the mesonephric duct",
+        "The bud enters the metanephric blastema and starts to branch",
+        "The kidneys rise from the pelvis to the lumbar region"
+      ],
+      "explanation": "The sequence runs from head to tail and takes from week 4 to about week 9.",
+      "tests": [
+        "f_retro_three_kidneys",
+        "f_retro_bud_blastema",
+        "f_retro_ascent"
+      ]
+    },
+    {
+      "id": "retro_q58",
+      "lesson": "retro_l7",
+      "type": "sort",
+      "prompt": "Which tissue gives rise to each part?",
+      "categories": [
+        {
+          "id": "bud",
+          "label": "Ureteric bud"
+        },
+        {
+          "id": "blast",
+          "label": "Metanephric blastema"
+        }
+      ],
+      "items": [
+        {
+          "text": "Ureter",
+          "cat": "bud"
+        },
+        {
+          "text": "Renal pelvis",
+          "cat": "bud"
+        },
+        {
+          "text": "Major and minor calyces",
+          "cat": "bud"
+        },
+        {
+          "text": "Collecting ducts",
+          "cat": "bud"
+        },
+        {
+          "text": "Glomerular (Bowman's) capsule",
+          "cat": "blast"
+        },
+        {
+          "text": "Proximal convoluted tubule",
+          "cat": "blast"
+        },
+        {
+          "text": "Loop of Henle",
+          "cat": "blast"
+        },
+        {
+          "text": "Distal convoluted tubule",
+          "cat": "blast"
+        }
+      ],
+      "explanation": "The join between the two lies where the distal tubule meets the collecting duct.",
+      "tests": [
+        "f_retro_bud_blastema"
+      ]
+    },
+    {
+      "id": "retro_q59",
+      "lesson": "retro_l7",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:gemma_ureterica}}.",
+      "image": "img_retro_dev",
+      "image_stage": 1,
+      "target": "gemma_ureterica",
+      "explanation": "It grows from the mesonephric duct close to the cloaca and pushes into the metanephric blastema.",
+      "tests": [
+        "f_retro_bud_blastema",
+        "f_retro_three_kidneys"
+      ]
+    },
+    {
+      "id": "retro_q60",
+      "lesson": "retro_l7",
+      "type": "identify_image",
+      "prompt": "This kidney stopped rising. Tap the artery that held it back.",
+      "image": "img_retro_horseshoe",
+      "target": "a_mesenterica_inferior",
+      "explanation": "The isthmus of a horseshoe kidney catches under the inferior mesenteric artery.",
+      "tests": [
+        "f_retro_horseshoe"
+      ]
+    },
+    {
+      "id": "retro_q61",
+      "lesson": "retro_l7",
+      "type": "mcq",
+      "prompt": "Which statement about a horseshoe kidney is correct?",
+      "options": [
+        "The ureters pass in front of the isthmus, so drainage is often impaired",
+        "The upper poles are usually fused",
+        "The isthmus lies behind the aorta",
+        "The hila face laterally"
+      ],
+      "correct": 0,
+      "explanation": "Because of the awkward ureteric course these kidneys are prone to pelviureteric junction obstruction, stones and infection. Horseshoe kidney is more common in Turner syndrome.",
+      "tests": [
+        "f_retro_horseshoe"
+      ]
+    },
+    {
+      "id": "retro_q62",
+      "lesson": "retro_l7",
+      "type": "mcq",
+      "prompt": "Why are accessory renal arteries common?",
+      "options": [
+        "Arteries that supplied the kidney lower down during its ascent fail to regress",
+        "They grow in later life in response to hypertension",
+        "They are enlarged branches of the gonadal artery",
+        "They form when the ureteric bud splits"
+      ],
+      "correct": 0,
+      "explanation": "Each is an end artery to its own territory, so tying one infarcts part of the kidney. One running to the lower pole can cross and compress the pelviureteric junction.",
+      "tests": [
+        "f_retro_ascent",
+        "f_retro_accessory"
+      ]
+    },
+    {
+      "id": "retro_q63",
+      "lesson": "retro_l7",
+      "type": "mcq",
+      "context": "An anomaly scan at 20 weeks shows severe oligohydramnios and no kidneys.",
+      "prompt": "What is the main threat to life after birth?",
+      "options": [
+        "Pulmonary hypoplasia",
+        "Heart failure",
+        "Liver failure",
+        "A neural tube defect"
+      ],
+      "correct": 0,
+      "explanation": "Without fetal urine there is too little amniotic fluid for the lungs to grow, and the compressed fetus has a flat face and limb deformities (Potter sequence). Unilateral agenesis is usually silent; the other kidney enlarges.",
+      "tests": [
+        "f_retro_agenesis"
+      ]
+    },
+    {
+      "id": "retro_q64",
+      "lesson": "retro_l7",
+      "type": "mcq",
+      "prompt": "In a complete duplex kidney, where does the ureter from the upper pole open?",
+      "options": [
+        "Lower and more medially than the lower-pole ureter (Weigert–Meyer rule)",
+        "Higher and more laterally than the lower-pole ureter",
+        "Through the same orifice as the lower-pole ureter",
+        "Into the renal pelvis of the lower moiety"
+      ],
+      "correct": 0,
+      "explanation": "The upper-pole ureter tends to obstruct (ureterocele, ectopic opening); the lower-pole ureter, with its short tunnel through the bladder wall, tends to reflux.",
+      "tests": [
+        "f_retro_duplex"
+      ]
+    },
+    {
+      "id": "retro_q65",
+      "lesson": "retro_l7",
+      "type": "mcq",
+      "context": "A 6-year-old girl is always slightly damp, although she passes urine normally and has never had a urinary infection.",
+      "prompt": "What is the most likely cause?",
+      "options": [
+        "An ectopic ureter from the upper pole of a duplex kidney, opening beyond the sphincter",
+        "An overactive bladder",
+        "A posterior urethral valve",
+        "A horseshoe kidney"
+      ],
+      "correct": 0,
+      "explanation": "In girls an ectopic ureter can open into the urethra beyond the sphincter or into the vagina. In boys it always opens above the external sphincter, so it does not cause constant wetting.",
+      "tests": [
+        "f_retro_duplex"
+      ]
+    },
+    {
+      "id": "retro_q66",
+      "lesson": "retro_l7",
+      "type": "mcq",
+      "prompt": "How does the hilum turn as the kidney ascends?",
+      "options": [
+        "About 90 degrees, from facing forwards to facing medially",
+        "About 90 degrees, from facing medially to facing forwards",
+        "About 180 degrees, from facing laterally to facing medially",
+        "It does not turn"
+      ],
+      "correct": 0,
+      "explanation": "A kidney that fails to rotate keeps a forward-facing hilum, as in a horseshoe kidney.",
+      "tests": [
+        "f_retro_ascent",
+        "f_retro_horseshoe"
+      ]
+    },
+    {
+      "id": "retro_x07",
+      "lesson": "retro_l8",
+      "type": "explore",
+      "prompt": "A cross-section of the embryo in weeks 6 to 7. See where the two parts of the suprarenal gland come from.",
+      "image": "img_retro_dev",
+      "stages": [
+        {
+          "stage": 4,
+          "highlight": [
+            "cortex_suprarenalis"
+          ],
+          "title": "Cortex from mesoderm",
+          "text": "The cortex comes from cells of the coelomic epithelium lining the posterior wall, between the root of the dorsal mesentery and the urogenital ridge."
+        },
+        {
+          "stage": 4,
+          "highlight": [
+            "crista_neuralis",
+            "medulla_suprarenalis"
+          ],
+          "title": "Medulla from neural crest",
+          "text": "Neural crest cells migrate past the aorta and are wrapped by the cortex. They become chromaffin cells, which behave like postganglionic sympathetic neurons and release adrenaline."
+        },
+        {
+          "stage": 4,
+          "highlight": [
+            "cortex_suprarenalis",
+            "mesonephros"
+          ],
+          "title": "A large fetal gland",
+          "text": "The fetal cortex is large, so the gland at birth is big for the baby's size; the fetal zone shrinks over the first year as the adult zones mature."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "retro_q67",
+      "lesson": "retro_l8",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:medulla_suprarenalis}}.",
+      "image": "img_retro_dev",
+      "image_stage": 4,
+      "target": "medulla_suprarenalis",
+      "explanation": "Neural crest cells, enclosed by the mesodermal cortex.",
+      "tests": [
+        "f_retro_adrenal_origin"
+      ]
+    },
+    {
+      "id": "retro_q68",
+      "lesson": "retro_l8",
+      "type": "sort",
+      "prompt": "Cortex or medulla? Sort by embryonic origin.",
+      "categories": [
+        {
+          "id": "meso",
+          "label": "Cortex (mesoderm)"
+        },
+        {
+          "id": "crest",
+          "label": "Medulla (neural crest)"
+        }
+      ],
+      "items": [
+        {
+          "text": "Zona glomerulosa, aldosterone",
+          "cat": "meso"
+        },
+        {
+          "text": "Zona fasciculata, cortisol",
+          "cat": "meso"
+        },
+        {
+          "text": "Congenital adrenal hyperplasia",
+          "cat": "meso"
+        },
+        {
+          "text": "Adrenocortical adenoma (Conn or Cushing)",
+          "cat": "meso"
+        },
+        {
+          "text": "Chromaffin cells, adrenaline",
+          "cat": "crest"
+        },
+        {
+          "text": "Phaeochromocytoma",
+          "cat": "crest"
+        },
+        {
+          "text": "Neuroblastoma",
+          "cat": "crest"
+        }
+      ],
+      "explanation": "Chromaffin tissue also lies outside the gland, for instance in the {{s:corpora_paraaortica}} near the origin of the IMA, where paragangliomas can arise.",
+      "tests": [
+        "f_retro_adrenal_origin"
+      ]
+    },
+    {
+      "id": "retro_q69",
+      "lesson": "retro_l8",
+      "type": "mcq",
+      "prompt": "From which embryonic veins does the IVC below the liver form?",
+      "options": [
+        "The right {{s:v_subcardinalis}} (prerenal segment), a subcardinal–supracardinal anastomosis (renal segment) and the right {{s:v_supracardinalis}} (postrenal segment)",
+        "The left {{s:v_cardinalis_posterior}} alone",
+        "The umbilical veins",
+        "The right and left vitelline veins along its whole length"
+      ],
+      "correct": 0,
+      "explanation": "The short hepatic segment comes from the right vitelline (hepatic) vein. Because the IVC is a patchwork, each join is a place where a variant can arise.",
+      "tests": [
+        "f_retro_ivc_dev"
+      ],
+      "review_notes": [
+        "Sadler derives the infrarenal segment from the right sacrocardinal vein; Moore uses supracardinal."
+      ]
+    },
+    {
+      "id": "retro_q70",
+      "lesson": "retro_l8",
+      "type": "mcq",
+      "prompt": "Why is the left renal vein long, and why does the left gonadal vein drain into it?",
+      "options": [
+        "Its segment in front of the aorta forms from an anastomosis between the two subcardinal veins, and the left gonadal vein is what remains of the left subcardinal vein",
+        "The left kidney rises higher than the right",
+        "The aorta pushes the left renal vein downwards",
+        "The left gonadal vein develops from the left umbilical vein"
+      ],
+      "correct": 0,
+      "explanation": "The right subcardinal vein becomes part of the IVC, so the right gonadal vein ends in the IVC itself.",
+      "tests": [
+        "f_retro_ivc_dev",
+        "f_retro_gonadal_veins"
+      ]
+    },
+    {
+      "id": "retro_q71",
+      "lesson": "retro_l8",
+      "type": "match",
+      "prompt": "Match each venous variant to its origin.",
+      "pairs": [
+        [
+          "Double IVC below the kidneys",
+          "The left supracardinal vein persists as well as the right"
+        ],
+        [
+          "Left-sided IVC",
+          "The left supracardinal vein persists and the right regresses"
+        ],
+        [
+          "Azygos continuation of the IVC",
+          "The right subcardinal vein fails to join the hepatic segment"
+        ],
+        [
+          "Retroaortic left renal vein",
+          "The anastomosis behind the aorta persists instead of the one in front"
+        ],
+        [
+          "Retrocaval ureter",
+          "The infrarenal IVC forms from the posterior cardinal vein, which lies in front of the ureter"
+        ]
+      ],
+      "explanation": "All are usually silent, but each changes an operation on the aorta, kidney or IVC.",
+      "tests": [
+        "f_retro_ivc_variants"
+      ]
+    },
+    {
+      "id": "retro_q72",
+      "lesson": "retro_l8",
+      "type": "mcq",
+      "context": "Before an open repair of an abdominal aortic aneurysm, CT shows the left renal vein passing behind the aorta.",
+      "prompt": "Why does this matter?",
+      "options": [
+        "The vein can be torn when the aorta is encircled or clamped near the renal arteries",
+        "The left kidney has no venous drainage",
+        "Only a right flank approach is possible",
+        "The IMA cannot be found"
+      ],
+      "correct": 0,
+      "explanation": "A retroaortic or circumaortic vein is easy to miss; look for it on every preoperative CT.",
+      "tests": [
+        "f_retro_ivc_variants",
+        "f_retro_aaa_exposure"
+      ]
+    },
+    {
+      "id": "retro_q73",
+      "lesson": "retro_l8",
+      "type": "mcq",
+      "prompt": "On which side does a retrocaval ureter occur, and what does it cause?",
+      "options": [
+        "Right; the ureter hooks behind the IVC and can obstruct",
+        "Left; the ureter passes behind the aorta",
+        "Right; the ureter passes in front of the IVC and refluxes",
+        "Either side; it never causes symptoms"
+      ],
+      "correct": 0,
+      "explanation": "On urography the upper ureter has a typical S or fish-hook shape. Repair divides the ureter and rejoins it in front of the IVC.",
+      "tests": [
+        "f_retro_ivc_variants"
+      ]
+    },
+    {
+      "id": "retro_q74",
+      "lesson": "retro_l8",
+      "type": "mcq",
+      "prompt": "In a newborn with unilateral renal agenesis, where is the suprarenal gland on that side?",
+      "options": [
+        "Usually in its normal place, because it develops separately from the kidney",
+        "Absent, because it develops from the ureteric bud",
+        "In the pelvis",
+        "Fused with the opposite gland"
+      ],
+      "correct": 0,
+      "explanation": "Without a kidney beneath it, the gland may look flatter than usual on imaging.",
+      "tests": [
+        "f_retro_adrenal_separate",
+        "f_retro_agenesis"
+      ]
+    },
+    {
+      "id": "retro_q75",
+      "lesson": "retro_l8",
+      "type": "typed",
+      "prompt": "Neural crest cells form which part of the suprarenal gland? (Latin or English)",
+      "answer_structure": "medulla_suprarenalis",
+      "explanation": "The medulla; the cortex is mesodermal.",
+      "tests": [
+        "f_retro_adrenal_origin"
+      ]
+    },
+    {
+      "id": "retro_q76",
+      "lesson": "retro_l9",
+      "type": "mcq",
+      "context": "A 71-year-old man who smokes has an asymptomatic infrarenal abdominal aortic aneurysm of 5.8 cm on ultrasound.",
+      "prompt": "What is the appropriate plan?",
+      "options": [
+        "Offer elective repair: the diameter is above the 5.5 cm threshold for men",
+        "Repeat ultrasound in a year and repair only if it ruptures",
+        "No follow-up is needed below 6.5 cm",
+        "Start a beta blocker to shrink the aneurysm"
+      ],
+      "correct": 0,
+      "explanation": "An aneurysm is a diameter of 3.0 cm or more. Repair is also offered for rapid growth (1 cm or more per year) or symptoms. Many guidelines, including ESVS, use 5.0 cm for women, whose aneurysms rupture at smaller diameters.",
+      "tests": [
+        "f_retro_aaa"
+      ],
+      "review_notes": [
+        "ESVS 2024: 5.5 cm in men, consider 5.0 cm in women. NICE NG156 uses 5.5 cm for both sexes."
+      ]
+    },
+    {
+      "id": "retro_q77",
+      "lesson": "retro_l9",
+      "type": "mcq",
+      "context": "A 76-year-old man collapses with sudden back pain. Blood pressure is 80/50 mmHg and a pulsatile mass is felt.",
+      "prompt": "Why may he survive long enough to reach theatre?",
+      "options": [
+        "The rupture is usually into the left retroperitoneum, where the tissues briefly contain the bleed",
+        "The aorta contracts after rupture",
+        "Blood drains into the IVC",
+        "The peritoneum always seals the rupture"
+      ],
+      "correct": 0,
+      "explanation": "A free rupture into the peritoneal cavity is usually fatal. Keep the blood pressure low but enough for consciousness (permissive hypotension) until the aorta is controlled.",
+      "tests": [
+        "f_retro_aaa_rupture"
+      ]
+    },
+    {
+      "id": "retro_q78",
+      "lesson": "retro_l9",
+      "type": "mcq",
+      "context": "A slim 24-year-old woman has episodes of visible haematuria, left flank pain and vulval varicose veins. Cystoscopy and CT urography are normal.",
+      "prompt": "Which anatomical problem fits?",
+      "options": [
+        "Compression of the left renal vein between the SMA and the aorta (nutcracker)",
+        "Compression of the left common iliac vein (May–Thurner)",
+        "A lower-pole artery crossing the pelviureteric junction",
+        "A retrocaval ureter"
+      ],
+      "correct": 0,
+      "explanation": "High pressure in the left renal vein dilates the left gonadal vein (pelvic congestion, or a varicocele in men), and small veins in the collecting system bleed.",
+      "tests": [
+        "f_retro_nutcracker",
+        "f_retro_lrv"
+      ]
+    },
+    {
+      "id": "retro_q79",
+      "lesson": "retro_l9",
+      "type": "mcq",
+      "context": "A 32-year-old woman develops a deep vein thrombosis of the whole left leg after a long flight. Her right leg is normal.",
+      "prompt": "Which compression predisposes to left iliofemoral thrombosis?",
+      "options": [
+        "The right common iliac artery crossing the left common iliac vein against L5",
+        "The left renal vein between the SMA and the aorta",
+        "The inguinal ligament on the femoral vein",
+        "The IMA on the left ureter"
+      ],
+      "correct": 0,
+      "explanation": "This is May–Thurner (Cockett) syndrome. A chronic web may form in the vein; treatment may include thrombolysis and stenting.",
+      "tests": [
+        "f_retro_may_thurner"
+      ]
+    },
+    {
+      "id": "retro_q80",
+      "lesson": "retro_l9",
+      "type": "identify_image",
+      "prompt": "Tap the vein that is compressed in May–Thurner syndrome.",
+      "image": "img_retro_vessels",
+      "target": "v_iliaca_communis_sinistra",
+      "explanation": "The left common iliac vein crosses L5 behind the right common iliac artery.",
+      "tests": [
+        "f_retro_may_thurner"
+      ]
+    },
+    {
+      "id": "retro_q81",
+      "lesson": "retro_l9",
+      "type": "mcq",
+      "context": "A 64-year-old man notices a new left scrotal swelling like a bag of worms that does not empty when he lies down.",
+      "prompt": "What must you exclude?",
+      "options": [
+        "A left renal tumour growing into the left renal vein",
+        "An inguinal hernia",
+        "Testicular torsion",
+        "A hydrocele"
+      ],
+      "correct": 0,
+      "explanation": "The left testicular vein ends in the left renal vein, so a block there backs up into the pampiniform plexus. Most varicoceles are left-sided anyway because of this long, right-angled drainage; an isolated right varicocele also needs imaging.",
+      "tests": [
+        "f_retro_varicocele",
+        "f_retro_gonadal_veins"
+      ]
+    },
+    {
+      "id": "retro_q82",
+      "lesson": "retro_l9",
+      "type": "mcq",
+      "context": "A 22-year-old man gets right loin pain after drinking a lot of beer. Ultrasound shows a dilated renal pelvis with a normal-calibre ureter.",
+      "prompt": "What should the surgeon look for at pyeloplasty?",
+      "options": [
+        "A lower-pole vessel crossing the pelviureteric junction",
+        "A stone at the vesicoureteric junction",
+        "A retrocaval ureter",
+        "Retroperitoneal fibrosis"
+      ],
+      "correct": 0,
+      "explanation": "Intermittent pain after a fluid load is called Dietl's crisis. In a dismembered pyeloplasty, the narrow segment is removed and the junction rejoined in front of the crossing vessel.",
+      "tests": [
+        "f_retro_puj",
+        "f_retro_accessory"
+      ]
+    },
+    {
+      "id": "retro_q83",
+      "lesson": "retro_l9",
+      "type": "mcq",
+      "context": "A 58-year-old man has back pain, a raised ESR and rising creatinine. CT shows a soft-tissue cuff around the infrarenal aorta, with both ureters pulled towards the midline and dilated above.",
+      "prompt": "What is the diagnosis?",
+      "options": [
+        "Retroperitoneal fibrosis",
+        "Bilateral ureteric stones",
+        "Retroperitoneal liposarcoma",
+        "Horseshoe kidney"
+      ],
+      "correct": 0,
+      "explanation": "Fibrous tissue encases the ureters and pulls them medially. Causes include idiopathic, often IgG4-related, disease, drugs such as ergot derivatives, and inflammatory aneurysms. Treatment: relieve the obstruction, steroids, sometimes ureterolysis.",
+      "tests": [
+        "f_retro_rpf"
+      ]
+    },
+    {
+      "id": "retro_q84",
+      "lesson": "retro_l9",
+      "type": "mcq",
+      "context": "A 45-year-old man with Crohn's disease has fever and right groin pain. He lies with the hip flexed, and extending it hurts.",
+      "prompt": "Why can the pus present as a swelling in the groin, below the inguinal ligament?",
+      "options": [
+        "It tracks within the psoas sheath down to the lesser trochanter",
+        "It spreads along the inguinal canal",
+        "It follows the femoral artery from the aorta",
+        "It drains along the round ligament"
+      ],
+      "correct": 0,
+      "explanation": "Other sources are spinal infection (including tuberculosis), appendicitis and diverticulitis; primary abscesses are usually staphylococcal. Treat with antibiotics, percutaneous drainage and control of the source.",
+      "tests": [
+        "f_retro_psoas_abscess",
+        "f_retro_psoas"
+      ]
+    },
+    {
+      "id": "retro_q85",
+      "lesson": "retro_l9",
+      "type": "mcq",
+      "prompt": "What is the most common primary retroperitoneal sarcoma, and how is it treated?",
+      "options": [
+        "Liposarcoma; complete resection en bloc, often with adjacent organs, in a specialist centre",
+        "Leiomyosarcoma; chemotherapy alone",
+        "Rhabdomyosarcoma; radiotherapy alone",
+        "Liposarcoma; shelling the tumour out of its capsule"
+      ],
+      "correct": 0,
+      "explanation": "Shelling it out leaves tumour behind and it recurs. Leiomyosarcoma is the second most common type.",
+      "tests": [
+        "f_retro_sarcoma"
+      ],
+      "review_notes": [
+        "Based on the Trans-Atlantic RPS Working Group consensus (2015)."
+      ]
+    },
+    {
+      "id": "retro_q86",
+      "lesson": "retro_l9",
+      "type": "mcq",
+      "context": "CT shows a 20 cm fatty mass in the left retroperitoneum pushing the descending colon and kidney forwards.",
+      "prompt": "How should the diagnosis be confirmed?",
+      "options": [
+        "Percutaneous core needle biopsy through the retroperitoneum",
+        "Laparoscopic biopsy through the peritoneal cavity",
+        "Fine-needle aspiration through the colon",
+        "No biopsy; remove it laparoscopically first"
+      ],
+      "correct": 0,
+      "explanation": "A retroperitoneal route keeps any seeding within the tissue that will be removed. Biopsy is not needed in every case, but the route matters when it is done.",
+      "tests": [
+        "f_retro_sarcoma"
+      ]
+    },
+    {
+      "id": "retro_q87",
+      "lesson": "retro_l9",
+      "type": "match",
+      "prompt": "Match each finding to its anatomical cause.",
+      "pairs": [
+        [
+          "Bruising of the flanks",
+          "Retroperitoneal blood tracking to the skin (Grey Turner)"
+        ],
+        [
+          "Both ureters pulled to the midline",
+          "Periaortic fibrosis encasing the ureters"
+        ],
+        [
+          "Pain on extending the hip",
+          "Inflamed tissue on psoas (abscess, retrocaecal appendix)"
+        ],
+        [
+          "Loin pain after a large fluid intake",
+          "Intermittent pelviureteric junction obstruction"
+        ],
+        [
+          "Swollen legs on both sides with a renal tumour",
+          "Tumour thrombus in the IVC"
+        ],
+        [
+          "New left varicocele that does not empty lying down",
+          "Left renal vein blocked by tumour"
+        ]
+      ],
+      "explanation": "Each sign follows from one anatomical relation.",
+      "tests": [
+        "f_retro_grey_turner",
+        "f_retro_rpf",
+        "f_retro_psoas_abscess",
+        "f_retro_puj",
+        "f_retro_rcc_ivc",
+        "f_retro_varicocele"
+      ]
+    },
+    {
+      "id": "retro_x08",
+      "lesson": "retro_l10",
+      "type": "explore",
+      "prompt": "Trauma surgeons divide the retroperitoneum into three zones. Each has its own rule.",
+      "image": "img_retro_zones",
+      "stages": [
+        {
+          "highlight": [
+            "zona_retroperitonealis_i"
+          ],
+          "title": "Zone I: central",
+          "text": "From the aortic hiatus to the sacral promontory: aorta, IVC, the origins of the coeliac trunk, SMA and renal vessels, pancreas and duodenum."
+        },
+        {
+          "highlight": [
+            "zona_retroperitonealis_ii"
+          ],
+          "title": "Zone II: lateral",
+          "text": "On each side: the kidney, its vessels and the retroperitoneal colon."
+        },
+        {
+          "highlight": [
+            "zona_retroperitonealis_iii"
+          ],
+          "title": "Zone III: pelvic",
+          "text": "The pelvic retroperitoneum with the iliac vessels."
+        },
+        {
+          "highlight": [
+            "zona_retroperitonealis_i",
+            "zona_retroperitonealis_ii",
+            "zona_retroperitonealis_iii"
+          ],
+          "title": "Open or leave",
+          "text": "Central haematomas are always explored. Lateral and pelvic ones are explored after penetrating injury; after blunt injury only if they expand, pulsate or have ruptured. Pelvic bleeding from a fracture is treated by packing or angioembolisation."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "retro_q88",
+      "lesson": "retro_l10",
+      "type": "identify_image",
+      "prompt": "Tap {{s:zona_retroperitonealis_ii}}.",
+      "image": "img_retro_zones",
+      "target": "zona_retroperitonealis_ii",
+      "explanation": "The lateral zone on either side, around the kidney.",
+      "tests": [
+        "f_retro_zones"
+      ]
+    },
+    {
+      "id": "retro_q89",
+      "lesson": "retro_l10",
+      "type": "mcq",
+      "context": "At laparotomy after a stab wound there is a haematoma around the aorta between the diaphragm and the bifurcation.",
+      "prompt": "What do you do?",
+      "options": [
+        "Explore it after gaining proximal control: central haematomas are always explored",
+        "Leave it, as it will tamponade",
+        "Explore it only if it pulsates",
+        "Pack and close"
+      ],
+      "correct": 0,
+      "explanation": "A central haematoma means a major vascular, pancreatic or duodenal injury until proven otherwise.",
+      "tests": [
+        "f_retro_zones",
+        "f_retro_zone_rules"
+      ]
+    },
+    {
+      "id": "retro_q90",
+      "lesson": "retro_l10",
+      "type": "mcq",
+      "context": "A cyclist hit by a car has a pelvic fracture. At laparotomy for a splenic injury there is a non-expanding haematoma confined to the pelvis.",
+      "prompt": "How do you manage the pelvic haematoma?",
+      "options": [
+        "Leave it unopened; control pelvic bleeding by packing or angioembolisation if needed",
+        "Open it and tie both internal iliac arteries",
+        "Open it to look for a bladder injury",
+        "Open it if the patient is stable"
+      ],
+      "correct": 0,
+      "explanation": "Opening releases the tamponade over a fractured pelvis, and the venous bleeding cannot be controlled surgically.",
+      "tests": [
+        "f_retro_zone_rules"
+      ]
+    },
+    {
+      "id": "retro_q91",
+      "lesson": "retro_l10",
+      "type": "mcq",
+      "context": "After a car crash, a stable patient has a non-expanding left perirenal haematoma at laparotomy. CT before surgery showed a contained renal laceration.",
+      "prompt": "What is the usual approach?",
+      "options": [
+        "Leave it unopened; most blunt renal injuries settle without surgery",
+        "Open the renal fascia and inspect the kidney",
+        "Perform a left nephrectomy",
+        "Tie the left renal vein"
+      ],
+      "correct": 0,
+      "explanation": "Opening the fascia releases the tamponade and often ends in nephrectomy. Explore if the haematoma expands or pulsates.",
+      "tests": [
+        "f_retro_zone_rules",
+        "f_retro_gerota"
+      ]
+    },
+    {
+      "id": "retro_q92",
+      "lesson": "retro_l10",
+      "type": "mcq",
+      "prompt": "What does a Kocher manoeuvre expose?",
+      "options": [
+        "The second part of the duodenum, the head of the pancreas and, behind them, the IVC and right renal vein",
+        "The splenic artery and tail of the pancreas",
+        "The left kidney and left renal artery",
+        "The supracoeliac aorta"
+      ],
+      "correct": 0,
+      "explanation": "The peritoneum lateral to the duodenum is incised and the duodenum is swept medially in the bloodless plane in front of the IVC.",
+      "tests": [
+        "f_retro_kocher"
+      ]
+    },
+    {
+      "id": "retro_q93",
+      "lesson": "retro_l10",
+      "type": "order",
+      "prompt": "Put the steps of a right medial visceral rotation (Cattell–Braasch) in order.",
+      "items": [
+        "Incise the peritoneum along the white line of Toldt lateral to the caecum and ascending colon",
+        "Free the right colic flexure and Kocherise the duodenum",
+        "Divide the attachment of the root of the mesentery up towards the duodenojejunal flexure",
+        "Lift the right colon and small bowel up onto the chest",
+        "Expose the infrarenal aorta, IVC and iliac vessels"
+      ],
+      "explanation": "The plane is the {{s:fascia_toldt}}, which is bloodless if you stay on it.",
+      "tests": [
+        "f_retro_cattell",
+        "f_retro_kocher"
+      ]
+    },
+    {
+      "id": "retro_q94",
+      "lesson": "retro_l10",
+      "type": "mcq",
+      "prompt": "Which exposure gives the best view of the suprarenal aorta, coeliac trunk and SMA after trauma?",
+      "options": [
+        "Left medial visceral rotation (Mattox)",
+        "Right medial visceral rotation (Cattell–Braasch)",
+        "A Kocher manoeuvre alone",
+        "Opening the lesser sac through the gastrocolic ligament"
+      ],
+      "correct": 0,
+      "explanation": "The left colon, spleen, tail of the pancreas and stomach (with or without the left kidney) are turned towards the midline.",
+      "tests": [
+        "f_retro_mattox"
+      ]
+    },
+    {
+      "id": "retro_q95",
+      "lesson": "retro_l10",
+      "type": "mcq",
+      "context": "At trauma laparotomy, dark blood wells up from the right retroperitoneum beside the duodenum.",
+      "prompt": "Which exposure do you choose for a suspected IVC injury?",
+      "options": [
+        "A right medial visceral rotation with a Kocher manoeuvre",
+        "A left medial visceral rotation",
+        "A left thoracotomy",
+        "Division of the left renal vein"
+      ],
+      "correct": 0,
+      "explanation": "The Mattox rotation leaves the IVC behind on the right; it is the approach for the aorta.",
+      "tests": [
+        "f_retro_cattell",
+        "f_retro_mattox",
+        "f_retro_kocher"
+      ]
+    },
+    {
+      "id": "retro_q96",
+      "lesson": "retro_l10",
+      "type": "match",
+      "prompt": "Match each manoeuvre to what it exposes.",
+      "pairs": [
+        [
+          "Kocher manoeuvre",
+          "Duodenum, pancreatic head, IVC and right renal vein"
+        ],
+        [
+          "Cattell–Braasch (right medial visceral rotation)",
+          "Infrarenal aorta, IVC and iliac vessels"
+        ],
+        [
+          "Mattox (left medial visceral rotation)",
+          "Aorta from hiatus to bifurcation, with coeliac trunk, SMA and left renal artery"
+        ],
+        [
+          "Medial-to-lateral mobilisation of the sigmoid in front of Toldt's fascia",
+          "Colon lifted off, with the left ureter and gonadal vessels left on the posterior wall"
+        ]
+      ],
+      "explanation": "The same planes are used for trauma, aortic and colorectal surgery.",
+      "tests": [
+        "f_retro_kocher",
+        "f_retro_cattell",
+        "f_retro_mattox",
+        "f_retro_ureter_id"
+      ]
+    },
+    {
+      "id": "retro_q97",
+      "lesson": "retro_l10",
+      "type": "mcq",
+      "context": "During open repair of a ruptured aneurysm, a large left retroperitoneal haematoma hides the neck below the renal arteries.",
+      "prompt": "Where can you get quick proximal control?",
+      "options": [
+        "The supracoeliac aorta, reached through the lesser omentum and pressed against the spine at the hiatus",
+        "The common iliac arteries",
+        "The left renal artery",
+        "The external iliac arteries in the groin"
+      ],
+      "correct": 0,
+      "explanation": "Once the aorta is controlled above the haematoma, the clamp is moved below the renal arteries as soon as the neck is found, to limit visceral ischaemia.",
+      "tests": [
+        "f_retro_aaa_rupture"
+      ]
+    },
+    {
+      "id": "retro_q98",
+      "lesson": "retro_l11",
+      "type": "order",
+      "prompt": "Midline laparotomy for open aneurysm repair: put the layers in the order you divide them, below the umbilicus.",
+      "items": [
+        "{{s:cutis}}",
+        "{{s:panniculus_adiposus}}",
+        "{{s:stratum_membranosum}}",
+        "{{s:linea_alba}}",
+        "{{s:fascia_transversalis}}",
+        "{{s:fascia_extraperitonealis}}",
+        "{{s:peritoneum_parietale}}"
+      ],
+      "layers": [
+        "cutis",
+        "panniculus_adiposus",
+        "stratum_membranosum",
+        "linea_alba",
+        "fascia_transversalis",
+        "fascia_extraperitonealis",
+        "peritoneum_parietale"
+      ],
+      "explanation": "Inside, the small bowel is lifted to the right and the posterior peritoneum is opened beside the duodenojejunal flexure to reach the aorta.",
+      "tests": [
+        "f_retro_aaa_exposure"
+      ]
+    },
+    {
+      "id": "retro_q99",
+      "lesson": "retro_l11",
+      "type": "identify_image",
+      "prompt": "Before clamping the neck of an infrarenal aneurysm, tap the vein that marks the upper limit of the dissection.",
+      "image": "img_retro_vessels",
+      "target": "v_renalis_sinistra",
+      "explanation": "Most aneurysms begin below the renal arteries, so the neck lies just below the left renal vein.",
+      "tests": [
+        "f_retro_lrv",
+        "f_retro_aaa_exposure",
+        "f_retro_aaa"
+      ]
+    },
+    {
+      "id": "retro_q100",
+      "lesson": "retro_l11",
+      "type": "mcq",
+      "prompt": "If the left renal vein must be divided to reach a short neck, where should it be divided, and why?",
+      "options": [
+        "Close to the IVC, so the gonadal, suprarenal and lumbar tributaries can still drain the kidney",
+        "Close to the kidney, to keep it long",
+        "Anywhere, because the left kidney has no other drainage",
+        "It must never be divided"
+      ],
+      "correct": 0,
+      "explanation": "These tributaries act as collaterals. Repair of the vein is considered if they have already been divided.",
+      "tests": [
+        "f_retro_lrv",
+        "f_retro_gonadal_veins"
+      ]
+    },
+    {
+      "id": "retro_q101",
+      "lesson": "retro_l11",
+      "type": "mcq",
+      "context": "Two days after open repair of an abdominal aortic aneurysm, a man passes bloody diarrhoea and his lactate is rising.",
+      "prompt": "What is the likely cause, and what is the next step?",
+      "options": [
+        "Ischaemia of the sigmoid colon after loss of IMA flow; flexible sigmoidoscopy",
+        "A bleeding duodenal ulcer; gastroscopy",
+        "A leaking graft anastomosis; observation",
+        "Clostridioides infection; stool test and wait"
+      ],
+      "correct": 0,
+      "explanation": "If the IMA back-bleeds poorly at operation and the internal iliac flow is poor, reimplanting it protects the sigmoid.",
+      "tests": [
+        "f_retro_colon_ischaemia"
+      ]
+    },
+    {
+      "id": "retro_q102",
+      "lesson": "retro_l11",
+      "type": "mcq",
+      "prompt": "Which nerve structure lies in front of the aortic bifurcation and left common iliac artery, and why does it matter?",
+      "options": [
+        "The {{s:plexus_hypogastricus_superior}}; injury can cause retrograde ejaculation",
+        "The genitofemoral nerve; injury numbs the thigh",
+        "The obturator nerve; injury weakens adduction",
+        "The vagus nerve; injury causes gastroparesis"
+      ],
+      "correct": 0,
+      "explanation": "Opening the peritoneum over the right side of the aorta and limiting dissection over the left common iliac artery helps protect it.",
+      "tests": [
+        "f_retro_hypogastric"
+      ],
+      "review_notes": [
+        "Check the recommended nerve-sparing approach against local vascular practice."
+      ]
+    },
+    {
+      "id": "retro_q103",
+      "lesson": "retro_l11",
+      "type": "mcq",
+      "context": "Seven years after an aortic graft, a man vomits a little blood, which stops. A day later he has a large haematemesis.",
+      "prompt": "Which fistula do you suspect, and why there?",
+      "options": [
+        "Aortoenteric, because the third and fourth parts of the duodenum lie directly on the graft",
+        "Aortocaval, because the IVC lies beside the aorta",
+        "Aorto-ureteric, because the ureter crosses the graft",
+        "Splenic artery to stomach"
+      ],
+      "correct": 0,
+      "explanation": "The first small bleed is a herald bleed; CT angiography and urgent repair follow.",
+      "tests": [
+        "f_retro_duodenum_aorta"
+      ]
+    },
+    {
+      "id": "retro_q104",
+      "lesson": "retro_l11",
+      "type": "mcq",
+      "prompt": "In a radical nephrectomy, which hilar vessel is tied first, and why?",
+      "options": [
+        "The renal artery, so the kidney does not swell and bleed when the vein is tied",
+        "The renal vein, so that the kidney empties of blood",
+        "The gonadal vein, to drain the kidney",
+        "The ureter, to prevent urine leaking"
+      ],
+      "correct": 0,
+      "explanation": "On the right, the artery can be found behind the IVC or between the IVC and aorta; the right renal vein is short, so tie it with care next to the IVC.",
+      "tests": [
+        "f_retro_hilum",
+        "f_retro_nephrectomy",
+        "f_retro_rra"
+      ]
+    },
+    {
+      "id": "retro_q105",
+      "lesson": "retro_l11",
+      "type": "mcq",
+      "prompt": "During a left nephrectomy, which veins draining into the left renal vein must be tied?",
+      "options": [
+        "The left gonadal, left suprarenal and lumbar-renal veins",
+        "The left gonadal vein only",
+        "The inferior mesenteric and splenic veins",
+        "None; the left renal vein has no tributaries"
+      ],
+      "correct": 0,
+      "explanation": "The lumbar-renal vein enters from behind and tears easily if the kidney is lifted before it is tied.",
+      "tests": [
+        "f_retro_lumbar_vein",
+        "f_retro_gonadal_veins",
+        "f_retro_adrenal_vessels",
+        "f_retro_nephrectomy"
+      ]
+    },
+    {
+      "id": "retro_q106",
+      "lesson": "retro_l11",
+      "type": "mcq",
+      "context": "A 66-year-old woman with a right renal cell carcinoma has swelling of both legs. Ultrasound shows tumour in the right renal vein and IVC.",
+      "prompt": "What must imaging show before surgery?",
+      "options": [
+        "The upper limit of the thrombus in the IVC, which decides whether the liver must be mobilised or bypass is needed",
+        "Only the size of the tumour",
+        "Whether the left kidney has accessory arteries",
+        "Whether the thrombus extends into the right gonadal vein"
+      ],
+      "correct": 0,
+      "explanation": "A thrombus can reach the right atrium. The tumour thrombus usually does not invade the vein wall and can often be pulled out after the IVC is opened.",
+      "tests": [
+        "f_retro_rcc_ivc",
+        "f_retro_nephrectomy"
+      ]
+    },
+    {
+      "id": "retro_q107",
+      "lesson": "retro_l11",
+      "type": "mcq",
+      "context": "A flank incision along the 12th rib is used to reach the kidney.",
+      "prompt": "Which two structures are at risk?",
+      "options": [
+        "The pleura, giving a pneumothorax, and the subcostal nerve, giving a numb, bulging flank",
+        "The diaphragm and the phrenic nerve",
+        "The spleen and the splenic artery",
+        "The lumbar plexus and the femoral nerve"
+      ],
+      "correct": 0,
+      "explanation": "If the pleura is opened it can be closed over a catheter with the lung inflated.",
+      "tests": [
+        "f_retro_pleura",
+        "f_retro_flank_nerve"
+      ]
+    },
+    {
+      "id": "retro_q108",
+      "lesson": "retro_l11",
+      "type": "mcq",
+      "prompt": "In a left hemicolectomy, how do you tell the left ureter from the left gonadal vein?",
+      "options": [
+        "The ureter shows peristalsis when gently pinched and crosses the iliac bifurcation at the pelvic brim",
+        "The ureter is the more superficial of the two",
+        "The ureter pulsates",
+        "The ureter runs to the deep inguinal ring"
+      ],
+      "correct": 0,
+      "explanation": "Keep both behind Toldt's fascia during mobilisation, and tie the IMA only after the ureter has been seen.",
+      "tests": [
+        "f_retro_ureter_id",
+        "f_retro_ureter_course"
+      ]
+    },
+    {
+      "id": "retro_q109",
+      "lesson": "retro_l11",
+      "type": "match",
+      "prompt": "Match each complication of retroperitoneal surgery to the structure injured.",
+      "pairs": [
+        [
+          "Bloody diarrhoea after aortic repair",
+          "Loss of IMA flow to the sigmoid colon"
+        ],
+        [
+          "Retrograde ejaculation",
+          "Superior hypogastric plexus"
+        ],
+        [
+          "Milky fluid in the drain once eating starts",
+          "Cisterna chyli or lumbar lymph trunks"
+        ],
+        [
+          "Herald gastrointestinal bleed years after a graft",
+          "Third or fourth part of the duodenum on the graft"
+        ],
+        [
+          "Numb, bulging flank after a loin incision",
+          "Subcostal nerve"
+        ]
+      ],
+      "explanation": "Most chyle leaks settle with drainage and a low-fat or medium-chain triglyceride diet.",
+      "tests": [
+        "f_retro_colon_ischaemia",
+        "f_retro_hypogastric",
+        "f_retro_cisterna",
+        "f_retro_duodenum_aorta",
+        "f_retro_flank_nerve"
+      ]
+    }
+  ]
+}
