@@ -757,6 +757,8 @@ const FIGS = {
   img_per_spaces: [figSpaces, 'Posterior abdominal wall with the intestines removed, seen from the front']
 };
 const FIGUNIT = { img_aw_surface: 'aw', img_aw_layers: 'aw', img_aw_section_above: 'aw', img_aw_section_below: 'aw', img_aw_inner: 'aw', img_ing_groin: 'ing', img_neurulation: 'em', img_per_sagittal: 'per', img_per_spaces: 'per' };
+/* Figures added per unit in app/figures/<unit>.js are inserted here by tools/build.py */
+/*__FIGURES__*/
 const ASSET = Object.fromEntries((DATA.assets || []).map(a => [a.id, a]));
 function imgMissing(el) {
   const d = document.createElement('div'); d.className = 'imgmissing';

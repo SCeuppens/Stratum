@@ -113,6 +113,11 @@ def atlas_searches():
     """Add public-domain Gray's plates to the atlas, found by the searches in assets.json."""
     data = json.loads(ASSETS.read_text(encoding="utf-8"))
     have = {a.get("commons") for a in data["assets"]}
+    known = {s["unit"] for s in data.get("atlas_searches", [])}
+    for uf in sorted((ROOT / "content" / "units").glob("*.json")):
+        m = json.loads(uf.read_text(encoding="utf-8"))["meta"]
+        if m.get("atlas_queries") and m["unit_id"] not in known:
+            data.setdefault("atlas_searches", []).append({"unit": m["unit_id"], "folder": m["unit_id"], "queries": m["atlas_queries"][:4], "max": 5})
     added = 0
     for spec in data.get("atlas_searches", []):
         count = sum(1 for a in data["assets"] if a.get("atlas_only") and a.get("unit") == spec["unit"])

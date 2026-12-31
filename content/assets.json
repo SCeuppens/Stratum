@@ -90,12 +90,11 @@
       "caption": "The external oblique (Gray's Anatomy, 1918)",
       "source": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Gray392.png",
-      "author": "Henry Vandyke Carter",
-      "license": "Public domain",
+      "author": "Henry Vandyke Carter / Henry Gray",
+      "license": "Public domain (confirmed automatically by tools/fetch_images.py)",
       "modifications": "None",
-      "status": "downloaded",
-      "unit": "aw",
-      "commons_description": "External oblique muscle, left"
+      "status": "pending download",
+      "unit": "aw"
     },
     {
       "id": "img_gray399",
@@ -105,12 +104,11 @@
       "caption": "Sheath of the rectus above the arcuate line (Gray's Anatomy, 1918)",
       "source": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Gray399.png",
-      "author": "Henry Vandyke Carter",
-      "license": "Public domain",
+      "author": "Henry Vandyke Carter / Henry Gray",
+      "license": "Public domain (confirmed automatically by tools/fetch_images.py)",
       "modifications": "None",
-      "status": "downloaded",
-      "unit": "aw",
-      "commons_description": ""
+      "status": "pending download",
+      "unit": "aw"
     },
     {
       "id": "img_gray400",
@@ -120,12 +118,11 @@
       "caption": "Sheath of the rectus below the arcuate line (Gray's Anatomy, 1918)",
       "source": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Gray400.png",
-      "author": "Henry Vandyke Carter",
-      "license": "Public domain",
+      "author": "Henry Vandyke Carter / Henry Gray",
+      "license": "Public domain (confirmed automatically by tools/fetch_images.py)",
       "modifications": "None",
-      "status": "downloaded",
-      "unit": "aw",
-      "commons_description": ""
+      "status": "pending download",
+      "unit": "aw"
     },
     {
       "id": "img_per_sagittal",
@@ -146,21 +143,6 @@
       "author": "Stratum project",
       "license": "Project licence (to be decided)",
       "modifications": "Original drawing"
-    },
-    {
-      "id": "img_auto_gray1035",
-      "kind": "illustration",
-      "unit": "per",
-      "atlas_only": true,
-      "file": "assets/peritoneum/Gray1035.png",
-      "commons": "File:Gray1035.png",
-      "caption": "Vertical disposition of the peritoneum. Main cavity, red; omental bursa, blue.",
-      "source": "Wikimedia Commons",
-      "license": "Public domain",
-      "status": "downloaded",
-      "url": "https://commons.wikimedia.org/wiki/File:Gray1035.png",
-      "author": "Henry Vandyke Carter",
-      "commons_description": "Vertical disposition of the peritoneum. Main cavity, red; omental bursa, blue."
     }
   ],
   "atlas_searches": [

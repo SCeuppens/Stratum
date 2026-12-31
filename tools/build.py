@@ -12,21 +12,31 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 PLACEHOLDER = re.compile(r"\{\{s:([a-z0-9_]+)\}\}")
+FIGURE_CODE = (ROOT / "app" / "template.html").read_text(encoding="utf-8") + "".join(
+    f.read_text(encoding="utf-8") for f in sorted((ROOT / "app" / "figures").glob("*.js"))) if (ROOT / "app").exists() else ""
 TIER_NAMES = {1: "Foundations", 2: "Relations", 3: "Topography", 4: "Development", 5: "Pathology", 6: "Surgical"}
 LAYER_KEYS = {"apo_externus", "rectus_sheath_anterior", "rectus_sheath_posterior"}  # drawing-only layers, not structures
 STRUCT_ATTRS = {"identify", "name_la", "name_en"}
 
 
 def load_units():
+    """Load every unit in curriculum order. A unit file is found by its meta.unit_id, so a chat
+    can add content/units/<id>.json without touching curriculum.json."""
     cur = json.loads((CONTENT / "curriculum.json").read_text(encoding="utf-8"))
+    by_id = {}
+    for f in sorted((CONTENT / "units").glob("*.json")):
+        try:
+            data = json.loads(f.read_text(encoding="utf-8"))
+            by_id.setdefault(data["meta"]["unit_id"], (f"units/{f.name}", data))
+        except Exception as e:
+            print(f"  ! {f.name} could not be read: {e}")
     units = []
     for mod in cur["modules"]:
         for u in mod["units"]:
-            if u.get("file"):
-                data = json.loads((CONTENT / u["file"]).read_text(encoding="utf-8"))
-                if data["meta"]["unit_id"] != u["id"]:
-                    sys.exit(f"curriculum id {u['id']} does not match unit_id in {u['file']}")
-                units.append((u["file"], data))
+            if u["id"] in by_id:
+                units.append(by_id[u["id"]])
+                u["status"] = u["status"] if u["status"] != "planned" else "draft"
+                u["file"] = by_id[u["id"]][0]
     return cur, units
 
 
@@ -37,14 +47,17 @@ def validate(units, assets):
         for k in ("id", "kind", "source", "license"):
             if not a.get(k):
                 errors.append(f"assets.json: {a.get('id', '?')} is missing '{k}'")
-    structures, facts, images, qids, lids = {}, set(), set(), set(), set()
+    structures, facts, images, qids, lids, own_drawn = {}, set(), set(), set(), set(), set()
     for f, d in units:
         for s in d["structures"]:
             if s["id"] in structures:
-                errors.append(f"{f}: duplicate structure id {s['id']}")
+                if s["name_en"] != structures[s["id"]]["name_en"]:
+                    print(f"  note: {f} redefines {s['id']} differently; the first definition is used")
+                continue
             structures[s["id"]] = s
         facts |= {x["id"] for x in d["facts"]}
         images |= {x["id"] for x in d.get("images", [])}
+        own_drawn |= {x["id"] for x in d.get("images", []) if x.get("kind") in ("schematic_svg", "animation") and x["id"] in FIGURE_CODE}
         for l in d["lessons"]:
             if l["id"] in lids:
                 errors.append(f"{f}: duplicate lesson id {l['id']}")
@@ -72,7 +85,7 @@ def validate(units, assets):
                 errors.append(f"{qid}: lesson not in this unit")
             if "image" in q and q["image"] not in images:
                 errors.append(f"{qid}: image '{q['image']}' not listed in any unit's images")
-            if "image" in q and q["image"] not in asset_ids:
+            if "image" in q and q["image"] not in asset_ids and q["image"] not in own_drawn:
                 errors.append(f"{qid}: image '{q['image']}' has no licence entry in content/assets.json")
             for k in ("prompt", "explanation", "context"):
                 if k in q:
@@ -202,16 +215,30 @@ def main():
     cur, units = load_units()
     assets = json.loads((CONTENT / "assets.json").read_text(encoding="utf-8"))
     errors, structures = validate(units, assets)
-    if errors:
-        print("Validation failed:")
-        for e in errors:
-            print(" -", e)
-        sys.exit(1)
     (ROOT / "review").mkdir(exist_ok=True)
+    if errors:
+        # find the units that cause errors and leave them out, so one bad unit never blocks the others
+        accepted = []
+        for f, d in units:
+            errs, _ = validate(accepted + [(f, d)], assets)
+            if errs:
+                print(f"Skipped {f}: {len(errs)} problems (see review/{Path(f).stem}_PROBLEMS.md)")
+                (ROOT / "review" / (Path(f).stem + "_PROBLEMS.md")).write_text(
+                    f"# Problems in {f}\n\nThis unit is not shown in the app until these are fixed.\n\n" + "\n".join(f"- {e}" for e in errs) + "\n", encoding="utf-8")
+            else:
+                accepted.append((f, d))
+                stale = ROOT / "review" / (Path(f).stem + "_PROBLEMS.md")
+                if stale.exists():
+                    stale.unlink()
+        if len(accepted) < 1:
+            sys.exit("No valid units.")
+        units = accepted
+        errors, structures = validate(units, assets)
     for f, d in units:
         (ROOT / "review" / (Path(f).stem + "_review.md")).write_text(review_doc(d, structures), encoding="utf-8")
     blob = json.dumps({"curriculum": cur, "assets": assets["assets"], "units": [d for _, d in units]}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    html = (ROOT / "app" / "template.html").read_text(encoding="utf-8").replace("__DATA__", blob, 1)
+    figures = "".join(f.read_text(encoding="utf-8") + "\n" for f in sorted((ROOT / "app" / "figures").glob("*.js")))
+    html = (ROOT / "app" / "template.html").read_text(encoding="utf-8").replace("__DATA__", blob, 1).replace("/*__FIGURES__*/", figures, 1)
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "index.html").write_text(html, encoding="utf-8")
     nq = sum(len(d["questions"]) for _, d in units)

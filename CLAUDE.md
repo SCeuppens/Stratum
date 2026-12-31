@@ -11,6 +11,18 @@ Stratum is a free, Duolingo-style anatomy app for surgical residents: Latin and 
 
 The GitHub Action in `.github/workflows/build.yml` runs the fetch and the build on every push and commits the result, so the published app on GitHub Pages stays current.
 
+## Working in parallel chats
+
+The owner may run many chats at the same time, each building different units from the same zip. Each chat then must **only add new files** and never edit shared ones, or uploads would overwrite each other:
+
+- Build only the unit(s) named in the message.
+- Create `content/units/<unit_id>.json` (the build finds it by `meta.unit_id`; do not edit `content/curriculum.json`).
+- Put the unit's drawings in `app/figures/<unit_id>.js` (see `app/figures/README.md`); do not edit `app/template.html`. List each drawing in the unit's `images` with `"kind": "schematic_svg"`; no entry in `content/assets.json` is needed for own drawings.
+- Put 3 or 4 search terms for Gray's plates in `meta.atlas_queries`; the build fetches them for the atlas. Do not edit `content/assets.json`.
+- Prefix every id with the unit id: lessons `<unit_id>_l1`, questions `<unit_id>_q01`, facts `f_<unit_id>_...`. Reuse existing structure ids where they exist; other chats may define the same new structure, which is fine (the first definition is used).
+- Run `python3 tools/build.py` until it reports OK without skipping your unit (a skipped unit gets a `review/<file>_PROBLEMS.md`).
+- Return a zip containing only the new files, in their folders (`content/units/...` and `app/figures/...`), and a few sentences on what reviewers should check.
+
 ## Working in a chat instead of Claude Code
 
 The owner may work in a normal Claude chat, uploading a zip of the repository (GitHub: Code → Download ZIP). Then: unzip it, read this file, build as many units as the session allows (one complete unit is better than two half ones), run `python3 tools/build.py` until it passes, and return **one zip of the whole repository** (without `.git` and `.github`). The owner uploads its contents to GitHub the usual way, which replaces the changed files; the GitHub Action does the rest. Tell the owner plainly which units were added and what still needs review.

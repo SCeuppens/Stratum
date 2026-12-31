@@ -44,7 +44,7 @@ It needs only Python 3, no extra packages. If anything is inconsistent (a questi
 
 ## Working with Claude
 
-Without Claude Code, continue in a normal Claude chat: see **NEW_CHAT.md** for the message to paste and how to upload the result.
+To let units be built automatically every night, see **AUTOMATIC.md**. Without that, continue in a normal Claude chat: see **NEW_CHAT.md** for the message to paste and how to upload the result.
 
 
 You never need to upload files by hand after the first setup. Two ways to work:
