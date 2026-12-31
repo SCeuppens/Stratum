@@ -44,6 +44,9 @@ It needs only Python 3, no extra packages. If anything is inconsistent (a questi
 
 ## Working with Claude
 
+Without Claude Code, continue in a normal Claude chat: see **NEW_CHAT.md** for the message to paste and how to upload the result.
+
+
 You never need to upload files by hand after the first setup. Two ways to work:
 
 - **In the browser or the Claude app, with nothing to install:** go to claude.ai/code, connect GitHub and choose this repository. Ask "build the next unit". Claude works on its own copy, pushes its changes and opens a pull request; you (or a reviewer) look it over on GitHub and press Merge. The GitHub Action then publishes it.

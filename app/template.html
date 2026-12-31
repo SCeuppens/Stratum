@@ -190,6 +190,10 @@ body.lang-la .flbl.nm{font-family:var(--serif);font-style:italic;font-size:13px}
 .fig.photo img{display:block;width:100%;height:auto;border-radius:4px;background:#fff}
 .imgmissing{border:2px dashed var(--plate-line);border-radius:6px;padding:28px 14px;text-align:center;color:#6B675E;font-size:.9rem}
 
+.atlas-unit{font-size:1.15rem;margin:26px 0 10px}
+.atlas-unit .la{font-family:var(--serif)}
+.atlas-unit .en{font-size:.88rem;color:var(--muted);font-weight:500}
+
 /* home modules */
 .module{margin:4px 0 26px}
 .module h2{font-size:1.25rem;margin-bottom:10px}
@@ -669,6 +673,78 @@ function figGroin() {
   return s + `</svg>`;
 }
 
+function figSagittal() {
+  const T = '#2A9D8F';
+  const go = 'M126 170 C92 232 96 304 128 306 C150 307 158 270 154 222 C150 205 140 185 140 172 Z';
+  const sac = 'M180 134 Q215 124 250 140 L250 180 Q215 190 180 168 Z';
+  const mes = '262,248 262,292 206,306 196,244', pVU = 'M86 310 Q96 334 106 310', pRU = 'M158 316 Q186 356 214 318';
+  let s = `<svg viewBox="0 0 520 380" class="figsvg" role="img" aria-label="Midsagittal section of the peritoneum">`;
+  s += `<rect x="0" y="0" width="310" height="380" rx="12" fill="#F7EFEA"/>`;
+  s += `<rect x="8" y="30" width="14" height="300" rx="5" fill="#E0A59A"/>`;
+  for (let y = 90; y < 290; y += 30) s += `<rect x="266" y="${y}" width="26" height="26" rx="4" fill="#EFE6D3" stroke="#B8A88A"/>`;
+  s += `<path d="M22 40 Q150 -8 292 62" stroke="#C4554D" stroke-width="5" fill="none"/>`;
+  s += `<path d="M24 46 Q150 14 252 72 L232 110 Q160 124 104 140 Q52 142 24 122 Z" fill="#9B4A3C" opacity=".85"/>`;
+  s += `<path d="${sac}" fill="rgba(42,157,143,.16)" stroke="${T}" stroke-dasharray="4 3"/>`;
+  s += `<ellipse cx="230" cy="168" rx="26" ry="11" fill="#F1C27D"/>`;
+  s += `<ellipse cx="140" cy="150" rx="40" ry="22" fill="#E8A28F"/>`;
+  s += `<path d="M120 126 L134 130" stroke="${T}" stroke-width="4"/>`;
+  s += `<polygon points="${mes}" fill="rgba(42,157,143,.16)" stroke="${T}"/>`;
+  for (const [x, y] of [[204, 252], [226, 270], [196, 286], [220, 298]]) s += `<circle cx="${x}" cy="${y}" r="12" fill="#F0B8A0" stroke="#C98A7A"/>`;
+  s += `<path d="${go}" fill="rgba(242,213,122,.75)" stroke="${T}" stroke-width="2"/>`;
+  s += `<path d="M252 186 Q200 194 162 206" stroke="${T}" stroke-width="3" fill="none"/><circle cx="150" cy="210" r="14" fill="#D9A066" stroke="#B07A3C"/>`;
+  s += `<path d="M24 126 L24 312" stroke="${T}" stroke-width="2.5"/>`;
+  s += `<ellipse cx="58" cy="328" rx="28" ry="18" fill="#E4BBAE"/><ellipse cx="130" cy="316" rx="26" ry="14" fill="#D98880" transform="rotate(-20 130 316)"/><ellipse cx="236" cy="330" rx="18" ry="28" fill="#C98A6A"/>`;
+  s += `<path d="${pVU}" stroke="${T}" stroke-width="2.5" fill="none"/><path d="${pRU}" stroke="${T}" stroke-width="2.5" fill="none"/>`;
+  s += `<text class="flbl" x="8" y="18" font-size="10" fill="#8A8577">anterior</text><text class="flbl" x="252" y="18" font-size="10" fill="#8A8577">posterior</text>`;
+  s += `<rect class="hs" data-target="cavitas_peritonealis" x="26" y="150" width="66" height="150"/>`;
+  s += `<path class="hs" data-target="hepar" d="M24 46 Q150 14 252 72 L232 110 Q160 124 104 140 Q52 142 24 122 Z"/>`;
+  s += `<path class="hs" data-target="bursa_omentalis" d="${sac}"/><polygon class="hs" data-target="mesenterium" points="${mes}"/>`;
+  s += `<path class="hs" data-target="omentum_majus" d="${go}"/><ellipse class="hs" data-target="gaster" cx="140" cy="150" rx="40" ry="22"/>`;
+  s += `<ellipse class="hs" data-target="pancreas" cx="230" cy="168" rx="26" ry="11"/><circle class="hs" data-target="colon_transversum" cx="150" cy="210" r="14"/>`;
+  s += `<path class="hs line" data-target="mesocolon_transversum" d="M252 186 Q200 194 162 206" stroke-width="12"/><path class="hs line" data-target="omentum_minus" d="M118 124 L136 131" stroke-width="16"/>`;
+  s += `<ellipse class="hs" data-target="uterus" cx="130" cy="316" rx="26" ry="14" transform="rotate(-20 130 316)"/><ellipse class="hs" data-target="rectum" cx="236" cy="330" rx="18" ry="28"/><ellipse class="hs" data-target="vesica_urinaria" cx="58" cy="328" rx="28" ry="18"/>`;
+  s += `<ellipse class="hs" data-target="excavatio_vesicouterina" cx="96" cy="318" rx="12" ry="12"/><path class="hs" data-target="excavatio_rectouterina" d="${pRU} Z"/>`;
+  const items = [['hepar', [200, 70]], ['omentum_minus', [128, 128]], ['gaster', [176, 150]], ['bursa_omentalis', [248, 150]], ['pancreas', [254, 168]],
+    ['mesocolon_transversum', [200, 196]], ['colon_transversum', [162, 212]], ['omentum_majus', [140, 280]], ['mesenterium', [250, 270]], ['cavitas_peritonealis', [60, 230]],
+    ['excavatio_vesicouterina', [100, 318]], ['uterus', [150, 312]], ['excavatio_rectouterina', [196, 336]], ['rectum', [252, 340]], ['vesica_urinaria', [80, 336]]];
+  items.sort((a, b) => a[1][1] - b[1][1]);
+  let prev = 10;
+  for (const [id, [x, y]] of items) { const ly = Math.max(y - 90, prev + 22); prev = ly; s += lbl(id, x, y, ly, 330); }
+  return s + `</svg>`;
+}
+
+function figSpaces() {
+  const T = '#2A9D8F';
+  const rInf = '66,132 174,140 74,248', lInf = '186,142 248,122 248,282 112,300';
+  let s = `<svg viewBox="0 0 520 370" class="figsvg" role="img" aria-label="Posterior abdominal wall with the intestines removed">`;
+  s += `<rect x="0" y="0" width="310" height="370" rx="12" fill="#F3E3DB"/>`;
+  s += `<path d="M20 20 Q150 0 250 30 L240 70 Q150 86 20 82 Z" fill="rgba(155,74,60,.22)" stroke="#9B4A3C" stroke-dasharray="4 3"/>`;
+  s += `<ellipse cx="66" cy="98" rx="28" ry="14" fill="rgba(42,157,143,.25)" stroke="${T}"/>`;
+  s += `<rect x="18" y="96" width="20" height="200" rx="6" fill="rgba(42,157,143,.16)"/><rect x="274" y="112" width="20" height="184" rx="6" fill="rgba(42,157,143,.16)"/>`;
+  s += `<polygon points="${rInf}" fill="rgba(242,213,122,.28)"/><polygon points="${lInf}" fill="rgba(242,213,122,.28)"/>`;
+  s += `<rect x="40" y="124" width="22" height="150" rx="9" fill="#D9A066"/><rect x="250" y="112" width="22" height="160" rx="9" fill="#D9A066"/>`;
+  s += `<path d="M40 126 L272 114" stroke="${T}" stroke-width="5"/>`;
+  s += `<path d="M180 142 L72 256" stroke="${T}" stroke-width="5"/><circle cx="182" cy="140" r="6" fill="#F0B8A0" stroke="#C98A7A"/>`;
+  s += `<path d="M196 302 L222 270 L240 306" stroke="${T}" stroke-width="4" fill="none"/>`;
+  s += `<path d="M268 112 L298 96" stroke="#8A6A60" stroke-width="6" stroke-linecap="round"/>`;
+  s += `<rect x="60" y="306" width="190" height="52" rx="10" fill="rgba(42,157,143,.12)" stroke="${T}" stroke-dasharray="4 3"/><text class="flbl" x="155" y="337" text-anchor="middle" font-size="11">pelvis</text>`;
+  s += `<path d="M28 284 L28 112" stroke="#1F6F66" stroke-width="2" fill="none"/><path d="M22 120 L28 106 L34 120 Z" fill="#1F6F66"/>`;
+  s += `<path d="M284 140 L284 284" stroke="#1F6F66" stroke-width="2" fill="none"/><path d="M278 276 L284 290 L290 276 Z" fill="#1F6F66"/>`;
+  s += `<text class="flbl" x="8" y="16" font-size="10" fill="#8A8577">patient's right</text><text class="flbl" x="232" y="16" font-size="10" fill="#8A8577">patient's left</text>`;
+  s += `<polygon class="hs" data-target="spatium_infracolicum" points="${rInf}"/><polygon class="hs" data-target="spatium_infracolicum" points="${lInf}"/>`;
+  s += `<rect class="hs" data-target="sulcus_paracolicus" x="16" y="96" width="24" height="200"/><rect class="hs" data-target="sulcus_paracolicus" x="272" y="118" width="24" height="178"/>`;
+  s += `<rect class="hs" data-target="colon_ascendens" x="40" y="124" width="22" height="150" rx="9"/><rect class="hs" data-target="colon_descendens" x="250" y="112" width="22" height="160" rx="9"/>`;
+  s += `<path class="hs line" data-target="mesocolon_transversum" d="M62 125 L250 115" stroke-width="12"/><path class="hs line" data-target="radix_mesenterii" d="M176 146 L76 252" stroke-width="13"/>`;
+  s += `<path class="hs line" data-target="mesocolon_sigmoideum" d="M196 302 L222 270 L240 306" stroke-width="12"/><path class="hs line" data-target="lig_phrenicocolicum" d="M268 112 L298 96" stroke-width="14"/>`;
+  s += `<ellipse class="hs" data-target="recessus_hepatorenalis" cx="66" cy="98" rx="30" ry="16"/><circle class="hs" data-target="flexura_duodenojejunalis" cx="182" cy="140" r="10"/>`;
+  const items = [['recessus_hepatorenalis', [92, 98]], ['lig_phrenicocolicum', [292, 100]], ['mesocolon_transversum', [230, 117]], ['flexura_duodenojejunalis', [188, 140]],
+    ['colon_descendens', [270, 180]], ['sulcus_paracolicus', [292, 200]], ['spatium_infracolicum', [220, 220]], ['radix_mesenterii', [128, 200]], ['colon_ascendens', [60, 230]], ['mesocolon_sigmoideum', [236, 296]]];
+  items.sort((a, b) => a[1][1] - b[1][1]);
+  let prev = 12;
+  for (const [id, [x, y]] of items) { const ly = Math.max(y - 60, prev + 24); prev = ly; s += lbl(id, x, y, ly, 330); }
+  return s + `</svg>`;
+}
+
 const FIGS = {
   img_aw_surface: [figSurface, 'Anterior abdominal wall, bony and surface landmarks'],
   img_aw_layers: [figLayers, 'Section through the lateral abdominal wall'],
@@ -676,8 +752,11 @@ const FIGS = {
   img_aw_section_below: [() => figSection(true), 'Transverse section below the arcuate line'],
   img_aw_inner: [figInner, 'Lower anterior wall seen from inside, as in laparoscopy'],
   img_neurulation: [figNeuro, 'Transverse section through the embryo during neurulation'],
-  img_ing_groin: [figGroin, 'Right groin seen laparoscopically, peritoneum removed']
+  img_ing_groin: [figGroin, 'Right groin seen laparoscopically, peritoneum removed'],
+  img_per_sagittal: [figSagittal, 'Midsagittal section of a female abdomen and pelvis'],
+  img_per_spaces: [figSpaces, 'Posterior abdominal wall with the intestines removed, seen from the front']
 };
+const FIGUNIT = { img_aw_surface: 'aw', img_aw_layers: 'aw', img_aw_section_above: 'aw', img_aw_section_below: 'aw', img_aw_inner: 'aw', img_ing_groin: 'ing', img_neurulation: 'em', img_per_sagittal: 'per', img_per_spaces: 'per' };
 const ASSET = Object.fromEntries((DATA.assets || []).map(a => [a.id, a]));
 function imgMissing(el) {
   const d = document.createElement('div'); d.className = 'imgmissing';
@@ -689,7 +768,8 @@ function figHTML(id, cls = '', fid = '', stage = null) {
   if (!f) {
     const a = ASSET[id]; if (!a || a.kind === 'schematic_svg') return '';
     const credit = [a.author, a.license && a.license.split(' (')[0]].filter(Boolean).join('. ');
-    return `<div class="fig photo" id="${fid}"><img src="${esc(a.file)}" alt="${esc(a.caption || '')}" loading="lazy" onerror="imgMissing(this)"><div class="figcap">${esc(a.caption || '')}. ${esc(credit)}.</div></div>`;
+    const cap = (a.caption || a.commons_description || '').replace(/\.$/, '');
+    return `<div class="fig photo" id="${fid}"><img src="${esc(a.file)}" alt="${esc(cap)}" loading="lazy" onerror="imgMissing(this)"><div class="figcap">${esc(cap)}. ${esc(credit)}.</div></div>`;
   }
   const cap = stage ? `${f[1]}, stage ${stage} of 4` : f[1];
   return `<div class="fig ${cls}" id="${fid}">${f[0](stage || undefined)}<div class="figcap">${esc(cap)}. Schematic, not to scale.</div></div>`;
@@ -795,8 +875,16 @@ function go(v) { view = v; document.body.classList.remove('in-lesson'); hideChec
 
 /* ---------- atlas ---------- */
 const EMB = [['germ_layer', 'Germ layer'], ['origin', 'Develops from'], ['becomes', 'Becomes'], ['anomalies', 'When it goes wrong']];
-const ATLAS = [['img_aw_surface'], ['img_aw_layers'], ['img_aw_section_above'], ['img_aw_section_below'], ['img_aw_inner'], ['img_ing_groin'], ['img_neurulation', 2], ['img_neurulation', 4],
-  ...(DATA.assets || []).filter(a => a.kind === 'illustration').map(a => [a.id])];
+function atlasEntries() {
+  const order = DATA.curriculum.modules.flatMap(m => m.units.map(u => u.id)).filter(id => UNIT[id]);
+  return order.map(uid => {
+    const figs = [];
+    for (const id of Object.keys(FIGS)) if (FIGUNIT[id] === uid) id === 'img_neurulation' ? [1, 2, 3, 4].forEach(st => figs.push([id, st])) : figs.push([id]);
+    for (const a of DATA.assets || []) if (a.kind === 'illustration' && a.unit === uid) figs.push([a.id]);
+    return [uid, figs];
+  });
+}
+const ATLAS = atlasEntries().flatMap(([, f]) => f);
 const ATTR = [['definition', 'About'], ['origin', 'Origin'], ['insertion', 'Insertion'], ['innervation', 'Innervation'], ['action', 'Action'], ['fibre_direction', 'Fibres'],
   ['blood_supply', 'Blood supply'], ['roots', 'Roots'], ['from', 'Arises from'], ['course', 'Course'], ['territory', 'Supplies'], ['contents', 'Contains']];
 function infoHTML(id) {
@@ -809,10 +897,13 @@ function infoHTML(id) {
 function renderAtlas() {
   let h = `<div class="top"><div class="brand">Stratum</div><div class="stats"><button class="iconbtn" aria-label="Settings" onclick="openSettings()">${IC.gear}</button></div></div>
     <section class="atlas"><h1>Atlas</h1><p class="sub">Tap any structure to see its name, attachments and supply.</p>`;
-  for (const [fig, st] of ATLAS) {
-    const id = fig + (st ? '_' + st : '');
-    h += figHTML(fig, 'labels-on pick', 'atlas-' + id, st);
-    h += `<div id="info-${id}">${atlasSel[id] ? infoHTML(atlasSel[id]) : ''}</div>`;
+  for (const [uid, figs] of atlasEntries()) {
+    h += `<h2 class="atlas-unit"><span class="la">${esc(UNIT[uid].meta.title_la)}</span> <span class="en">${esc(UNIT[uid].meta.title_en)}</span></h2>`;
+    for (const [fig, st] of figs) {
+      const id = fig + (st ? '_' + st : '');
+      h += figHTML(fig, 'labels-on pick', 'atlas-' + id, st);
+      h += `<div id="info-${id}">${atlasSel[id] ? infoHTML(atlasSel[id]) : ''}</div>`;
+    }
   }
   $('#app').innerHTML = h + `</section>`;
   applyLabels();

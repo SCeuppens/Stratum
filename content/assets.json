@@ -1,5 +1,5 @@
 {
-  "note": "Every image, illustration or 3D model used in Stratum needs an entry here before it can be used. The build fails if a question uses an image without one. Keep the original licence of each asset; do not assume the project licence applies.",
+  "note": "Every image, illustration or 3D model used in Stratum needs an entry here before it can be used. The build fails if a question uses an image without one. Keep the original licence of each asset; do not assume the project licence applies. Entries with atlas_only are found automatically by tools/fetch_images.py from the atlas_searches list (Gray's Anatomy plates, public domain); their captions come from Wikimedia. Reviewers can delete any that are unhelpful.",
   "fields": {
     "id": "Image id used in the unit files",
     "kind": "schematic_svg | illustration | photo | radiology | 3d_model | animation",
@@ -19,7 +19,8 @@
       "source": "Stratum (own work)",
       "author": "Stratum project",
       "license": "Project licence (to be decided)",
-      "modifications": "Original drawing"
+      "modifications": "Original drawing",
+      "unit": "aw"
     },
     {
       "id": "img_aw_layers",
@@ -28,7 +29,8 @@
       "source": "Stratum (own work)",
       "author": "Stratum project",
       "license": "Project licence (to be decided)",
-      "modifications": "Original drawing"
+      "modifications": "Original drawing",
+      "unit": "aw"
     },
     {
       "id": "img_aw_section_above",
@@ -37,7 +39,8 @@
       "source": "Stratum (own work)",
       "author": "Stratum project",
       "license": "Project licence (to be decided)",
-      "modifications": "Original drawing"
+      "modifications": "Original drawing",
+      "unit": "aw"
     },
     {
       "id": "img_aw_section_below",
@@ -46,7 +49,8 @@
       "source": "Stratum (own work)",
       "author": "Stratum project",
       "license": "Project licence (to be decided)",
-      "modifications": "Original drawing"
+      "modifications": "Original drawing",
+      "unit": "aw"
     },
     {
       "id": "img_aw_inner",
@@ -55,7 +59,8 @@
       "source": "Stratum (own work)",
       "author": "Stratum project",
       "license": "Project licence (to be decided)",
-      "modifications": "Original drawing"
+      "modifications": "Original drawing",
+      "unit": "aw"
     },
     {
       "id": "img_neurulation",
@@ -64,7 +69,8 @@
       "source": "Stratum (own work)",
       "author": "Stratum project",
       "license": "Project licence (to be decided)",
-      "modifications": "Original drawing, four stages"
+      "modifications": "Original drawing, four stages",
+      "unit": "em"
     },
     {
       "id": "img_ing_groin",
@@ -73,7 +79,8 @@
       "source": "Stratum (own work)",
       "author": "Stratum project",
       "license": "Project licence (to be decided)",
-      "modifications": "Original drawing"
+      "modifications": "Original drawing",
+      "unit": "ing"
     },
     {
       "id": "img_gray392",
@@ -83,11 +90,11 @@
       "caption": "The external oblique (Gray's Anatomy, 1918)",
       "source": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Gray392.png",
-      "author": "Henry Vandyke Carter",
-      "license": "Public domain",
+      "author": "Henry Vandyke Carter / Henry Gray",
+      "license": "Public domain (confirmed automatically by tools/fetch_images.py)",
       "modifications": "None",
-      "status": "downloaded",
-      "commons_description": "External oblique muscle, left"
+      "status": "pending download",
+      "unit": "aw"
     },
     {
       "id": "img_gray399",
@@ -97,11 +104,11 @@
       "caption": "Sheath of the rectus above the arcuate line (Gray's Anatomy, 1918)",
       "source": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Gray399.png",
-      "author": "Henry Vandyke Carter",
-      "license": "Public domain",
+      "author": "Henry Vandyke Carter / Henry Gray",
+      "license": "Public domain (confirmed automatically by tools/fetch_images.py)",
       "modifications": "None",
-      "status": "downloaded",
-      "commons_description": ""
+      "status": "pending download",
+      "unit": "aw"
     },
     {
       "id": "img_gray400",
@@ -111,11 +118,74 @@
       "caption": "Sheath of the rectus below the arcuate line (Gray's Anatomy, 1918)",
       "source": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Gray400.png",
-      "author": "Henry Vandyke Carter",
-      "license": "Public domain",
+      "author": "Henry Vandyke Carter / Henry Gray",
+      "license": "Public domain (confirmed automatically by tools/fetch_images.py)",
       "modifications": "None",
-      "status": "downloaded",
-      "commons_description": ""
+      "status": "pending download",
+      "unit": "aw"
+    },
+    {
+      "id": "img_per_sagittal",
+      "kind": "schematic_svg",
+      "unit": "per",
+      "file": "inline",
+      "source": "Stratum (own work)",
+      "author": "Stratum project",
+      "license": "Project licence (to be decided)",
+      "modifications": "Original drawing"
+    },
+    {
+      "id": "img_per_spaces",
+      "kind": "schematic_svg",
+      "unit": "per",
+      "file": "inline",
+      "source": "Stratum (own work)",
+      "author": "Stratum project",
+      "license": "Project licence (to be decided)",
+      "modifications": "Original drawing"
+    }
+  ],
+  "atlas_searches": [
+    {
+      "unit": "aw",
+      "folder": "abdominal_wall",
+      "queries": [
+        "abdominal muscles",
+        "rectus sheath",
+        "abdominal wall"
+      ],
+      "max": 5
+    },
+    {
+      "unit": "ing",
+      "folder": "inguinal_region",
+      "queries": [
+        "inguinal canal",
+        "spermatic cord",
+        "femoral ring"
+      ],
+      "max": 5
+    },
+    {
+      "unit": "em",
+      "folder": "embryology",
+      "queries": [
+        "neural groove",
+        "neural tube",
+        "embryo transverse section"
+      ],
+      "max": 5
+    },
+    {
+      "unit": "per",
+      "folder": "peritoneum",
+      "queries": [
+        "peritoneum",
+        "omentum",
+        "mesentery",
+        "omental bursa"
+      ],
+      "max": 6
     }
   ]
 }

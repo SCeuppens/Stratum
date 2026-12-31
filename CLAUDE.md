@@ -11,6 +11,10 @@ Stratum is a free, Duolingo-style anatomy app for surgical residents: Latin and 
 
 The GitHub Action in `.github/workflows/build.yml` runs the fetch and the build on every push and commits the result, so the published app on GitHub Pages stays current.
 
+## Working in a chat instead of Claude Code
+
+The owner may work in a normal Claude chat, uploading a zip of the repository (GitHub: Code → Download ZIP). Then: unzip it, read this file, build as many units as the session allows (one complete unit is better than two half ones), run `python3 tools/build.py` until it passes, and return **one zip of the whole repository** (without `.git` and `.github`). The owner uploads its contents to GitHub the usual way, which replaces the changed files; the GitHub Action does the rest. Tell the owner plainly which units were added and what still needs review.
+
 ## Git workflow
 
 - Always start by running `git pull` (the GitHub Action commits built files and downloaded images back to `main`).
@@ -46,6 +50,9 @@ When asked to continue, or to build the next unit:
 - Schematic, not to scale; label it as such in the caption.
 
 ## Images and licences
+
+- **Labelled plates (Gray's and similar) are for learning, not for testing.** Their printed labels give the answer away. Use them in `explore` steps and in the atlas, never as the image of a question whose answer is written on the plate. Quiz on the unlabelled schematics instead.
+- The atlas fills itself: `atlas_searches` in `content/assets.json` lists search terms per unit, and `tools/fetch_images.py` adds matching public-domain Gray's plates, with captions taken from Wikimedia. Add search terms for every new unit.
 
 - Allowed without asking: public domain, CC0, CC BY, CC BY-SA. Every asset needs an entry in `content/assets.json`; the build fails otherwise.
 - Never use NC or ND material (Radiopaedia, the Amsterdam 3D embryo atlas, PEIR) unless written permission is recorded in the asset entry.

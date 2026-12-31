@@ -86,6 +86,46 @@ def fetch(force=False):
     print(f"Done: {changed} downloaded.")
 
 
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
+
+
+def atlas_searches():
+    """Add public-domain Gray's plates to the atlas, found by the searches in assets.json."""
+    data = json.loads(ASSETS.read_text(encoding="utf-8"))
+    have = {a.get("commons") for a in data["assets"]}
+    added = 0
+    for spec in data.get("atlas_searches", []):
+        count = sum(1 for a in data["assets"] if a.get("atlas_only") and a.get("unit") == spec["unit"])
+        for q in spec["queries"]:
+            if count >= spec["max"]:
+                break
+            hits = []
+            for query in (f'incategory:"Gray\'s Anatomy plates" {q}', f'Gray\'s Anatomy {q}'):
+                try:
+                    hits = api(action="query", list="search", srnamespace="6", srsearch=query, srlimit="8")["query"]["search"]
+                except Exception as e:
+                    print(f"  ! search failed for '{query}': {e}")
+                if hits:
+                    break
+            for hit in hits:
+                title = hit["title"]
+                if count >= spec["max"] or title in have or not title.lower().endswith((".png", ".jpg", ".jpeg", ".gif", ".svg")):
+                    continue
+                meta = info(title)
+                if not meta or not meta["license"].lower().startswith(OPEN_LICENCES):
+                    continue
+                fn = title.split(":", 1)[1].replace(" ", "_")
+                data["assets"].append({"id": "img_auto_" + slug(fn.rsplit(".", 1)[0]), "kind": "illustration", "unit": spec["unit"],
+                                       "atlas_only": True, "file": f"assets/{spec['folder']}/{fn}", "commons": title,
+                                       "caption": meta["description"][:160] or fn, "source": "Wikimedia Commons",
+                                       "license": meta["license"], "status": "pending download"})
+                have.add(title); count += 1; added += 1
+                time.sleep(0.3)
+    ASSETS.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Atlas searches: {added} new plates found.")
+
+
 def suggest(query):
     d = api(action="query", list="search", srnamespace="6", srsearch=query, srlimit="25")
     for hit in d["query"]["search"]:
@@ -111,4 +151,6 @@ if __name__ == "__main__":
     elif args[:1] == ["--add"] and len(args) == 5:
         add(*args[1:])
     else:
+        if "--no-search" not in args:
+            atlas_searches()
         fetch(force="--force" in args)

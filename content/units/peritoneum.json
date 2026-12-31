@@ -1,0 +1,1746 @@
+{
+  "meta": {
+    "unit_id": "per",
+    "title_la": "Peritoneum",
+    "title_en": "Peritoneum and the peritoneal cavity",
+    "module": "abdomen",
+    "version": "0.1.0-draft",
+    "status": "draft - not yet clinically reviewed",
+    "banner_colors": [
+      "#2A9D8F",
+      "#F2D57A",
+      "#E8A28F",
+      "#D9A066",
+      "#F0B8A0",
+      "#2A9D8F"
+    ],
+    "suggested_references": [
+      "Moore KL, Dalley AF, Agur AMR. Clinically Oriented Anatomy.",
+      "Standring S (ed). Gray's Anatomy.",
+      "Sadler TW. Langman's Medical Embryology."
+    ]
+  },
+  "structures": [
+    {
+      "id": "peritoneum_viscerale",
+      "type": "layer",
+      "name_la": "Peritoneum viscerale",
+      "name_en": "Visceral peritoneum",
+      "synonyms": [],
+      "definition": "Serous membrane covering the organs. Supplied by visceral afferents running with autonomic nerves, so pain from it is dull and poorly localised.",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Splanchnic layer of lateral plate mesoderm"
+      }
+    },
+    {
+      "id": "cavitas_peritonealis",
+      "type": "space",
+      "name_la": "Cavitas peritonealis",
+      "name_en": "Peritoneal cavity",
+      "synonyms": [
+        "Greater sac"
+      ],
+      "definition": "Potential space between parietal and visceral peritoneum containing a thin film of serous fluid. Closed in men; in women it opens to the exterior through the uterine tubes. Divided into the greater sac and the lesser sac (omental bursa)."
+    },
+    {
+      "id": "bursa_omentalis",
+      "type": "space",
+      "name_la": "Bursa omentalis",
+      "name_en": "Omental bursa",
+      "synonyms": [
+        "Lesser sac"
+      ],
+      "definition": "Part of the peritoneal cavity behind the stomach and lesser omentum. Anterior: lesser omentum, back of the stomach, anterior layers of the greater omentum. Posterior: pancreas, left kidney and adrenal, transverse mesocolon. Left: spleen with the gastrosplenic and splenorenal ligaments. Right: opens through the omental foramen.",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Formed when the stomach rotates and the dorsal mesogastrium bulges to the left"
+      }
+    },
+    {
+      "id": "foramen_omentale",
+      "type": "opening",
+      "name_la": "Foramen omentale",
+      "name_en": "Omental foramen",
+      "synonyms": [
+        "Epiploic foramen",
+        "Foramen of Winslow"
+      ],
+      "definition": "The only opening between greater and lesser sac. Anterior: free edge of the lesser omentum (hepatoduodenal ligament). Posterior: inferior vena cava and right crus. Superior: caudate lobe of the liver. Inferior: first part of the duodenum."
+    },
+    {
+      "id": "omentum_minus",
+      "type": "fold",
+      "name_la": "Omentum minus",
+      "name_en": "Lesser omentum",
+      "synonyms": [],
+      "definition": "Double layer of peritoneum from the lesser curvature of the stomach and the first part of the duodenum to the liver; consists of the hepatogastric and hepatoduodenal ligaments.",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Ventral mesogastrium"
+      }
+    },
+    {
+      "id": "lig_hepatoduodenale",
+      "type": "ligament",
+      "name_la": "Ligamentum hepatoduodenale",
+      "name_en": "Hepatoduodenal ligament",
+      "synonyms": [],
+      "definition": "Thick free right edge of the lesser omentum, containing the portal triad: the bile duct (anterior, on the right), the hepatic artery proper (anterior, on the left) and the portal vein (posterior)."
+    },
+    {
+      "id": "lig_hepatogastricum",
+      "type": "ligament",
+      "name_la": "Ligamentum hepatogastricum",
+      "name_en": "Hepatogastric ligament",
+      "synonyms": [],
+      "definition": "Thin part of the lesser omentum between liver and lesser curvature. Contains the left and right gastric vessels near the curvature, and sometimes an accessory or replaced left hepatic artery from the left gastric artery."
+    },
+    {
+      "id": "omentum_majus",
+      "type": "fold",
+      "name_la": "Omentum majus",
+      "name_en": "Greater omentum",
+      "synonyms": [],
+      "definition": "Four-layered fatty apron hanging from the greater curvature of the stomach, folding back up to the transverse colon. Contains the gastro-omental arcade. Moves to wall off inflammation.",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Dorsal mesogastrium"
+      }
+    },
+    {
+      "id": "lig_gastrocolicum",
+      "type": "ligament",
+      "name_la": "Ligamentum gastrocolicum",
+      "name_en": "Gastrocolic ligament",
+      "synonyms": [],
+      "definition": "Part of the greater omentum between the stomach and the transverse colon; the usual route into the lesser sac."
+    },
+    {
+      "id": "lig_gastrosplenicum",
+      "type": "ligament",
+      "name_la": "Ligamentum gastrosplenicum",
+      "name_en": "Gastrosplenic ligament",
+      "synonyms": [],
+      "definition": "Between greater curvature and spleen; contains the short gastric and left gastro-omental vessels.",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Dorsal mesogastrium"
+      }
+    },
+    {
+      "id": "lig_splenorenale",
+      "type": "ligament",
+      "name_la": "Ligamentum splenorenale",
+      "name_en": "Splenorenal ligament",
+      "synonyms": [
+        "Lienorenal ligament"
+      ],
+      "definition": "Between spleen and left kidney; contains the splenic vessels and the tail of the pancreas.",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Dorsal mesogastrium"
+      }
+    },
+    {
+      "id": "lig_falciforme",
+      "type": "ligament",
+      "name_la": "Ligamentum falciforme hepatis",
+      "name_en": "Falciform ligament",
+      "synonyms": [],
+      "definition": "Sickle-shaped fold attaching the liver to the anterior abdominal wall and diaphragm. Its free edge carries the ligamentum teres hepatis (obliterated umbilical vein) and the paraumbilical veins.",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Ventral mesogastrium"
+      }
+    },
+    {
+      "id": "area_nuda",
+      "type": "surface_landmark",
+      "name_la": "Area nuda hepatis",
+      "name_en": "Bare area of the liver",
+      "synonyms": [],
+      "definition": "Area on the posterior diaphragmatic surface of the liver without peritoneum, bounded by the layers of the coronary ligament, in direct contact with the diaphragm."
+    },
+    {
+      "id": "mesenterium",
+      "type": "fold",
+      "name_la": "Mesenterium",
+      "name_en": "Mesentery of the small intestine",
+      "synonyms": [],
+      "definition": "Fan-shaped fold suspending jejunum and ileum. Its root, about 15 cm long, runs from the duodenojejunal flexure (left of L2) obliquely down to the right sacroiliac joint, crossing the third part of the duodenum, aorta, inferior vena cava, right ureter and right psoas. Carries the superior mesenteric vessels and their branches.",
+      "embryology": {
+        "germ_layer": "Mesoderm",
+        "origin": "Dorsal mesentery of the midgut"
+      }
+    },
+    {
+      "id": "mesocolon_transversum",
+      "type": "fold",
+      "name_la": "Mesocolon transversum",
+      "name_en": "Transverse mesocolon",
+      "synonyms": [],
+      "definition": "Suspends the transverse colon from the posterior wall, along the pancreas; carries the middle colic vessels. Divides the cavity into supracolic and infracolic compartments."
+    },
+    {
+      "id": "mesocolon_sigmoideum",
+      "type": "fold",
+      "name_la": "Mesocolon sigmoideum",
+      "name_en": "Sigmoid mesocolon",
+      "synonyms": [],
+      "definition": "Inverted-V root over the left common iliac vessels; the left ureter lies behind its apex, in the intersigmoid recess."
+    },
+    {
+      "id": "recessus_hepatorenalis",
+      "type": "space",
+      "name_la": "Recessus hepatorenalis",
+      "name_en": "Hepatorenal recess",
+      "synonyms": [
+        "Morison's pouch"
+      ],
+      "definition": "Between the right lobe of the liver and the right kidney; the lowest part of the supracolic compartment when lying supine, where fluid and pus collect. One of the windows of a FAST scan."
+    },
+    {
+      "id": "sulcus_paracolicus",
+      "type": "space",
+      "name_la": "Sulci paracolici",
+      "name_en": "Paracolic gutters",
+      "synonyms": [],
+      "definition": "Channels lateral to the ascending and descending colon. The right gutter connects the hepatorenal recess with the pelvis; the left is closed above by the phrenicocolic ligament."
+    },
+    {
+      "id": "lig_phrenicocolicum",
+      "type": "ligament",
+      "name_la": "Ligamentum phrenicocolicum",
+      "name_en": "Phrenicocolic ligament",
+      "synonyms": [],
+      "definition": "Fold from the splenic flexure to the diaphragm; supports the spleen and blocks the left paracolic gutter superiorly."
+    },
+    {
+      "id": "spatium_infracolicum",
+      "type": "space",
+      "name_la": "Spatia infracolica",
+      "name_en": "Infracolic spaces",
+      "synonyms": [],
+      "definition": "Below the transverse mesocolon, divided by the root of the mesentery into a right space (closed below) and a left space (open to the pelvis)."
+    },
+    {
+      "id": "excavatio_rectouterina",
+      "type": "space",
+      "name_la": "Excavatio rectouterina",
+      "name_en": "Rectouterine pouch",
+      "synonyms": [
+        "Pouch of Douglas"
+      ],
+      "definition": "Between uterus and rectum; the lowest part of the peritoneal cavity in an upright woman. Reached through the posterior vaginal fornix. In men the equivalent is the rectovesical pouch."
+    },
+    {
+      "id": "excavatio_vesicouterina",
+      "type": "space",
+      "name_la": "Excavatio vesicouterina",
+      "name_en": "Vesicouterine pouch",
+      "synonyms": [],
+      "definition": "Shallow pouch between bladder and uterus."
+    },
+    {
+      "id": "fascia_toldt",
+      "type": "fascia",
+      "name_la": "Fascia fusionis (Toldt)",
+      "name_en": "Fusion fascia of Toldt",
+      "synonyms": [
+        "White line of Toldt (its lateral edge)"
+      ],
+      "definition": "Avascular plane left where the mesentery of the ascending or descending colon fused with the posterior parietal peritoneum. Its lateral edge is seen as the white line of Toldt; dissecting along it mobilises the colon without bleeding.",
+      "review_notes": [
+        "Not a TA2 term; Latin given descriptively."
+      ]
+    },
+    {
+      "id": "radix_mesenterii",
+      "type": "fold",
+      "name_la": "Radix mesenterii",
+      "name_en": "Root of the mesentery",
+      "synonyms": [],
+      "definition": "Attachment of the mesentery to the posterior abdominal wall, from the duodenojejunal flexure to the ileocaecal junction."
+    },
+    {
+      "id": "hepar",
+      "type": "organ",
+      "name_la": "Hepar",
+      "name_en": "Liver",
+      "synonyms": []
+    },
+    {
+      "id": "gaster",
+      "type": "organ",
+      "name_la": "Gaster",
+      "name_en": "Stomach",
+      "synonyms": []
+    },
+    {
+      "id": "colon_transversum",
+      "type": "organ",
+      "name_la": "Colon transversum",
+      "name_en": "Transverse colon",
+      "synonyms": []
+    },
+    {
+      "id": "colon_ascendens",
+      "type": "organ",
+      "name_la": "Colon ascendens",
+      "name_en": "Ascending colon",
+      "synonyms": []
+    },
+    {
+      "id": "colon_descendens",
+      "type": "organ",
+      "name_la": "Colon descendens",
+      "name_en": "Descending colon",
+      "synonyms": []
+    },
+    {
+      "id": "pancreas",
+      "type": "organ",
+      "name_la": "Pancreas",
+      "name_en": "Pancreas",
+      "synonyms": []
+    },
+    {
+      "id": "intestinum_tenue",
+      "type": "organ",
+      "name_la": "Intestinum tenue",
+      "name_en": "Small intestine",
+      "synonyms": []
+    },
+    {
+      "id": "uterus",
+      "type": "organ",
+      "name_la": "Uterus",
+      "name_en": "Uterus",
+      "synonyms": []
+    },
+    {
+      "id": "rectum",
+      "type": "organ",
+      "name_la": "Rectum",
+      "name_en": "Rectum",
+      "synonyms": []
+    },
+    {
+      "id": "flexura_duodenojejunalis",
+      "type": "landmark",
+      "name_la": "Flexura duodenojejunalis",
+      "name_en": "Duodenojejunal flexure",
+      "synonyms": [],
+      "definition": "Junction of duodenum and jejunum, left of L2, held by the suspensory muscle (ligament of Treitz)."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_per_layers",
+      "text": "Parietal peritoneum lines the walls and shares their somatic nerve supply, so its pain is sharp and well localised; visceral peritoneum covers the organs and has visceral afferents, so its pain is dull and midline."
+    },
+    {
+      "id": "f_per_cavity",
+      "text": "The peritoneal cavity is a potential space; closed in men, open to the exterior in women through the uterine tubes."
+    },
+    {
+      "id": "f_per_retro",
+      "text": "Retroperitoneal: suprarenals, aorta and IVC, duodenum (except the first part), pancreas (except the tail), ureters, ascending and descending colon, kidneys, oesophagus (abdominal part, partly), rectum (lower part). Intraperitoneal: stomach, first part of the duodenum, jejunum, ileum, transverse and sigmoid colon, liver, spleen, tail of pancreas."
+    },
+    {
+      "id": "f_per_secondary",
+      "text": "Secondarily retroperitoneal organs (most of the duodenum, head and body of the pancreas, ascending and descending colon) started with a mesentery that fused with the posterior wall."
+    },
+    {
+      "id": "f_per_lesser_omentum",
+      "text": "The lesser omentum consists of the hepatogastric and hepatoduodenal ligaments; the hepatoduodenal ligament carries the portal triad."
+    },
+    {
+      "id": "f_per_triad",
+      "text": "In the hepatoduodenal ligament the bile duct lies anterior on the right, the hepatic artery proper anterior on the left, and the portal vein posterior."
+    },
+    {
+      "id": "f_per_greater_omentum",
+      "text": "The greater omentum hangs from the greater curvature, folds back to the transverse colon and carries the gastro-omental arcade; it migrates to wall off inflamed or perforated organs."
+    },
+    {
+      "id": "f_per_dorsal_ligs",
+      "text": "Splenorenal ligament: splenic vessels and tail of pancreas. Gastrosplenic ligament: short gastric and left gastro-omental vessels."
+    },
+    {
+      "id": "f_per_falciform",
+      "text": "The falciform ligament carries the ligamentum teres (obliterated umbilical vein) and paraumbilical veins."
+    },
+    {
+      "id": "f_per_bare",
+      "text": "The bare area of the liver touches the diaphragm directly, without peritoneum."
+    },
+    {
+      "id": "f_per_root",
+      "text": "The root of the mesentery runs from the duodenojejunal flexure (left of L2) to the right sacroiliac joint, crossing duodenum (third part), aorta, IVC, right ureter and right psoas."
+    },
+    {
+      "id": "f_per_tmc",
+      "text": "The transverse mesocolon divides the cavity into supracolic and infracolic compartments and carries the middle colic vessels."
+    },
+    {
+      "id": "f_per_sigmoid",
+      "text": "The left ureter lies behind the apex of the sigmoid mesocolon."
+    },
+    {
+      "id": "f_per_foramen",
+      "text": "Omental foramen: anterior hepatoduodenal ligament, posterior IVC, superior caudate lobe, inferior first part of the duodenum."
+    },
+    {
+      "id": "f_per_lesser_sac",
+      "text": "Lesser sac: behind stomach and lesser omentum, in front of pancreas and left kidney, closed on the left by the spleen and its ligaments, opening on the right through the omental foramen."
+    },
+    {
+      "id": "f_per_morison",
+      "text": "The hepatorenal recess (Morison's pouch) is the lowest part of the supracolic compartment when supine."
+    },
+    {
+      "id": "f_per_douglas",
+      "text": "The rectouterine pouch (pouch of Douglas) is the lowest part of the peritoneal cavity when upright; in men the rectovesical pouch."
+    },
+    {
+      "id": "f_per_gutters",
+      "text": "The right paracolic gutter connects the hepatorenal recess and the pelvis; the left is blocked superiorly by the phrenicocolic ligament."
+    },
+    {
+      "id": "f_per_infracolic",
+      "text": "The root of the mesentery divides the infracolic compartment: the right space is closed below, the left opens into the pelvis."
+    },
+    {
+      "id": "f_per_mesogastria",
+      "text": "Ventral mesogastrium → lesser omentum, falciform, coronary and triangular ligaments. Dorsal mesogastrium → greater omentum, gastrosplenic and splenorenal ligaments."
+    },
+    {
+      "id": "f_per_stomach_rotation",
+      "text": "The stomach rotates 90° clockwise (seen from above) about its long axis: the left vagus becomes anterior, the right posterior, and the lesser sac forms behind the stomach."
+    },
+    {
+      "id": "f_per_midgut",
+      "text": "The midgut rotates 270° anticlockwise (seen from the front) around the superior mesenteric artery; malrotation leaves a narrow mesentery prone to volvulus and Ladd's bands across the duodenum."
+    },
+    {
+      "id": "f_per_referred",
+      "text": "Visceral pain is felt in the midline by embryological origin: foregut epigastric, midgut periumbilical, hindgut suprapubic."
+    },
+    {
+      "id": "f_per_appendicitis",
+      "text": "In appendicitis, pain starts periumbilical (visceral, midgut) and moves to the right iliac fossa when the parietal peritoneum becomes inflamed."
+    },
+    {
+      "id": "f_per_kehr",
+      "text": "Irritation of the diaphragmatic peritoneum is referred to the shoulder tip through the phrenic nerve (C3–C5), e.g. Kehr's sign in splenic rupture."
+    },
+    {
+      "id": "f_per_spread",
+      "text": "Fluid, pus and tumour cells follow the peritoneal spaces: the right gutter to the hepatorenal recess and subphrenic space, the pelvis as the lowest point; transcoelomic spread can seed the omentum and ovaries."
+    },
+    {
+      "id": "f_per_pringle",
+      "text": "Pringle manoeuvre: clamping the hepatoduodenal ligament through the omental foramen stops inflow to the liver from the hepatic artery and portal vein."
+    },
+    {
+      "id": "f_per_kocher",
+      "text": "Kocher manoeuvre: incising the peritoneum lateral to the second part of the duodenum and lifting duodenum and pancreatic head forward, exposing the IVC."
+    },
+    {
+      "id": "f_per_rotations",
+      "text": "Right medial visceral rotation (Cattell–Braasch) exposes the IVC and infrarenal aorta; left medial visceral rotation (Mattox) exposes the aorta from the hiatus to the bifurcation."
+    },
+    {
+      "id": "f_per_lesser_sac_access",
+      "text": "The lesser sac is usually entered through the gastrocolic ligament, outside the gastro-omental arcade."
+    },
+    {
+      "id": "f_per_graham",
+      "text": "A perforated duodenal ulcer can be closed with an omental patch (Graham patch)."
+    },
+    {
+      "id": "f_per_toldt",
+      "text": "The colon is mobilised by incising the white line of Toldt and dissecting in the avascular fusion plane."
+    },
+    {
+      "id": "f_per_posterior_ulcer",
+      "text": "A posterior gastric ulcer can perforate into the lesser sac; a posterior duodenal ulcer can erode the gastroduodenal artery."
+    },
+    {
+      "id": "f_per_paraduodenal",
+      "text": "Paraduodenal hernias pass into fossae beside the duodenojejunal flexure; the inferior mesenteric vein lies in the free edge of the left paraduodenal fossa."
+    }
+  ],
+  "images": [
+    {
+      "id": "img_per_sagittal",
+      "description": "Schematic midsagittal section of a female abdomen and pelvis showing peritoneum, omenta, lesser sac, mesentery, transverse mesocolon and pelvic pouches.",
+      "candidate_sources": "Drawn in-house as SVG",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_per_spaces",
+      "description": "Schematic anterior view of the posterior abdominal wall with intestines removed: roots of the transverse mesocolon, mesentery and sigmoid mesocolon, colon, paracolic gutters, infracolic spaces, hepatorenal recess, phrenicocolic ligament.",
+      "candidate_sources": "Drawn in-house as SVG",
+      "status": "schematic drawn"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "per_l1",
+      "tier": 1,
+      "title": "Layers and the cavity",
+      "goal": "Know the layers of the peritoneum and which organs lie inside or behind it."
+    },
+    {
+      "id": "per_l2",
+      "tier": 2,
+      "title": "Omenta and ligaments",
+      "goal": "Know each peritoneal fold and what runs in it."
+    },
+    {
+      "id": "per_l3",
+      "tier": 2,
+      "title": "Mesenteries",
+      "goal": "Know the mesenteries, their roots and contents."
+    },
+    {
+      "id": "per_l4",
+      "tier": 3,
+      "title": "The lesser sac",
+      "goal": "Know the omental foramen and the boundaries of the lesser sac."
+    },
+    {
+      "id": "per_l5",
+      "tier": 3,
+      "title": "Spaces, gutters and pouches",
+      "goal": "Predict where fluid collects and how it spreads."
+    },
+    {
+      "id": "per_dev",
+      "tier": 4,
+      "title": "How the mesenteries form",
+      "goal": "Explain the adult peritoneum from the rotation of stomach and midgut."
+    },
+    {
+      "id": "per_path",
+      "tier": 5,
+      "title": "Pain, peritonitis and spread",
+      "goal": "Explain peritoneal pain and the spread of fluid, pus and tumour."
+    },
+    {
+      "id": "per_surg",
+      "tier": 6,
+      "title": "Surgical access and manoeuvres",
+      "goal": "Know the planes and manoeuvres that open the peritoneal spaces."
+    }
+  ],
+  "questions": [
+    {
+      "id": "per_x01",
+      "lesson": "per_l1",
+      "type": "explore",
+      "image": "img_per_sagittal",
+      "prompt": "A midline section through a woman's abdomen and pelvis. Step through the peritoneum.",
+      "stages": [
+        {
+          "highlight": [
+            "cavitas_peritonealis"
+          ],
+          "title": "One continuous sheet",
+          "text": "The peritoneum lines the walls (parietal) and wraps the organs (visceral). The space between is the peritoneal cavity: normally only a thin film of fluid."
+        },
+        {
+          "highlight": [
+            "omentum_minus"
+          ],
+          "title": "Lesser omentum",
+          "text": "From the liver to the lesser curvature of the stomach."
+        },
+        {
+          "highlight": [
+            "bursa_omentalis"
+          ],
+          "title": "Lesser sac",
+          "text": "A recess behind the stomach, in front of the pancreas."
+        },
+        {
+          "highlight": [
+            "omentum_majus",
+            "mesocolon_transversum"
+          ],
+          "title": "Greater omentum and transverse mesocolon",
+          "text": "The apron hangs from the stomach and folds back to the transverse colon, which hangs from the posterior wall by its mesocolon."
+        },
+        {
+          "highlight": [
+            "mesenterium"
+          ],
+          "title": "Mesentery",
+          "text": "The small intestine hangs from the posterior wall on its fan-shaped mesentery."
+        },
+        {
+          "highlight": [
+            "excavatio_vesicouterina",
+            "excavatio_rectouterina"
+          ],
+          "title": "Pelvic pouches",
+          "text": "The peritoneum drapes over bladder, uterus and rectum, forming two pouches. The rectouterine pouch is the lowest point when standing."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "per_q01",
+      "lesson": "per_l1",
+      "type": "mcq",
+      "prompt": "Pain from irritated parietal peritoneum is sharp and well localised. Why?",
+      "options": [
+        "It has the same somatic nerve supply as the overlying body wall",
+        "It is thicker than visceral peritoneum",
+        "It is supplied by the vagus nerve",
+        "It contains more pain receptors per square centimetre"
+      ],
+      "correct": 0,
+      "explanation": "Visceral peritoneum, by contrast, has visceral afferents running with autonomic nerves, so its pain is dull and midline.",
+      "tests": [
+        "f_per_layers"
+      ]
+    },
+    {
+      "id": "per_q02",
+      "lesson": "per_l1",
+      "type": "mcq",
+      "prompt": "In whom is the peritoneal cavity not completely closed?",
+      "options": [
+        "Women: it opens through the uterine tubes",
+        "Men: it opens through the deep inguinal ring",
+        "Children: through the umbilical ring",
+        "Nobody; it is always closed"
+      ],
+      "correct": 0,
+      "explanation": "This route explains how infection can ascend from the genital tract into the abdomen.",
+      "tests": [
+        "f_per_cavity"
+      ]
+    },
+    {
+      "id": "per_q03",
+      "lesson": "per_l1",
+      "type": "sort",
+      "prompt": "Sort each organ: intraperitoneal or retroperitoneal?",
+      "categories": [
+        {
+          "id": "intra",
+          "label": "Intraperitoneal"
+        },
+        {
+          "id": "retro",
+          "label": "Retroperitoneal"
+        }
+      ],
+      "items": [
+        {
+          "text": "Stomach",
+          "cat": "intra"
+        },
+        {
+          "text": "Jejunum and ileum",
+          "cat": "intra"
+        },
+        {
+          "text": "Transverse colon",
+          "cat": "intra"
+        },
+        {
+          "text": "Spleen",
+          "cat": "intra"
+        },
+        {
+          "text": "Kidneys",
+          "cat": "retro"
+        },
+        {
+          "text": "Head of the pancreas",
+          "cat": "retro"
+        },
+        {
+          "text": "Second part of the duodenum",
+          "cat": "retro"
+        },
+        {
+          "text": "Ascending colon",
+          "cat": "retro"
+        }
+      ],
+      "explanation": "Mnemonic for retroperitoneal organs: SAD PUCKER (suprarenals, aorta and IVC, duodenum, pancreas, ureters, colon, kidneys, oesophagus, rectum).",
+      "tests": [
+        "f_per_retro"
+      ]
+    },
+    {
+      "id": "per_q04",
+      "lesson": "per_l1",
+      "type": "mcq",
+      "prompt": "Which part of the duodenum is intraperitoneal?",
+      "options": [
+        "The first part, near the pylorus",
+        "The second part",
+        "The third part",
+        "The fourth part"
+      ],
+      "correct": 0,
+      "explanation": "The first 2 cm or so has a mesentery (hepatoduodenal ligament above, greater omentum below); the rest is retroperitoneal.",
+      "tests": [
+        "f_per_retro"
+      ]
+    },
+    {
+      "id": "per_q05",
+      "lesson": "per_l1",
+      "type": "mcq",
+      "prompt": "What does 'secondarily retroperitoneal' mean?",
+      "options": [
+        "The organ had a mesentery that later fused with the posterior wall",
+        "The organ develops behind the peritoneum from the start",
+        "The organ moves behind the peritoneum after surgery",
+        "Only half of the organ is covered"
+      ],
+      "correct": 0,
+      "explanation": "Examples: most of the duodenum, head and body of the pancreas, ascending and descending colon. Kidneys and adrenals are primarily retroperitoneal.",
+      "tests": [
+        "f_per_secondary"
+      ]
+    },
+    {
+      "id": "per_q06",
+      "lesson": "per_l1",
+      "type": "identify_image",
+      "image": "img_per_sagittal",
+      "target": "omentum_majus",
+      "prompt": "Tap the {{s:omentum_majus}}.",
+      "explanation": "A fatty apron hanging from the greater curvature in front of the small intestine.",
+      "tests": [
+        "f_per_greater_omentum"
+      ]
+    },
+    {
+      "id": "per_q07",
+      "lesson": "per_l1",
+      "type": "typed",
+      "answer_structure": "bursa_omentalis",
+      "prompt": "What is the recess of the peritoneal cavity behind the stomach called? (Latin or English)",
+      "explanation": "Bursa omentalis, the omental bursa or lesser sac.",
+      "tests": [
+        "f_per_lesser_sac"
+      ]
+    },
+    {
+      "id": "per_q08",
+      "lesson": "per_l2",
+      "type": "match",
+      "prompt": "Match each fold to what it carries.",
+      "pairs": [
+        [
+          "{{s:lig_hepatoduodenale}}",
+          "Portal triad"
+        ],
+        [
+          "{{s:lig_splenorenale}}",
+          "Splenic vessels and tail of the pancreas"
+        ],
+        [
+          "{{s:lig_gastrosplenicum}}",
+          "Short gastric vessels"
+        ],
+        [
+          "{{s:lig_falciforme}}",
+          "Ligamentum teres hepatis"
+        ]
+      ],
+      "explanation": "Knowing what runs in each fold tells you what bleeds when you divide it.",
+      "tests": [
+        "f_per_lesser_omentum",
+        "f_per_dorsal_ligs",
+        "f_per_falciform"
+      ]
+    },
+    {
+      "id": "per_q09",
+      "lesson": "per_l2",
+      "type": "mcq",
+      "prompt": "In the {{s:lig_hepatoduodenale}}, which structure lies most posteriorly?",
+      "options": [
+        "Portal vein",
+        "Common bile duct",
+        "Hepatic artery proper",
+        "Right gastric artery"
+      ],
+      "correct": 0,
+      "explanation": "Bile duct anterior on the right, hepatic artery anterior on the left, portal vein behind both.",
+      "tests": [
+        "f_per_triad"
+      ]
+    },
+    {
+      "id": "per_q10",
+      "lesson": "per_l2",
+      "type": "mcq",
+      "prompt": "The {{s:omentum_minus}} consists of which two ligaments?",
+      "options": [
+        "{{s:lig_hepatogastricum}} and {{s:lig_hepatoduodenale}}",
+        "{{s:lig_gastrocolicum}} and {{s:lig_gastrosplenicum}}",
+        "{{s:lig_falciforme}} and the coronary ligament",
+        "{{s:lig_splenorenale}} and the phrenicocolic ligament"
+      ],
+      "correct": 0,
+      "explanation": "The hepatoduodenal ligament is its thick free edge on the right.",
+      "tests": [
+        "f_per_lesser_omentum"
+      ]
+    },
+    {
+      "id": "per_q11",
+      "lesson": "per_l2",
+      "type": "mcq",
+      "prompt": "Which vessels run along the greater curvature within the {{s:omentum_majus}}?",
+      "options": [
+        "The gastro-omental (gastroepiploic) arcade",
+        "The left and right gastric arteries",
+        "The middle colic vessels",
+        "The short gastric veins only"
+      ],
+      "correct": 0,
+      "explanation": "The left and right gastric vessels run along the lesser curvature instead.",
+      "tests": [
+        "f_per_greater_omentum"
+      ]
+    },
+    {
+      "id": "per_q12",
+      "lesson": "per_l2",
+      "type": "mcq",
+      "prompt": "What in the {{s:lig_hepatogastricum}} should you look for before dividing it?",
+      "options": [
+        "An accessory or replaced left hepatic artery",
+        "The common bile duct",
+        "The portal vein",
+        "The splenic artery"
+      ],
+      "correct": 0,
+      "explanation": "It arises from the left gastric artery in a minority of people and may be the main supply of the left liver.",
+      "tests": [
+        "lig_hepatogastricum.definition"
+      ]
+    },
+    {
+      "id": "per_q13",
+      "lesson": "per_l2",
+      "type": "mcq",
+      "prompt": "What is the {{s:area_nuda}}?",
+      "options": [
+        "Part of the liver in direct contact with the diaphragm, without peritoneum",
+        "The free edge of the lesser omentum",
+        "The fissure for the ligamentum teres",
+        "An area of the stomach without serosa"
+      ],
+      "correct": 0,
+      "explanation": "It is bounded by the layers of the coronary ligament; a subphrenic abscess cannot form there.",
+      "tests": [
+        "f_per_bare"
+      ]
+    },
+    {
+      "id": "per_q14",
+      "lesson": "per_l2",
+      "type": "mcq",
+      "prompt": "Which ligament supports the spleen from below and blocks the left paracolic gutter?",
+      "options": [
+        "{{s:lig_phrenicocolicum}}",
+        "{{s:lig_gastrosplenicum}}",
+        "{{s:lig_splenorenale}}",
+        "{{s:lig_falciforme}}"
+      ],
+      "correct": 0,
+      "explanation": "It runs from the splenic flexure to the diaphragm.",
+      "tests": [
+        "f_per_gutters"
+      ]
+    },
+    {
+      "id": "per_q15",
+      "lesson": "per_l2",
+      "type": "identify_image",
+      "image": "img_per_sagittal",
+      "target": "omentum_minus",
+      "prompt": "Tap the {{s:omentum_minus}}.",
+      "explanation": "Between the liver and the lesser curvature of the stomach.",
+      "tests": [
+        "f_per_lesser_omentum"
+      ]
+    },
+    {
+      "id": "per_q16",
+      "lesson": "per_l3",
+      "type": "mcq",
+      "prompt": "Where does the root of the mesentery begin and end?",
+      "options": [
+        "From the duodenojejunal flexure (left of L2) to the right sacroiliac joint",
+        "From the pylorus to the caecum",
+        "From the splenic flexure to the sigmoid colon",
+        "From the coeliac trunk to the bladder"
+      ],
+      "correct": 0,
+      "explanation": "It is only about 15 cm long, while the bowel it carries is several metres.",
+      "tests": [
+        "f_per_root"
+      ]
+    },
+    {
+      "id": "per_q17",
+      "lesson": "per_l3",
+      "type": "sort",
+      "prompt": "Which structures does the root of the mesentery cross?",
+      "categories": [
+        {
+          "id": "yes",
+          "label": "Crossed by the root"
+        },
+        {
+          "id": "no",
+          "label": "Not crossed"
+        }
+      ],
+      "items": [
+        {
+          "text": "Third part of the duodenum",
+          "cat": "yes"
+        },
+        {
+          "text": "Aorta",
+          "cat": "yes"
+        },
+        {
+          "text": "Inferior vena cava",
+          "cat": "yes"
+        },
+        {
+          "text": "Right ureter",
+          "cat": "yes"
+        },
+        {
+          "text": "Left kidney",
+          "cat": "no"
+        },
+        {
+          "text": "Pancreatic tail",
+          "cat": "no"
+        }
+      ],
+      "explanation": "It runs obliquely from upper left to lower right across the posterior wall.",
+      "tests": [
+        "f_per_root"
+      ]
+    },
+    {
+      "id": "per_q18",
+      "lesson": "per_l3",
+      "type": "mcq",
+      "prompt": "What does the {{s:mesocolon_transversum}} divide?",
+      "options": [
+        "The supracolic from the infracolic compartment",
+        "The greater sac from the lesser sac",
+        "The right from the left paracolic gutter",
+        "The pelvis from the abdomen"
+      ],
+      "correct": 0,
+      "explanation": "It carries the middle colic vessels.",
+      "tests": [
+        "f_per_tmc"
+      ]
+    },
+    {
+      "id": "per_q19",
+      "lesson": "per_l3",
+      "type": "mcq",
+      "prompt": "When mobilising the sigmoid colon, which structure lies behind the apex of the {{s:mesocolon_sigmoideum}}?",
+      "options": [
+        "The left ureter",
+        "The right ureter",
+        "The inferior vena cava",
+        "The left kidney"
+      ],
+      "correct": 0,
+      "explanation": "Always identify the left ureter before dividing the sigmoid mesocolon.",
+      "tests": [
+        "f_per_sigmoid"
+      ]
+    },
+    {
+      "id": "per_q20",
+      "lesson": "per_l3",
+      "type": "identify_image",
+      "image": "img_per_sagittal",
+      "target": "mesenterium",
+      "prompt": "Tap the {{s:mesenterium}}.",
+      "explanation": "The fan from the posterior wall to the small intestine.",
+      "tests": [
+        "mesenterium.definition"
+      ]
+    },
+    {
+      "id": "per_q21",
+      "lesson": "per_l3",
+      "type": "identify_image",
+      "image": "img_per_spaces",
+      "target": "radix_mesenterii",
+      "prompt": "Intestines removed: tap the {{s:radix_mesenterii}}.",
+      "explanation": "The oblique line from the duodenojejunal flexure to the ileocaecal region.",
+      "tests": [
+        "f_per_root"
+      ]
+    },
+    {
+      "id": "per_q22",
+      "lesson": "per_l3",
+      "type": "identify_image",
+      "image": "img_per_spaces",
+      "target": "mesocolon_transversum",
+      "prompt": "Tap the root of the {{s:mesocolon_transversum}}.",
+      "explanation": "The horizontal line across the posterior wall separating supracolic from infracolic compartments.",
+      "tests": [
+        "f_per_tmc"
+      ]
+    },
+    {
+      "id": "per_q23",
+      "lesson": "per_l3",
+      "type": "mcq",
+      "prompt": "Which vessels run in the {{s:mesenterium}}?",
+      "options": [
+        "Superior mesenteric vessels and their jejunal and ileal branches",
+        "Inferior mesenteric vessels",
+        "Middle colic vessels",
+        "Splenic vessels"
+      ],
+      "correct": 0,
+      "explanation": "The middle colic vessels run in the transverse mesocolon.",
+      "tests": [
+        "mesenterium.definition"
+      ]
+    },
+    {
+      "id": "per_q24",
+      "lesson": "per_l4",
+      "type": "mcq",
+      "prompt": "What forms the anterior border of the {{s:foramen_omentale}}?",
+      "options": [
+        "The {{s:lig_hepatoduodenale}}",
+        "The inferior vena cava",
+        "The caudate lobe",
+        "The first part of the duodenum"
+      ],
+      "correct": 0,
+      "explanation": "IVC behind, caudate lobe above, duodenum below.",
+      "tests": [
+        "f_per_foramen"
+      ]
+    },
+    {
+      "id": "per_q25",
+      "lesson": "per_l4",
+      "type": "match",
+      "prompt": "Match each border of the omental foramen.",
+      "pairs": [
+        [
+          "Anterior",
+          "{{s:lig_hepatoduodenale}}"
+        ],
+        [
+          "Posterior",
+          "Inferior vena cava"
+        ],
+        [
+          "Superior",
+          "Caudate lobe of the liver"
+        ],
+        [
+          "Inferior",
+          "First part of the duodenum"
+        ]
+      ],
+      "explanation": "A finger in the foramen has the portal triad in front of it and the IVC behind it.",
+      "tests": [
+        "f_per_foramen"
+      ]
+    },
+    {
+      "id": "per_q26",
+      "lesson": "per_l4",
+      "type": "mcq",
+      "prompt": "What lies directly behind the {{s:bursa_omentalis}}?",
+      "options": [
+        "The pancreas",
+        "The transverse colon",
+        "The lesser omentum",
+        "The stomach"
+      ],
+      "correct": 0,
+      "explanation": "Lesser omentum and stomach lie in front; pancreas, left kidney and adrenal behind.",
+      "tests": [
+        "f_per_lesser_sac"
+      ]
+    },
+    {
+      "id": "per_q27",
+      "lesson": "per_l4",
+      "type": "mcq",
+      "prompt": "What closes the {{s:bursa_omentalis}} on the left?",
+      "options": [
+        "The spleen with the gastrosplenic and splenorenal ligaments",
+        "The falciform ligament",
+        "The left kidney",
+        "The phrenicocolic ligament"
+      ],
+      "correct": 0,
+      "explanation": "On the right it opens through the omental foramen.",
+      "tests": [
+        "f_per_lesser_sac"
+      ]
+    },
+    {
+      "id": "per_q28",
+      "lesson": "per_l4",
+      "type": "identify_image",
+      "image": "img_per_sagittal",
+      "target": "bursa_omentalis",
+      "prompt": "Tap the {{s:bursa_omentalis}}.",
+      "explanation": "Behind the stomach, in front of the pancreas.",
+      "tests": [
+        "f_per_lesser_sac"
+      ]
+    },
+    {
+      "id": "per_q29",
+      "lesson": "per_l4",
+      "type": "mcq",
+      "prompt": "A pancreatic fluid collection after acute pancreatitis most often lies where?",
+      "options": [
+        "In the lesser sac",
+        "In the right paracolic gutter",
+        "In the rectovesical pouch",
+        "In the falciform ligament"
+      ],
+      "correct": 0,
+      "explanation": "The pancreas forms the back wall of the lesser sac.",
+      "tests": [
+        "f_per_lesser_sac"
+      ]
+    },
+    {
+      "id": "per_q30",
+      "lesson": "per_l4",
+      "type": "mcq",
+      "prompt": "A posterior gastric ulcer perforates. Where does gastric content go first?",
+      "options": [
+        "Into the lesser sac",
+        "Into the pouch of Douglas",
+        "Into the right paracolic gutter",
+        "Into the retroperitoneum around the kidney"
+      ],
+      "correct": 0,
+      "explanation": "It may later escape through the omental foramen. A posterior duodenal ulcer, by contrast, can erode the gastroduodenal artery.",
+      "tests": [
+        "f_per_posterior_ulcer"
+      ]
+    },
+    {
+      "id": "per_q31",
+      "lesson": "per_l5",
+      "type": "identify_image",
+      "image": "img_per_spaces",
+      "target": "recessus_hepatorenalis",
+      "prompt": "Tap the {{s:recessus_hepatorenalis}}.",
+      "explanation": "Between the right lobe of the liver and the right kidney.",
+      "tests": [
+        "f_per_morison"
+      ]
+    },
+    {
+      "id": "per_q32",
+      "lesson": "per_l5",
+      "type": "mcq",
+      "prompt": "In a supine trauma patient, where does free intraperitoneal blood collect first in the upper abdomen?",
+      "options": [
+        "The hepatorenal recess (Morison's pouch)",
+        "The left subphrenic space",
+        "The lesser sac",
+        "The rectouterine pouch"
+      ],
+      "correct": 0,
+      "explanation": "That is why the right upper quadrant view is the most sensitive window of a FAST scan.",
+      "tests": [
+        "f_per_morison"
+      ]
+    },
+    {
+      "id": "per_q33",
+      "lesson": "per_l5",
+      "type": "mcq",
+      "prompt": "What is the lowest part of the peritoneal cavity in a woman who is standing?",
+      "options": [
+        "The {{s:excavatio_rectouterina}}",
+        "The {{s:excavatio_vesicouterina}}",
+        "The hepatorenal recess",
+        "The left paracolic gutter"
+      ],
+      "correct": 0,
+      "explanation": "It can be reached through the posterior vaginal fornix.",
+      "tests": [
+        "f_per_douglas"
+      ]
+    },
+    {
+      "id": "per_q34",
+      "lesson": "per_l5",
+      "type": "mcq",
+      "prompt": "Why does pus from a perforated appendix reach the right subphrenic space more easily than pus from the sigmoid reaches the left?",
+      "options": [
+        "The right paracolic gutter is open above; the left is blocked by the phrenicocolic ligament",
+        "The right gutter is deeper",
+        "Breathing pushes fluid only to the right",
+        "The falciform ligament directs it"
+      ],
+      "correct": 0,
+      "explanation": "The right gutter connects the hepatorenal recess with the pelvis.",
+      "tests": [
+        "f_per_gutters"
+      ]
+    },
+    {
+      "id": "per_q35",
+      "lesson": "per_l5",
+      "type": "mcq",
+      "prompt": "Fluid in the left infracolic space tends to drain where?",
+      "options": [
+        "Into the pelvis",
+        "Into the right infracolic space",
+        "Into the lesser sac",
+        "Into the hepatorenal recess"
+      ],
+      "correct": 0,
+      "explanation": "The root of the mesentery separates the two spaces; the right one is closed below.",
+      "tests": [
+        "f_per_infracolic"
+      ]
+    },
+    {
+      "id": "per_q36",
+      "lesson": "per_l5",
+      "type": "identify_image",
+      "image": "img_per_spaces",
+      "target": "lig_phrenicocolicum",
+      "prompt": "Tap the {{s:lig_phrenicocolicum}}.",
+      "explanation": "At the top of the left paracolic gutter, from the splenic flexure to the diaphragm.",
+      "tests": [
+        "f_per_gutters"
+      ]
+    },
+    {
+      "id": "per_q37",
+      "lesson": "per_l5",
+      "type": "identify_image",
+      "image": "img_per_sagittal",
+      "target": "excavatio_rectouterina",
+      "prompt": "Tap the {{s:excavatio_rectouterina}}.",
+      "explanation": "Between uterus and rectum.",
+      "tests": [
+        "f_per_douglas"
+      ]
+    },
+    {
+      "id": "per_q38",
+      "lesson": "per_dev",
+      "type": "sort",
+      "prompt": "Which mesogastrium does each structure come from?",
+      "categories": [
+        {
+          "id": "ventral",
+          "label": "Ventral mesogastrium"
+        },
+        {
+          "id": "dorsal",
+          "label": "Dorsal mesogastrium"
+        }
+      ],
+      "items": [
+        {
+          "text": "{{s:omentum_minus}}",
+          "cat": "ventral"
+        },
+        {
+          "text": "{{s:lig_falciforme}}",
+          "cat": "ventral"
+        },
+        {
+          "text": "Coronary ligament",
+          "cat": "ventral"
+        },
+        {
+          "text": "{{s:omentum_majus}}",
+          "cat": "dorsal"
+        },
+        {
+          "text": "{{s:lig_gastrosplenicum}}",
+          "cat": "dorsal"
+        },
+        {
+          "text": "{{s:lig_splenorenale}}",
+          "cat": "dorsal"
+        }
+      ],
+      "explanation": "The liver grows into the ventral mesogastrium, the spleen into the dorsal one.",
+      "tests": [
+        "f_per_mesogastria"
+      ]
+    },
+    {
+      "id": "per_q39",
+      "lesson": "per_dev",
+      "type": "mcq",
+      "prompt": "The stomach rotates 90° clockwise (seen from above) during development. What is one consequence?",
+      "options": [
+        "The left vagus nerve becomes anterior",
+        "The right vagus nerve becomes anterior",
+        "The lesser sac forms in front of the stomach",
+        "The spleen moves to the right"
+      ],
+      "correct": 0,
+      "explanation": "The lesser sac forms behind the rotated stomach.",
+      "tests": [
+        "f_per_stomach_rotation"
+      ]
+    },
+    {
+      "id": "per_q40",
+      "lesson": "per_dev",
+      "type": "mcq",
+      "prompt": "Around which vessel does the midgut rotate?",
+      "options": [
+        "The superior mesenteric artery",
+        "The coeliac trunk",
+        "The inferior mesenteric artery",
+        "The umbilical vein"
+      ],
+      "correct": 0,
+      "explanation": "It turns 270° anticlockwise, seen from the front.",
+      "tests": [
+        "f_per_midgut"
+      ]
+    },
+    {
+      "id": "per_q41",
+      "lesson": "per_dev",
+      "type": "mcq",
+      "prompt": "What is the danger of intestinal malrotation?",
+      "options": [
+        "A narrow mesenteric base that can twist (midgut volvulus)",
+        "Too long a mesentery",
+        "Absence of the greater omentum",
+        "Fusion of the stomach with the liver"
+      ],
+      "correct": 0,
+      "explanation": "Ladd's bands across the duodenum may also obstruct it. Bilious vomiting in a neonate is malrotation until proven otherwise.",
+      "tests": [
+        "f_per_midgut"
+      ],
+      "context": "A 5-day-old baby has bilious vomiting."
+    },
+    {
+      "id": "per_q42",
+      "lesson": "per_dev",
+      "type": "mcq",
+      "prompt": "Why is the fusion plane behind the ascending colon almost bloodless?",
+      "options": [
+        "It formed where the colon's own mesentery fused with the posterior peritoneum",
+        "It contains no tissue at all",
+        "The colon has no blood supply on that side",
+        "It is lined by peritoneum on both sides"
+      ],
+      "correct": 0,
+      "explanation": "The colon's vessels stay in front of the plane, so dissection along Toldt's fascia leaves them intact.",
+      "tests": [
+        "f_per_secondary",
+        "f_per_toldt"
+      ]
+    },
+    {
+      "id": "per_q43",
+      "lesson": "per_dev",
+      "type": "mcq",
+      "prompt": "Pain from the appendix starts around the umbilicus. Why?",
+      "options": [
+        "The appendix is a midgut derivative, and midgut visceral pain is felt periumbilically",
+        "The appendix lies behind the umbilicus",
+        "The umbilical nerve supplies it",
+        "It is referred along the round ligament"
+      ],
+      "correct": 0,
+      "explanation": "Foregut pain is epigastric, hindgut pain suprapubic.",
+      "tests": [
+        "f_per_referred"
+      ]
+    },
+    {
+      "id": "per_q44",
+      "lesson": "per_dev",
+      "type": "mcq",
+      "prompt": "What does the inferior mesenteric vein mark in the left paraduodenal fossa?",
+      "options": [
+        "Its free edge, which can constrict a paraduodenal hernia",
+        "The root of the mesentery",
+        "The edge of the lesser sac",
+        "The splenorenal ligament"
+      ],
+      "correct": 0,
+      "explanation": "Paraduodenal hernias result from abnormal fusion during midgut rotation.",
+      "tests": [
+        "f_per_paraduodenal"
+      ],
+      "review_notes": [
+        "Reviewer: confirm level of detail suits residents."
+      ]
+    },
+    {
+      "id": "per_q45",
+      "lesson": "per_path",
+      "type": "mcq",
+      "prompt": "Why does the pain move from around the umbilicus to the right iliac fossa?",
+      "options": [
+        "The inflamed appendix now irritates the parietal peritoneum, which has a somatic nerve supply",
+        "The appendix moves downwards",
+        "The inflammation spreads along the ureter",
+        "The visceral nerves become more sensitive"
+      ],
+      "correct": 0,
+      "explanation": "McBurney's point tenderness signals parietal peritoneal involvement.",
+      "tests": [
+        "f_per_appendicitis",
+        "f_per_layers"
+      ],
+      "context": "A 19-year-old had vague periumbilical pain yesterday. Today the pain is sharp, in the right iliac fossa, and worse on coughing."
+    },
+    {
+      "id": "per_q46",
+      "lesson": "per_path",
+      "type": "mcq",
+      "prompt": "A patient with a ruptured spleen feels pain in the left shoulder tip. Through which nerve?",
+      "options": [
+        "The phrenic nerve (C3–C5)",
+        "The vagus nerve",
+        "The intercostal nerves T7–T11",
+        "The greater splanchnic nerve"
+      ],
+      "correct": 0,
+      "explanation": "Blood irritating the diaphragmatic peritoneum is referred to the C4 dermatome: Kehr's sign.",
+      "tests": [
+        "f_per_kehr"
+      ]
+    },
+    {
+      "id": "per_q47",
+      "lesson": "per_path",
+      "type": "mcq",
+      "prompt": "Where is a subphrenic abscess most likely to collect after a perforated appendix?",
+      "options": [
+        "The right subphrenic or hepatorenal space",
+        "The left subphrenic space",
+        "The lesser sac",
+        "Inside the falciform ligament"
+      ],
+      "correct": 0,
+      "explanation": "Pus tracks up the open right paracolic gutter.",
+      "tests": [
+        "f_per_spread",
+        "f_per_gutters"
+      ]
+    },
+    {
+      "id": "per_q48",
+      "lesson": "per_path",
+      "type": "mcq",
+      "prompt": "How does a gastric cancer reach the ovaries (Krukenberg tumour)?",
+      "options": [
+        "Transcoelomic spread through the peritoneal cavity",
+        "Through the ovarian artery",
+        "Along the round ligament",
+        "Through the thoracic duct"
+      ],
+      "correct": 0,
+      "explanation": "Cells shed into the peritoneal fluid settle in dependent places such as the pelvis and on the omentum (omental cake).",
+      "tests": [
+        "f_per_spread"
+      ]
+    },
+    {
+      "id": "per_q49",
+      "lesson": "per_path",
+      "type": "mcq",
+      "prompt": "Which role does the greater omentum play in a perforated appendix?",
+      "options": [
+        "It migrates to the inflamed area and walls it off",
+        "It drains the pus into the lesser sac",
+        "It carries pus to the liver",
+        "It has no role"
+      ],
+      "correct": 0,
+      "explanation": "It is often found adherent to the appendix at operation.",
+      "tests": [
+        "f_per_greater_omentum"
+      ]
+    },
+    {
+      "id": "per_q50",
+      "lesson": "per_path",
+      "type": "mcq",
+      "prompt": "Peritoneal dialysis fluid tends to settle where in an upright patient?",
+      "options": [
+        "In the pelvis (rectouterine or rectovesical pouch)",
+        "In the lesser sac",
+        "In the hepatorenal recess",
+        "Around the spleen"
+      ],
+      "correct": 0,
+      "explanation": "That is why the catheter tip is placed in the pelvis.",
+      "tests": [
+        "f_per_douglas"
+      ]
+    },
+    {
+      "id": "per_q51",
+      "lesson": "per_path",
+      "type": "mcq",
+      "prompt": "Visceral pain from the stomach and duodenum is felt where?",
+      "options": [
+        "Epigastrium",
+        "Periumbilical region",
+        "Suprapubic region",
+        "Right iliac fossa"
+      ],
+      "correct": 0,
+      "explanation": "They are foregut structures.",
+      "tests": [
+        "f_per_referred"
+      ]
+    },
+    {
+      "id": "per_q52",
+      "lesson": "per_path",
+      "type": "mcq",
+      "prompt": "After abdominal surgery, a loop of small bowel is trapped in a hole in the mesentery. What is this?",
+      "options": [
+        "An internal hernia",
+        "An incisional hernia",
+        "A sliding hernia",
+        "A Spigelian hernia"
+      ],
+      "correct": 0,
+      "explanation": "Mesenteric defects left after bowel resection or gastric bypass should be closed for this reason.",
+      "tests": [
+        "f_per_paraduodenal"
+      ]
+    },
+    {
+      "id": "per_q53",
+      "lesson": "per_surg",
+      "type": "explore",
+      "image": "img_per_spaces",
+      "prompt": "Posterior abdominal wall after removing the intestines: the map for mobilisation.",
+      "stages": [
+        {
+          "highlight": [
+            "mesocolon_transversum"
+          ],
+          "title": "Transverse mesocolon",
+          "text": "Its root runs along the pancreas. Above it: supracolic compartment; below: infracolic."
+        },
+        {
+          "highlight": [
+            "radix_mesenterii"
+          ],
+          "title": "Root of the mesentery",
+          "text": "Divides the infracolic compartment into right and left spaces."
+        },
+        {
+          "highlight": [
+            "colon_ascendens",
+            "colon_descendens"
+          ],
+          "title": "Ascending and descending colon",
+          "text": "Fixed to the posterior wall; mobilised along the white line of Toldt lateral to them."
+        },
+        {
+          "highlight": [
+            "sulcus_paracolicus"
+          ],
+          "title": "Paracolic gutters",
+          "text": "Lateral to the colon on each side: the routes along which fluid travels."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "per_q54",
+      "lesson": "per_surg",
+      "type": "mcq",
+      "prompt": "How is bleeding from the liver controlled with a Pringle manoeuvre?",
+      "options": [
+        "Clamping the hepatoduodenal ligament through the omental foramen",
+        "Clamping the inferior vena cava above the liver",
+        "Compressing the falciform ligament",
+        "Clamping the coeliac trunk"
+      ],
+      "correct": 0,
+      "explanation": "It stops inflow from the hepatic artery and portal vein; bleeding that continues suggests hepatic vein or caval injury.",
+      "tests": [
+        "f_per_pringle"
+      ]
+    },
+    {
+      "id": "per_q55",
+      "lesson": "per_surg",
+      "type": "mcq",
+      "prompt": "What does a Kocher manoeuvre expose?",
+      "options": [
+        "The inferior vena cava behind the duodenum and pancreatic head",
+        "The abdominal aorta above the coeliac trunk",
+        "The lesser sac",
+        "The left kidney"
+      ],
+      "correct": 0,
+      "explanation": "Incise the peritoneum lateral to the second part of the duodenum and sweep it medially.",
+      "tests": [
+        "f_per_kocher"
+      ]
+    },
+    {
+      "id": "per_q56",
+      "lesson": "per_surg",
+      "type": "mcq",
+      "prompt": "How is the lesser sac usually entered at open surgery?",
+      "options": [
+        "Through the gastrocolic ligament, outside the gastro-omental arcade",
+        "Through the falciform ligament",
+        "Through the transverse mesocolon",
+        "Through the splenorenal ligament"
+      ],
+      "correct": 0,
+      "explanation": "Staying outside the arcade protects the stomach's blood supply along the greater curvature.",
+      "tests": [
+        "f_per_lesser_sac_access"
+      ]
+    },
+    {
+      "id": "per_q57",
+      "lesson": "per_surg",
+      "type": "mcq",
+      "prompt": "Along which line do you incise to mobilise the descending colon?",
+      "options": [
+        "The white line of Toldt, lateral to the colon",
+        "The root of the mesentery",
+        "The linea alba",
+        "The phrenicocolic ligament only"
+      ],
+      "correct": 0,
+      "explanation": "Then continue medially in the avascular fusion plane.",
+      "tests": [
+        "f_per_toldt"
+      ]
+    },
+    {
+      "id": "per_q58",
+      "lesson": "per_surg",
+      "type": "match",
+      "prompt": "Match each manoeuvre to what it exposes.",
+      "pairs": [
+        [
+          "Kocher",
+          "IVC behind duodenum and pancreatic head"
+        ],
+        [
+          "Cattell–Braasch",
+          "IVC and infrarenal aorta"
+        ],
+        [
+          "Mattox",
+          "Aorta from the hiatus to the bifurcation"
+        ],
+        [
+          "Pringle",
+          "Controls inflow to the liver"
+        ]
+      ],
+      "explanation": "Right medial visceral rotation brings the right colon and small bowel mesentery up and to the left; left medial visceral rotation turns the left-sided viscera to the right.",
+      "tests": [
+        "f_per_rotations",
+        "f_per_kocher",
+        "f_per_pringle"
+      ]
+    },
+    {
+      "id": "per_q59",
+      "lesson": "per_surg",
+      "type": "mcq",
+      "prompt": "How is a small perforated duodenal ulcer often closed?",
+      "options": [
+        "With an omental patch (Graham patch)",
+        "By resecting the duodenum",
+        "By stapling the pylorus",
+        "By packing the lesser sac"
+      ],
+      "correct": 0,
+      "explanation": "The greater omentum is brought up and sutured over the perforation.",
+      "tests": [
+        "f_per_graham"
+      ]
+    },
+    {
+      "id": "per_q60",
+      "lesson": "per_surg",
+      "type": "mcq",
+      "prompt": "During a left hemicolectomy, which structure must you identify before dividing the sigmoid mesocolon?",
+      "options": [
+        "The left ureter",
+        "The left renal vein",
+        "The splenic artery",
+        "The phrenicocolic ligament"
+      ],
+      "correct": 0,
+      "explanation": "It crosses the left common iliac bifurcation behind the sigmoid mesocolon.",
+      "tests": [
+        "f_per_sigmoid"
+      ]
+    },
+    {
+      "id": "per_q61",
+      "lesson": "per_surg",
+      "type": "mcq",
+      "prompt": "Why should mesenteric defects be closed after a Roux-en-Y gastric bypass?",
+      "options": [
+        "To prevent internal hernias",
+        "To prevent incisional hernias",
+        "To improve weight loss",
+        "To protect the ureter"
+      ],
+      "correct": 0,
+      "explanation": "Petersen's space and the jejunojejunal mesenteric defect are typical sites.",
+      "tests": [
+        "f_per_paraduodenal"
+      ]
+    }
+  ]
+}

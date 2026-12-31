@@ -14,7 +14,6 @@ Suggested references: Moore KL, Dalley AF, Agur AMR. Clinically Oriented Anatomy
 - **linea_arcuata**: Level of the arcuate line is variable; avoid questions that require a precise level.
 - **m_obliquus_internus**: Sources differ on the inguinal-ligament origin (lateral third in Moore, lateral two-thirds in older texts). Choose one convention.
 - **f_appendectomy_hernia**: Clinical association: reviewer to confirm framing and strength of evidence before publishing.
-- **aw_q084**: Confirm that Gray400 shows the section below the arcuate line once downloaded.
 - **aw_q044**: Reviewer: confirm this association is presented appropriately.
 
 ## Structures
@@ -387,17 +386,12 @@ Accepted answers: M. obliquus internus abdominis
 
 ☐ Approved  ☐ Change needed: ____________________
 
-### aw_q070 · mcq
+### aw_q070 · explore
 *Image: img_gray392*  
-**Which muscle is shown in this plate?**
+**See it in a classic dissection: the external oblique.**
 
-✅ M. obliquus externus abdominis (External oblique)  
-▫️ M. obliquus internus abdominis (Internal oblique)  
-▫️ M. transversus abdominis (Transversus abdominis)  
-▫️ M. rectus abdominis (Rectus abdominis)  
-
-*Explanation:* Fibres from the lower ribs run inferomedially into a broad aponeurosis. Gray's Anatomy, 1918.  
-*Tests:* m_obliquus_externus.fibre_direction
+1. **The external oblique**: Gray's plate of the external oblique. Follow the fibres from the lower ribs inferomedially into the broad aponeurosis that forms the anterior wall of the rectus sheath.
+2. **Its lower border**: The free lower edge of the aponeurosis rolls under to form the inguinal ligament, from the ASIS to the pubic tubercle.
 
 ☐ Approved  ☐ Change needed: ____________________
 
@@ -874,33 +868,19 @@ Correct target: Linea alba
 
 ☐ Approved  ☐ Change needed: ____________________
 
-### aw_q083 · mcq
+### aw_q083 · explore
 *Image: img_gray399*  
-**What does this plate show the internal oblique aponeurosis doing above the arcuate line?**
+**The rectus sheath above the arcuate line, in Gray's classic diagram.**
 
-✅ Splitting to enclose rectus abdominis  
-▫️ Passing entirely behind rectus abdominis  
-▫️ Passing entirely in front of rectus abdominis  
-▫️ Ending at the linea semilunaris  
-
-*Explanation:* Gray's Anatomy (1918), diagram of the sheath above the arcuate line. Compare it with the schematic in this lesson.  
-*Tests:* f_rectus_sheath_above
+1. **Above the arcuate line**: The internal oblique aponeurosis splits around rectus. Its front half joins the external oblique aponeurosis; its back half joins the transversus aponeurosis behind the muscle.
 
 ☐ Approved  ☐ Change needed: ____________________
 
-### aw_q084 · mcq
+### aw_q084 · explore
 *Image: img_gray400*  
-**In this plate below the arcuate line, where do all three aponeuroses pass?**
+**And below the arcuate line.**
 
-✅ Anterior to rectus abdominis  
-▫️ Posterior to rectus abdominis  
-▫️ Split around rectus  
-▫️ They end at the linea semilunaris  
-
-*Explanation:* Gray's Anatomy (1918). Behind rectus only transversalis fascia remains.  
-*Tests:* f_rectus_sheath_below
-  
-**Review note:** Confirm that Gray400 shows the section below the arcuate line once downloaded.
+1. **Below the arcuate line**: All three aponeuroses now pass in front of rectus. Behind the muscle lies only the transversalis fascia, then extraperitoneal fat and peritoneum.
 
 ☐ Approved  ☐ Change needed: ____________________
 
