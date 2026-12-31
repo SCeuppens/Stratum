@@ -21,15 +21,27 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "content" / "assets.json"
 API = "https://commons.wikimedia.org/w/api.php"
-UA = "StratumAnatomyApp/0.1 (free educational anatomy app; tools/fetch_images.py)"
+UA = "StratumAnatomyApp/0.2 (free educational anatomy app; https://github.com; python-urllib)"
 OPEN_LICENCES = ("public domain", "pd", "cc0", "cc by", "cc-by")
+
+
+def get(url, timeout=60):
+    """GET with retries; waits and tries again when Wikimedia asks us to slow down."""
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except Exception as e:
+            if attempt == 3:
+                raise
+            print(f"    retrying after error: {e}")
+            time.sleep(5 * (attempt + 1))
 
 
 def api(**params):
     params.update(format="json", formatversion="2")
-    req = urllib.request.Request(API + "?" + urllib.parse.urlencode(params), headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+    return json.loads(get(API + "?" + urllib.parse.urlencode(params)))
 
 
 def plain(html):
@@ -51,9 +63,7 @@ def info(title):
 
 def download(url, dest):
     dest.parent.mkdir(parents=True, exist_ok=True)
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        dest.write_bytes(r.read())
+    dest.write_bytes(get(url, timeout=120))
 
 
 def fetch(force=False):
@@ -65,7 +75,11 @@ def fetch(force=False):
         dest = ROOT / "docs" / a["file"]
         if dest.exists() and not force and a.get("status") == "downloaded":
             continue
-        meta = info(a["commons"])
+        try:
+            meta = info(a["commons"])
+        except Exception as e:
+            print(f"  ! {a['id']}: could not reach Commons ({e}); will try again next build")
+            continue
         if not meta:
             a["status"] = "not found on Commons"
             print(f"  ! {a['id']}: {a['commons']} not found")
@@ -77,7 +91,12 @@ def fetch(force=False):
             a["status"] = "licence needs review"
             print(f"  ! {a['id']}: licence '{lic}' needs review, not downloaded")
             continue
-        download(meta["download"], dest)
+        try:
+            download(meta["download"], dest)
+        except Exception as e:
+            a["status"] = "pending download"
+            print(f"  ! {a['id']}: download failed ({e}); will try again next build")
+            continue
         a["status"] = "downloaded"
         changed += 1
         print(f"  + {a['id']}: {a['commons']} ({lic})")
@@ -112,7 +131,11 @@ def atlas_searches():
                 title = hit["title"]
                 if count >= spec["max"] or title in have or not title.lower().endswith((".png", ".jpg", ".jpeg", ".gif", ".svg")):
                     continue
-                meta = info(title)
+                try:
+                    meta = info(title)
+                except Exception as e:
+                    print(f"  ! could not read {title}: {e}")
+                    continue
                 if not meta or not meta["license"].lower().startswith(OPEN_LICENCES):
                     continue
                 fn = title.split(":", 1)[1].replace(" ", "_")
@@ -151,6 +174,13 @@ if __name__ == "__main__":
     elif args[:1] == ["--add"] and len(args) == 5:
         add(*args[1:])
     else:
-        if "--no-search" not in args:
-            atlas_searches()
-        fetch(force="--force" in args)
+        # Never fail the build because of images: problems are reported and retried next time.
+        try:
+            if "--no-search" not in args:
+                atlas_searches()
+        except Exception as e:
+            print(f"Atlas searches skipped: {e}")
+        try:
+            fetch(force="--force" in args)
+        except Exception as e:
+            print(f"Image download stopped early: {e}")
