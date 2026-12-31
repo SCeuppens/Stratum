@@ -611,6 +611,81 @@
       "url": "https://commons.wikimedia.org/wiki/File:Gray1050-stomach.png",
       "author": "Henry Vandyke Carter",
       "commons_description": "gaster"
+    },
+    {
+      "id": "img_auto_lumbar_plexus",
+      "kind": "illustration",
+      "unit": "retro",
+      "atlas_only": true,
+      "file": "assets/retro/Lumbar_plexus.svg",
+      "commons": "File:Lumbar plexus.svg",
+      "caption": "Plan of lumbar plexus",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "status": "downloaded",
+      "url": "https://commons.wikimedia.org/wiki/File:Lumbar_plexus.svg",
+      "author": "Gray822_es.svg: *Gray822.png: Gray derivative work: Ninovolador (talk) derivative work: Mcstrother (talk)",
+      "commons_description": "Plan of lumbar plexus"
+    },
+    {
+      "id": "img_auto_lumbar_plexus_cs",
+      "kind": "illustration",
+      "unit": "retro",
+      "atlas_only": true,
+      "file": "assets/retro/Lumbar_plexus_cs.svg",
+      "commons": "File:Lumbar plexus cs.svg",
+      "caption": "Plan of lumbar plexus",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "status": "downloaded",
+      "url": "https://commons.wikimedia.org/wiki/File:Lumbar_plexus_cs.svg",
+      "author": "File:Lumbar plexus.svg: *Gray822_es.svg: *Gray822.png: Gray derivative work: Ninovolador (talk) derivative work: Mcstrother (talk) derivative work: HynekJanac",
+      "commons_description": "Plan of lumbar plexus"
+    },
+    {
+      "id": "img_auto_plexus_lombal",
+      "kind": "illustration",
+      "unit": "retro",
+      "atlas_only": true,
+      "file": "assets/retro/Plexus_lombal.svg",
+      "commons": "File:Plexus lombal.svg",
+      "caption": "Schéma du plexus lombol.",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "status": "downloaded",
+      "url": "https://commons.wikimedia.org/wiki/File:Plexus_lombal.svg",
+      "author": "Lumbar_plexus.svg: *Gray822_es.svg: *Gray822.png: Gray derivative work: Ninovolador (talk) derivative work: Mcstrother (talk) derivative work: Mcstrother (talk)",
+      "commons_description": "Schéma du plexus lombol."
+    },
+    {
+      "id": "img_auto_plexus_lombal",
+      "kind": "illustration",
+      "unit": "retro",
+      "atlas_only": true,
+      "file": "assets/retro/Plexus_lombal.jpg",
+      "commons": "File:Plexus lombal.jpg",
+      "caption": "Lumbar plexus",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "status": "downloaded",
+      "url": "https://commons.wikimedia.org/wiki/File:Plexus_lombal.jpg",
+      "author": "Berichard",
+      "commons_description": "Lumbar plexus"
+    },
+    {
+      "id": "img_auto_gray823",
+      "kind": "illustration",
+      "unit": "retro",
+      "atlas_only": true,
+      "file": "assets/retro/Gray823.png",
+      "commons": "File:Gray823.png",
+      "caption": "The lumbar plexus and its branches.",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "status": "downloaded",
+      "url": "https://commons.wikimedia.org/wiki/File:Gray823.png",
+      "author": "Henry Vandyke Carter",
+      "commons_description": "The lumbar plexus and its branches."
     }
   ],
   "atlas_searches": [
@@ -674,6 +749,17 @@
         "duodenum",
         "caecum vermiform appendix",
         "superior mesenteric artery"
+      ],
+      "max": 5
+    },
+    {
+      "unit": "retro",
+      "folder": "retro",
+      "queries": [
+        "kidney",
+        "abdominal aorta",
+        "inferior vena cava",
+        "lumbar plexus"
       ],
       "max": 5
     }
