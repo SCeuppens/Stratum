@@ -333,6 +333,77 @@
       "name_en": "Duodenojejunal flexure",
       "synonyms": [],
       "definition": "Junction of duodenum and jejunum, left of L2, held by the suspensory muscle (ligament of Treitz)."
+    },
+    {
+      "id": "splen",
+      "type": "organ",
+      "name_la": "Splen",
+      "name_en": "Spleen",
+      "synonyms": [],
+      "definition": "Intraperitoneal organ in the left upper quadrant, attached by the gastrosplenic and splenorenal ligaments."
+    },
+    {
+      "id": "ren",
+      "type": "organ",
+      "name_la": "Ren",
+      "name_en": "Kidney",
+      "synonyms": [],
+      "definition": "Primarily retroperitoneal; the peritoneum passes in front of it."
+    },
+    {
+      "id": "aorta_abdominalis",
+      "type": "artery",
+      "name_la": "Pars abdominalis aortae",
+      "name_en": "Abdominal aorta",
+      "synonyms": [],
+      "definition": "Retroperitoneal, left of the midline in front of the vertebral bodies; bifurcates at about L4."
+    },
+    {
+      "id": "v_cava_inferior",
+      "type": "vein",
+      "name_la": "V. cava inferior",
+      "name_en": "Inferior vena cava",
+      "synonyms": [],
+      "definition": "Retroperitoneal, right of the aorta; forms the posterior border of the omental foramen."
+    },
+    {
+      "id": "duodenum",
+      "type": "organ",
+      "name_la": "Duodenum",
+      "name_en": "Duodenum",
+      "synonyms": [],
+      "definition": "Mostly retroperitoneal; only the first part (near the pylorus) is intraperitoneal."
+    },
+    {
+      "id": "colon_sigmoideum",
+      "type": "organ",
+      "name_la": "Colon sigmoideum",
+      "name_en": "Sigmoid colon",
+      "synonyms": [],
+      "definition": "Intraperitoneal, on the sigmoid mesocolon."
+    },
+    {
+      "id": "ovarium",
+      "type": "organ",
+      "name_la": "Ovarium",
+      "name_en": "Ovary",
+      "synonyms": []
+    },
+    {
+      "id": "ureter",
+      "type": "duct",
+      "name_la": "Ureter",
+      "name_en": "Ureter",
+      "synonyms": [],
+      "definition": "Retroperitoneal, running down on the psoas muscle."
+    },
+    {
+      "id": "lig_latum_uteri",
+      "type": "fold",
+      "name_la": "Ligamentum latum uteri",
+      "name_en": "Broad ligament of the uterus",
+      "synonyms": [],
+      "definition": "Double fold of peritoneum from the sides of the uterus to the pelvic walls."
     }
   ],
   "facts": [
@@ -483,6 +554,13 @@
     {
       "id": "img_per_spaces",
       "description": "Schematic anterior view of the posterior abdominal wall with intestines removed: roots of the transverse mesocolon, mesentery and sigmoid mesocolon, colon, paracolic gutters, infracolic spaces, hepatorenal recess, phrenicocolic ligament.",
+      "candidate_sources": "Drawn in-house as SVG",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_per_axial",
+      "kind": "schematic_svg",
+      "description": "Four schematic axial slices (T12, L1–L2, L4, pelvis) with a scout view, as on CT.",
       "candidate_sources": "Drawn in-house as SVG",
       "status": "schematic drawn"
     }
@@ -883,6 +961,63 @@
       ]
     },
     {
+      "id": "per_x02",
+      "lesson": "per_l3",
+      "type": "explore",
+      "image": "img_per_axial",
+      "prompt": "Scroll down through the abdomen, as on a CT scan, and see where each peritoneal fold lies.",
+      "stages": [
+        {
+          "stage": 1,
+          "highlight": [
+            "bursa_omentalis",
+            "foramen_omentale"
+          ],
+          "title": "T12: the omental foramen",
+          "text": "Behind the stomach lies the lesser sac. On the right it opens into the rest of the cavity through the omental foramen (arrow): in front of it the hepatoduodenal ligament with the portal triad, behind it the inferior vena cava."
+        },
+        {
+          "stage": 2,
+          "highlight": [
+            "pancreas",
+            "mesocolon_transversum"
+          ],
+          "title": "L1–L2: pancreas and transverse mesocolon",
+          "text": "The pancreas lies behind the peritoneum. From its front edge the transverse mesocolon runs forward to the transverse colon. The lesser sac is the space above it, behind the stomach."
+        },
+        {
+          "stage": 3,
+          "highlight": [
+            "mesenterium",
+            "radix_mesenterii"
+          ],
+          "title": "L4: the mesentery",
+          "text": "Here it is: the mesentery fans out like a curtain from its root, in front of the aorta and inferior vena cava, to all the loops of small intestine. Its two layers carry the superior mesenteric vessels to the bowel."
+        },
+        {
+          "stage": 3,
+          "highlight": [
+            "colon_ascendens",
+            "colon_descendens",
+            "sulcus_paracolicus"
+          ],
+          "title": "L4: colon and gutters",
+          "text": "The ascending and descending colon have no mesentery: they are stuck to the back wall, covered by peritoneum only in front. Lateral to each lies a paracolic gutter."
+        },
+        {
+          "stage": 4,
+          "highlight": [
+            "excavatio_vesicouterina",
+            "excavatio_rectouterina"
+          ],
+          "title": "Pelvis: the pouches",
+          "text": "The peritoneum drapes over bladder, uterus and rectum. Between them lie the vesicouterine and rectouterine pouches; the broad ligaments run from the uterus to the pelvic walls."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
       "id": "per_q16",
       "lesson": "per_l3",
       "type": "mcq",
@@ -1033,6 +1168,19 @@
       ]
     },
     {
+      "id": "per_q62",
+      "lesson": "per_l3",
+      "type": "identify_image",
+      "image": "img_per_axial",
+      "image_stage": 3,
+      "target": "mesenterium",
+      "prompt": "In this slice at L4, tap the {{s:mesenterium}}.",
+      "explanation": "The fan from the root in front of the great vessels to the small intestine.",
+      "tests": [
+        "mesenterium.definition"
+      ]
+    },
+    {
       "id": "per_q24",
       "lesson": "per_l4",
       "type": "mcq",
@@ -1158,6 +1306,32 @@
       ]
     },
     {
+      "id": "per_q63",
+      "lesson": "per_l4",
+      "type": "identify_image",
+      "image": "img_per_axial",
+      "image_stage": 1,
+      "target": "foramen_omentale",
+      "prompt": "In this slice at T12, tap the {{s:foramen_omentale}}.",
+      "explanation": "Between the hepatoduodenal ligament in front and the inferior vena cava behind.",
+      "tests": [
+        "f_per_foramen"
+      ]
+    },
+    {
+      "id": "per_q64",
+      "lesson": "per_l4",
+      "type": "identify_image",
+      "image": "img_per_axial",
+      "image_stage": 2,
+      "target": "bursa_omentalis",
+      "prompt": "In this slice at L1–L2, tap the {{s:bursa_omentalis}}.",
+      "explanation": "Between the stomach in front and the pancreas behind.",
+      "tests": [
+        "f_per_lesser_sac"
+      ]
+    },
+    {
       "id": "per_q31",
       "lesson": "per_l5",
       "type": "identify_image",
@@ -1259,6 +1433,19 @@
       "explanation": "Between uterus and rectum.",
       "tests": [
         "f_per_douglas"
+      ]
+    },
+    {
+      "id": "per_q65",
+      "lesson": "per_l5",
+      "type": "identify_image",
+      "image": "img_per_axial",
+      "image_stage": 2,
+      "target": "recessus_hepatorenalis",
+      "prompt": "In this slice, tap the {{s:recessus_hepatorenalis}}.",
+      "explanation": "Between the liver and the right kidney: where fluid collects first when lying down.",
+      "tests": [
+        "f_per_morison"
       ]
     },
     {
