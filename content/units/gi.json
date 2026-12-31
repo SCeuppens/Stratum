@@ -1,0 +1,4064 @@
+{
+  "meta": {
+    "unit_id": "gi",
+    "title_la": "Tractus gastrointestinalis",
+    "title_en": "Stomach, intestines and their blood supply",
+    "module": "abdomen",
+    "version": "0.1.0-draft",
+    "status": "draft - not yet clinically reviewed",
+    "banner_colors": [
+      "#2A9D8F",
+      "#E8A28F",
+      "#F0B8A0",
+      "#C2433A",
+      "#D9A066",
+      "#4A6FC4"
+    ],
+    "suggested_references": [
+      "Moore KL, Dalley AF, Agur AMR. Clinically Oriented Anatomy.",
+      "Standring S (ed). Gray's Anatomy.",
+      "Sadler TW. Langman's Medical Embryology.",
+      "Skandalakis JE et al. Surgical Anatomy and Technique.",
+      "Federative International Programme for Anatomical Terminology. Terminologia Anatomica, 2nd edition (TA2)."
+    ],
+    "atlas_queries": [
+      "stomach",
+      "duodenum",
+      "caecum vermiform appendix",
+      "superior mesenteric artery"
+    ]
+  },
+  "structures": [
+    {
+      "id": "oesophagus",
+      "type": "organ",
+      "name_la": "Oesophagus",
+      "name_en": "Oesophagus",
+      "synonyms": [
+        "Esophagus",
+        "Gullet"
+      ],
+      "definition": "Muscular tube from the pharynx to the stomach. Its short abdominal part passes through the oesophageal hiatus at about T10 and joins the stomach at the cardia."
+    },
+    {
+      "id": "pars_cardiaca",
+      "type": "organ_part",
+      "name_la": "Cardia",
+      "name_en": "Cardia",
+      "synonyms": [
+        "Pars cardiaca gastris",
+        "Cardiac part of the stomach"
+      ],
+      "definition": "The part of the stomach around the opening of the oesophagus (ostium cardiacum), at about the level of T11, left of the midline.",
+      "review_notes": [
+        "TA2 gives 'Cardia' with 'Pars cardiaca' as an alternative; confirm the preferred form."
+      ]
+    },
+    {
+      "id": "incisura_cardialis",
+      "type": "landmark",
+      "name_la": "Incisura cardialis gastris",
+      "name_en": "Cardial notch",
+      "synonyms": [
+        "Angle of His",
+        "Cardiac notch"
+      ],
+      "definition": "Acute angle between the left border of the abdominal oesophagus and the fundus. Together with the lower oesophageal sphincter and the crura it helps to prevent reflux."
+    },
+    {
+      "id": "fundus_gastricus",
+      "type": "organ_part",
+      "name_la": "Fundus gastricus",
+      "name_en": "Fundus of the stomach",
+      "synonyms": [
+        "Gastric fundus"
+      ],
+      "definition": "Dome of the stomach above a horizontal plane through the cardia, under the left dome of the diaphragm; usually contains a gas bubble in the upright patient. Supplied by the short gastric arteries."
+    },
+    {
+      "id": "corpus_gastricum",
+      "type": "organ_part",
+      "name_la": "Corpus gastricum",
+      "name_en": "Body of the stomach",
+      "synonyms": [
+        "Gastric body"
+      ],
+      "definition": "Main part of the stomach between the fundus and the pyloric antrum. With the fundus it contains most of the acid-secreting parietal cells."
+    },
+    {
+      "id": "antrum_pyloricum",
+      "type": "organ_part",
+      "name_la": "Antrum pyloricum",
+      "name_en": "Pyloric antrum",
+      "synonyms": [
+        "Gastric antrum"
+      ],
+      "definition": "Wide first part of the pyloric part, distal to a line from the angular incisure to the greater curvature. Its mucosa contains the gastrin-secreting G cells."
+    },
+    {
+      "id": "canalis_pyloricus",
+      "type": "organ_part",
+      "name_la": "Canalis pyloricus",
+      "name_en": "Pyloric canal",
+      "synonyms": [],
+      "definition": "Narrow tubular part of the stomach between the antrum and the pylorus."
+    },
+    {
+      "id": "pylorus",
+      "type": "organ_part",
+      "name_la": "Pylorus",
+      "name_en": "Pylorus",
+      "synonyms": [
+        "Pyloric sphincter",
+        "M. sphincter pyloricus"
+      ],
+      "definition": "Distal outlet of the stomach. The thickened circular muscle forms the pyloric sphincter, which controls gastric emptying; the prepyloric vein (of Mayo) often marks it on the surface. Lies at about L1 on the transpyloric plane in the supine patient."
+    },
+    {
+      "id": "curvatura_minor",
+      "type": "landmark",
+      "name_la": "Curvatura minor gastris",
+      "name_en": "Lesser curvature",
+      "synonyms": [],
+      "definition": "Short, concave right border of the stomach. The lesser omentum attaches along it, and the left and right gastric arteries anastomose in it."
+    },
+    {
+      "id": "curvatura_major",
+      "type": "landmark",
+      "name_la": "Curvatura major gastris",
+      "name_en": "Greater curvature",
+      "synonyms": [],
+      "definition": "Long, convex left and inferior border of the stomach. The greater omentum, gastrosplenic ligament and the gastro-omental arcade lie along it."
+    },
+    {
+      "id": "incisura_angularis",
+      "type": "landmark",
+      "name_la": "Incisura angularis",
+      "name_en": "Angular incisure",
+      "synonyms": [
+        "Angular notch"
+      ],
+      "definition": "Sharp bend on the lesser curvature marking the junction of body and pyloric part; a common site of benign gastric ulcers."
+    },
+    {
+      "id": "plicae_gastricae",
+      "type": "organ_part",
+      "name_la": "Plicae gastricae",
+      "name_en": "Gastric folds",
+      "synonyms": [
+        "Rugae"
+      ],
+      "definition": "Longitudinal mucosal folds of the empty stomach, most marked along the greater curvature; they flatten as the stomach fills."
+    },
+    {
+      "id": "duodenum",
+      "type": "organ",
+      "name_la": "Duodenum",
+      "name_en": "Duodenum",
+      "synonyms": [],
+      "definition": "First and shortest part of the small intestine, about 25 cm, a C-shaped loop around the head of the pancreas from the pylorus to the duodenojejunal flexure. Retroperitoneal except for its first 2–3 cm and its very end. Supplied by branches of both the coeliac trunk and the superior mesenteric artery."
+    },
+    {
+      "id": "ampulla_duodeni",
+      "type": "organ_part",
+      "name_la": "Ampulla duodeni",
+      "name_en": "Duodenal ampulla",
+      "synonyms": [
+        "Duodenal bulb",
+        "Duodenal cap",
+        "Bulbus duodeni"
+      ],
+      "definition": "First 2–3 cm of the superior part, smooth-walled and mobile because it has a mesentery (it carries the lesser and greater omenta). Most duodenal ulcers occur here.",
+      "review_notes": [
+        "TA2 lists 'Ampulla; Bulbus' for the duodenal cap; confirm the Latin form."
+      ]
+    },
+    {
+      "id": "pars_superior_duodeni",
+      "type": "organ_part",
+      "name_la": "Pars superior duodeni",
+      "name_en": "Superior part of the duodenum",
+      "synonyms": [
+        "First part of the duodenum",
+        "D1"
+      ],
+      "definition": "About 5 cm, at L1, running to the right, upward and backward from the pylorus. Posterior to it: the gastroduodenal artery, bile duct and portal vein. Superior: hepatoduodenal ligament.",
+      "short_la": "Pars superior",
+      "short_en": "Superior part (D1)"
+    },
+    {
+      "id": "pars_descendens_duodeni",
+      "type": "organ_part",
+      "name_la": "Pars descendens duodeni",
+      "name_en": "Descending part of the duodenum",
+      "synonyms": [
+        "Second part of the duodenum",
+        "D2"
+      ],
+      "definition": "About 7–10 cm, descending to the right of L1–L3 beside the head of the pancreas, in front of the right kidney and renal vessels. The bile duct and main pancreatic duct open at the major papilla on its posteromedial wall.",
+      "short_la": "Pars descendens",
+      "short_en": "Descending part (D2)"
+    },
+    {
+      "id": "pars_horizontalis_duodeni",
+      "type": "organ_part",
+      "name_la": "Pars horizontalis duodeni",
+      "name_en": "Horizontal part of the duodenum",
+      "synonyms": [
+        "Third part of the duodenum",
+        "Pars inferior duodeni",
+        "D3"
+      ],
+      "definition": "About 6–8 cm, crossing from right to left at L3, behind the superior mesenteric artery and vein and in front of the IVC and aorta.",
+      "short_la": "Pars horizontalis",
+      "short_en": "Horizontal part (D3)"
+    },
+    {
+      "id": "pars_ascendens_duodeni",
+      "type": "organ_part",
+      "name_la": "Pars ascendens duodeni",
+      "name_en": "Ascending part of the duodenum",
+      "synonyms": [
+        "Fourth part of the duodenum",
+        "D4"
+      ],
+      "definition": "About 5 cm, ascending left of the aorta to about L2, where it turns forward at the duodenojejunal flexure.",
+      "short_la": "Pars ascendens",
+      "short_en": "Ascending part (D4)"
+    },
+    {
+      "id": "papilla_duodeni_major",
+      "type": "landmark",
+      "name_la": "Papilla duodeni major",
+      "name_en": "Major duodenal papilla",
+      "synonyms": [
+        "Papilla of Vater"
+      ],
+      "definition": "Elevation on the posteromedial wall of the descending part where the hepatopancreatic ampulla, formed by the bile duct and main pancreatic duct, opens. Marks the junction of foregut and midgut."
+    },
+    {
+      "id": "papilla_duodeni_minor",
+      "type": "landmark",
+      "name_la": "Papilla duodeni minor",
+      "name_en": "Minor duodenal papilla",
+      "synonyms": [],
+      "definition": "Small elevation a little proximal and anterior to the major papilla, where the accessory pancreatic duct opens."
+    },
+    {
+      "id": "ductus_choledochus",
+      "type": "duct",
+      "name_la": "Ductus choledochus",
+      "name_en": "Bile duct",
+      "synonyms": [
+        "Common bile duct",
+        "Ductus biliaris"
+      ],
+      "definition": "Formed by the cystic and common hepatic ducts; runs in the hepatoduodenal ligament, behind the superior part of the duodenum, through or behind the head of the pancreas, to the major duodenal papilla.",
+      "review_notes": [
+        "TA2 prefers 'Ductus biliaris'; 'Ductus choledochus' is the more familiar older term. Choose one, consistent with the hpb unit."
+      ]
+    },
+    {
+      "id": "m_suspensorius_duodeni",
+      "type": "muscle",
+      "name_la": "M. suspensorius duodeni",
+      "name_en": "Suspensory muscle of the duodenum",
+      "synonyms": [
+        "Ligament of Treitz"
+      ],
+      "definition": "Band of fibromuscular tissue from the right crus of the diaphragm, passing behind the pancreas and around the coeliac trunk and SMA, to the duodenojejunal flexure.",
+      "origin": "Right crus of the diaphragm and the connective tissue around the coeliac trunk and superior mesenteric artery",
+      "insertion": "Duodenojejunal flexure, often also the third and fourth parts of the duodenum",
+      "short_en": "Suspensory muscle (Treitz)",
+      "action": "Suspends the duodenojejunal flexure; its contraction is thought to widen the flexure and so help passage of contents",
+      "review_notes": [
+        "Its fibres and attachments vary between sources; the action is not firmly established."
+      ]
+    },
+    {
+      "id": "jejunum",
+      "type": "organ",
+      "name_la": "Jejunum",
+      "name_en": "Jejunum",
+      "synonyms": [],
+      "definition": "Proximal two-fifths of the small intestine beyond the duodenum, mostly in the left upper infracolic space. Wider, thicker-walled and redder than the ileum, with tall closely packed circular folds, long vasa recta and only one or two rows of arterial arcades."
+    },
+    {
+      "id": "ileum",
+      "type": "organ",
+      "name_la": "Ileum",
+      "name_en": "Ileum",
+      "synonyms": [],
+      "definition": "Distal three-fifths of the small intestine beyond the duodenum, mostly in the right lower abdomen and pelvis. Narrower and thinner-walled, with low sparse circular folds, aggregated lymphoid nodules, short vasa recta, many rows of arcades and more mesenteric fat. The terminal ileum absorbs vitamin B12 and bile salts."
+    },
+    {
+      "id": "plicae_circulares",
+      "type": "organ_part",
+      "name_la": "Plicae circulares",
+      "name_en": "Circular folds",
+      "synonyms": [
+        "Valvulae conniventes",
+        "Kerckring folds"
+      ],
+      "definition": "Permanent transverse folds of mucosa and submucosa that increase the absorptive surface. Tall and closely packed in the jejunum, sparse in the distal ileum; on a plain film they cross the full width of dilated small bowel."
+    },
+    {
+      "id": "noduli_lymphoidei_aggregati",
+      "type": "organ_part",
+      "name_la": "Noduli lymphoidei aggregati",
+      "name_en": "Aggregated lymphoid nodules",
+      "synonyms": [
+        "Peyer's patches"
+      ],
+      "definition": "Oval patches of lymphoid tissue on the antimesenteric wall, most numerous in the ileum.",
+      "short_la": "Noduli lymphoidei aggr."
+    },
+    {
+      "id": "vasa_recta",
+      "type": "artery",
+      "name_la": "Vasa recta",
+      "name_en": "Vasa recta",
+      "synonyms": [
+        "Straight arteries",
+        "Arteriae rectae"
+      ],
+      "definition": "End arteries running from the last arcade to the gut wall without anastomosing with each other. Long in the jejunum, short in the ileum.",
+      "review_notes": [
+        "'Vasa recta' is the clinical term; TA2 has no dedicated term for the intestinal straight arteries."
+      ]
+    },
+    {
+      "id": "arcus_arteriosi_intestini",
+      "type": "artery",
+      "name_la": "Arcus arteriosi",
+      "name_en": "Arterial arcades",
+      "synonyms": [
+        "Mesenteric arcades"
+      ],
+      "definition": "Loops formed by anastomosing jejunal and ileal arteries in the mesentery. One or two rows in the jejunum, up to four or five in the distal ileum.",
+      "review_notes": [
+        "Latin term is descriptive; not a separate TA2 entry."
+      ]
+    },
+    {
+      "id": "diverticulum_ilei",
+      "type": "organ_part",
+      "name_la": "Diverticulum ilei",
+      "name_en": "Ileal diverticulum",
+      "synonyms": [
+        "Meckel's diverticulum"
+      ],
+      "definition": "Blind pouch on the antimesenteric border of the ileum, the persistent proximal part of the vitelline duct. Often summarised by the 'rule of twos': about 2% of people, about 2 feet (60 cm) from the ileocaecal valve, about 2 inches long, may contain two kinds of ectopic tissue (gastric, pancreatic).",
+      "embryology": {
+        "germ_layer": "Endoderm (epithelium)",
+        "origin": "Persistent proximal part of the vitelline (omphaloenteric) duct",
+        "becomes": "A true diverticulum containing all layers of the bowel wall",
+        "anomalies": "Bleeding from ulceration by ectopic gastric mucosa (typically painless rectal bleeding in a child), diverticulitis mimicking appendicitis, obstruction by intussusception or volvulus around a fibrous band to the umbilicus, Littre hernia"
+      },
+      "review_notes": [
+        "The 'rule of twos' is a mnemonic; published figures vary (prevalence 0.3–3%). Reviewer to confirm the wording."
+      ]
+    },
+    {
+      "id": "caecum",
+      "type": "organ",
+      "name_la": "Caecum",
+      "name_en": "Caecum",
+      "synonyms": [
+        "Cecum"
+      ],
+      "definition": "Blind pouch of the large intestine below the ileocaecal junction, in the right iliac fossa. Usually intraperitoneal without a true mesentery; when poorly fixed it can twist (caecal volvulus). Widest part of the colon, so it is the first to perforate in distal obstruction with a competent ileocaecal valve."
+    },
+    {
+      "id": "appendix_vermiformis",
+      "type": "organ",
+      "name_la": "Appendix vermiformis",
+      "name_en": "Vermiform appendix",
+      "synonyms": [
+        "Appendix"
+      ],
+      "definition": "Narrow blind tube from the posteromedial caecum below the ileocaecal junction, where the three taeniae coli converge. Its position varies (retrocaecal most commonly, then pelvic, subcaecal, pre- and postileal). Has its own mesentery (mesoappendix) carrying the appendicular artery."
+    },
+    {
+      "id": "mesoappendix",
+      "type": "fold",
+      "name_la": "Meso-appendix",
+      "name_en": "Mesoappendix",
+      "synonyms": [
+        "Mesentery of the appendix"
+      ],
+      "definition": "Triangular fold from the back of the terminal ileal mesentery to the appendix, carrying the appendicular vessels in its free edge."
+    },
+    {
+      "id": "papilla_ilealis",
+      "type": "landmark",
+      "name_la": "Papilla ilealis",
+      "name_en": "Ileal papilla",
+      "synonyms": [
+        "Ileocaecal valve",
+        "Ileocecal valve",
+        "Valva ileocaecalis",
+        "Ostium ileale"
+      ],
+      "definition": "Projection of the terminal ileum into the caecum, with upper and lower lips around the ileal orifice. It limits reflux from caecum to ileum; when competent, a distal colonic obstruction becomes a closed loop.",
+      "review_notes": [
+        "TA2 uses 'Papilla ilealis' and 'Ostium ileale' instead of the older 'Valva ileocaecalis'; confirm which name the app should lead with."
+      ]
+    },
+    {
+      "id": "flexura_coli_dextra",
+      "type": "landmark",
+      "name_la": "Flexura coli dextra",
+      "name_en": "Right colic flexure",
+      "synonyms": [
+        "Hepatic flexure"
+      ],
+      "definition": "Bend between ascending and transverse colon beneath the right lobe of the liver, in front of the right kidney and close to the second part of the duodenum."
+    },
+    {
+      "id": "flexura_coli_sinistra",
+      "type": "landmark",
+      "name_la": "Flexura coli sinistra",
+      "name_en": "Left colic flexure",
+      "synonyms": [
+        "Splenic flexure"
+      ],
+      "definition": "Bend between transverse and descending colon, higher and more posterior than the right flexure, near the lower pole of the spleen and attached to the diaphragm by the phrenicocolic ligament. A watershed between the middle colic (SMA) and left colic (IMA) territories."
+    },
+    {
+      "id": "colon_sigmoideum",
+      "type": "organ",
+      "name_la": "Colon sigmoideum",
+      "name_en": "Sigmoid colon",
+      "synonyms": [
+        "Sigmoid"
+      ],
+      "definition": "S-shaped loop from the pelvic brim to the rectosigmoid junction at about S3, on the sigmoid mesocolon. Its long mobile mesocolon with a narrow base allows volvulus; it is the commonest site of diverticular disease."
+    },
+    {
+      "id": "taeniae_coli",
+      "type": "organ_part",
+      "name_la": "Taeniae coli",
+      "name_en": "Taeniae coli",
+      "synonyms": [
+        "Teniae coli"
+      ],
+      "definition": "Three bands of thickened longitudinal muscle (mesocolic, omental and free taenia) on the caecum and colon. They converge at the base of the appendix and spread out at the rectosigmoid junction to form a continuous longitudinal coat on the rectum."
+    },
+    {
+      "id": "haustra_coli",
+      "type": "organ_part",
+      "name_la": "Haustra coli",
+      "name_en": "Haustra",
+      "synonyms": [
+        "Haustrations"
+      ],
+      "definition": "Sacculations of the colon between the semilunar folds, formed because the taeniae are shorter than the wall. On a plain film haustral folds do not cross the full width of the bowel."
+    },
+    {
+      "id": "appendices_omentales",
+      "type": "organ_part",
+      "name_la": "Appendices omentales",
+      "name_en": "Omental appendices",
+      "synonyms": [
+        "Appendices epiploicae",
+        "Epiploic appendages"
+      ],
+      "definition": "Small peritoneal tags filled with fat along the colon, absent from the rectum. Torsion of one (epiploic appendagitis) causes localised pain that can mimic diverticulitis or appendicitis.",
+      "review_notes": [
+        "TA2 may list these as 'Appendices adiposae coli'; confirm."
+      ]
+    },
+    {
+      "id": "aorta_abdominalis",
+      "type": "artery",
+      "name_la": "Pars abdominalis aortae",
+      "name_en": "Abdominal aorta",
+      "synonyms": [
+        "Aorta abdominalis"
+      ],
+      "definition": "Enters the abdomen through the aortic hiatus at T12 and divides into the common iliac arteries at L4. Its three unpaired anterior gut branches are the coeliac trunk (T12), superior mesenteric artery (L1) and inferior mesenteric artery (L3).",
+      "short_la": "Aorta"
+    },
+    {
+      "id": "truncus_coeliacus",
+      "type": "artery",
+      "name_la": "Truncus coeliacus",
+      "name_en": "Coeliac trunk",
+      "synonyms": [
+        "Celiac trunk",
+        "Coeliac axis"
+      ],
+      "definition": "Short, wide anterior branch of the aorta at T12, just below the aortic hiatus, above the upper border of the pancreas. Divides into the left gastric, splenic and common hepatic arteries. Artery of the foregut.",
+      "from": "Abdominal aorta at T12",
+      "territory": "Foregut: abdominal oesophagus, stomach, duodenum to the major papilla, liver, gallbladder, pancreas (in part), spleen"
+    },
+    {
+      "id": "a_gastrica_sinistra",
+      "type": "artery",
+      "name_la": "A. gastrica sinistra",
+      "name_en": "Left gastric artery",
+      "synonyms": [],
+      "definition": "Smallest branch of the coeliac trunk. Ascends to the cardia, gives oesophageal branches, then runs along the lesser curvature in the lesser omentum to anastomose with the right gastric artery. An aberrant or replaced left hepatic artery can arise from it.",
+      "from": "Coeliac trunk",
+      "course": "Up to the cardia, then down along the lesser curvature in the lesser omentum"
+    },
+    {
+      "id": "a_splenica",
+      "type": "artery",
+      "name_la": "A. splenica",
+      "name_en": "Splenic artery",
+      "synonyms": [
+        "A. lienalis"
+      ],
+      "definition": "Largest branch of the coeliac trunk, running tortuously to the left along the upper border of the pancreas, behind the stomach and lesser sac, to the splenic hilum in the splenorenal ligament. Gives pancreatic branches, the short gastric arteries, the left gastro-omental artery and often a posterior gastric artery.",
+      "from": "Coeliac trunk",
+      "course": "Along the upper border of the pancreas, behind the lesser sac, to the splenic hilum"
+    },
+    {
+      "id": "a_hepatica_communis",
+      "type": "artery",
+      "name_la": "A. hepatica communis",
+      "name_en": "Common hepatic artery",
+      "synonyms": [],
+      "definition": "Runs to the right along the upper border of the pancreas and divides into the hepatic artery proper and the gastroduodenal artery.",
+      "from": "Coeliac trunk"
+    },
+    {
+      "id": "a_hepatica_propria",
+      "type": "artery",
+      "name_la": "A. hepatica propria",
+      "name_en": "Hepatic artery proper",
+      "synonyms": [
+        "Proper hepatic artery"
+      ],
+      "definition": "Continuation of the common hepatic artery after the gastroduodenal artery leaves; ascends in the hepatoduodenal ligament, to the left of the bile duct and in front of the portal vein. Usually gives the right gastric artery.",
+      "from": "Common hepatic artery"
+    },
+    {
+      "id": "a_gastroduodenalis",
+      "type": "artery",
+      "name_la": "A. gastroduodenalis",
+      "name_en": "Gastroduodenal artery",
+      "synonyms": [],
+      "definition": "Descends behind the superior part of the duodenum, between it and the neck of the pancreas, and divides into the right gastro-omental and superior pancreaticoduodenal arteries. Eroded by posterior duodenal ulcers.",
+      "from": "Common hepatic artery",
+      "course": "Behind the first part of the duodenum"
+    },
+    {
+      "id": "a_gastrica_dextra",
+      "type": "artery",
+      "name_la": "A. gastrica dextra",
+      "name_en": "Right gastric artery",
+      "synonyms": [],
+      "definition": "Small artery, usually from the hepatic artery proper, running to the left along the lesser curvature from the pylorus to meet the left gastric artery.",
+      "from": "Hepatic artery proper (variable: common hepatic or gastroduodenal artery)"
+    },
+    {
+      "id": "a_gastroomentalis_dextra",
+      "type": "artery",
+      "name_la": "A. gastroomentalis dextra",
+      "name_en": "Right gastro-omental artery",
+      "synonyms": [
+        "Right gastroepiploic artery"
+      ],
+      "definition": "Terminal branch of the gastroduodenal artery, running to the left along the greater curvature, between the layers of the greater omentum, to meet the left gastro-omental artery. Main pedicle of the gastric conduit after oesophagectomy.",
+      "from": "Gastroduodenal artery",
+      "short_la": "A. gastroomentalis dext."
+    },
+    {
+      "id": "a_gastroomentalis_sinistra",
+      "type": "artery",
+      "name_la": "A. gastroomentalis sinistra",
+      "name_en": "Left gastro-omental artery",
+      "synonyms": [
+        "Left gastroepiploic artery"
+      ],
+      "definition": "Branch of the splenic artery near the splenic hilum, passing through the gastrosplenic ligament and along the greater curvature to the right.",
+      "from": "Splenic artery",
+      "short_la": "A. gastroomentalis sin."
+    },
+    {
+      "id": "aa_gastricae_breves",
+      "type": "artery",
+      "name_la": "Aa. gastricae breves",
+      "name_en": "Short gastric arteries",
+      "synonyms": [],
+      "definition": "Four or five small branches of the splenic artery near the hilum, passing in the gastrosplenic ligament to the fundus. Divided during fundoplication and splenectomy.",
+      "from": "Splenic artery"
+    },
+    {
+      "id": "aa_pancreaticoduodenales",
+      "type": "artery",
+      "name_la": "Aa. pancreaticoduodenales",
+      "name_en": "Pancreaticoduodenal arteries",
+      "synonyms": [
+        "Pancreaticoduodenal arcades"
+      ],
+      "definition": "Anterior and posterior arcades in the groove between duodenum and pancreatic head, formed by the superior pancreaticoduodenal arteries (from the gastroduodenal artery, coeliac territory) and the inferior pancreaticoduodenal arteries (from the SMA). They link coeliac and SMA territories."
+    },
+    {
+      "id": "a_mesenterica_superior",
+      "type": "artery",
+      "name_la": "A. mesenterica superior",
+      "name_en": "Superior mesenteric artery",
+      "synonyms": [
+        "SMA"
+      ],
+      "definition": "Arises from the aorta at L1, behind the neck of the pancreas, about 1 cm below the coeliac trunk. Passes in front of the uncinate process and the third part of the duodenum into the root of the mesentery, to the right iliac fossa. Artery of the midgut.",
+      "from": "Abdominal aorta at L1",
+      "course": "Behind the neck of the pancreas, in front of the uncinate process and the third part of the duodenum, through the root of the mesentery towards the right iliac fossa",
+      "territory": "Midgut: duodenum distal to the major papilla, jejunum, ileum, caecum, appendix, ascending colon and the proximal two-thirds of the transverse colon"
+    },
+    {
+      "id": "aa_jejunales_ileales",
+      "type": "artery",
+      "name_la": "Aa. jejunales et ileales",
+      "name_en": "Jejunal and ileal arteries",
+      "synonyms": [
+        "Intestinal arteries"
+      ],
+      "definition": "Fifteen to eighteen branches from the left side of the superior mesenteric artery, forming arcades in the mesentery and ending as vasa recta.",
+      "from": "Left side of the superior mesenteric artery",
+      "short_la": "Aa. jejunales et ileales"
+    },
+    {
+      "id": "a_ileocolica",
+      "type": "artery",
+      "name_la": "A. ileocolica",
+      "name_en": "Ileocolic artery",
+      "synonyms": [],
+      "definition": "Terminal branch from the right side of the SMA to the terminal ileum, caecum, appendix (through the appendicular artery) and lower ascending colon. Always present; ligated in right hemicolectomy.",
+      "from": "Superior mesenteric artery"
+    },
+    {
+      "id": "a_appendicularis",
+      "type": "artery",
+      "name_la": "A. appendicularis",
+      "name_en": "Appendicular artery",
+      "synonyms": [],
+      "definition": "End artery from the ileocolic artery (or its ileal branch), passing behind the terminal ileum into the free edge of the mesoappendix. Thrombosis in appendicitis leads to gangrene and perforation.",
+      "from": "Ileocolic artery"
+    },
+    {
+      "id": "a_colica_dextra",
+      "type": "artery",
+      "name_la": "A. colica dextra",
+      "name_en": "Right colic artery",
+      "synonyms": [],
+      "definition": "Runs to the ascending colon from the SMA, the ileocolic artery or the middle colic artery. Inconsistent: absent as a separate SMA branch in a large proportion of people.",
+      "from": "Superior mesenteric artery (variable)",
+      "review_notes": [
+        "Reported frequency of a right colic artery arising directly from the SMA varies widely between studies; the text deliberately gives no figure."
+      ]
+    },
+    {
+      "id": "a_colica_media",
+      "type": "artery",
+      "name_la": "A. colica media",
+      "name_en": "Middle colic artery",
+      "synonyms": [],
+      "definition": "Arises from the front of the SMA at the lower border of the pancreas and runs in the transverse mesocolon, dividing into right and left branches to the transverse colon.",
+      "from": "Superior mesenteric artery",
+      "course": "In the transverse mesocolon"
+    },
+    {
+      "id": "a_mesenterica_inferior",
+      "type": "artery",
+      "name_la": "A. mesenterica inferior",
+      "name_en": "Inferior mesenteric artery",
+      "synonyms": [
+        "IMA"
+      ],
+      "definition": "Arises from the front of the aorta at L3, about 3–4 cm above the bifurcation, behind the third part of the duodenum. Runs down and to the left retroperitoneally, and continues across the left common iliac vessels as the superior rectal artery. Artery of the hindgut.",
+      "from": "Abdominal aorta at L3",
+      "territory": "Hindgut: distal third of the transverse colon, descending and sigmoid colon, rectum and the upper anal canal"
+    },
+    {
+      "id": "a_colica_sinistra",
+      "type": "artery",
+      "name_la": "A. colica sinistra",
+      "name_en": "Left colic artery",
+      "synonyms": [],
+      "definition": "First branch of the IMA, running to the left behind the peritoneum; its ascending branch reaches the splenic flexure, its descending branch the descending colon.",
+      "from": "Inferior mesenteric artery"
+    },
+    {
+      "id": "aa_sigmoideae",
+      "type": "artery",
+      "name_la": "Aa. sigmoideae",
+      "name_en": "Sigmoid arteries",
+      "synonyms": [],
+      "definition": "Two to four branches of the IMA in the sigmoid mesocolon to the sigmoid colon.",
+      "from": "Inferior mesenteric artery"
+    },
+    {
+      "id": "a_rectalis_superior",
+      "type": "artery",
+      "name_la": "A. rectalis superior",
+      "name_en": "Superior rectal artery",
+      "synonyms": [
+        "Superior haemorrhoidal artery"
+      ],
+      "definition": "Continuation of the IMA after it crosses the left common iliac vessels; descends in the mesorectum and supplies the rectum and upper anal canal.",
+      "from": "Inferior mesenteric artery"
+    },
+    {
+      "id": "a_marginalis_coli",
+      "type": "artery",
+      "name_la": "A. marginalis coli",
+      "name_en": "Marginal artery",
+      "synonyms": [
+        "Marginal artery of Drummond",
+        "Arcus marginalis coli"
+      ],
+      "definition": "Continuous arterial channel along the mesenteric border of the colon, formed by anastomoses of the ileocolic, right, middle and left colic and sigmoid arteries. Weakest at the splenic flexure and the rectosigmoid.",
+      "review_notes": [
+        "TA2 lists 'Arcus marginalis coli'; 'A. marginalis coli' is the commoner form. Choose one."
+      ]
+    },
+    {
+      "id": "v_portae_hepatis",
+      "type": "vein",
+      "name_la": "V. portae hepatis",
+      "name_en": "Hepatic portal vein",
+      "synonyms": [
+        "Portal vein"
+      ],
+      "definition": "Formed behind the neck of the pancreas, at about L1/L2, by the union of the superior mesenteric and splenic veins. Ascends behind the first part of the duodenum and in the hepatoduodenal ligament, posterior to the bile duct and hepatic artery, to the porta hepatis. Carries about three-quarters of the liver's blood supply.",
+      "short_la": "V. portae"
+    },
+    {
+      "id": "v_mesenterica_superior",
+      "type": "vein",
+      "name_la": "V. mesenterica superior",
+      "name_en": "Superior mesenteric vein",
+      "synonyms": [
+        "SMV"
+      ],
+      "definition": "Drains the midgut territory; runs to the right of the superior mesenteric artery in the root of the mesentery, in front of the third part of the duodenum and the uncinate process, and joins the splenic vein behind the neck of the pancreas."
+    },
+    {
+      "id": "v_splenica",
+      "type": "vein",
+      "name_la": "V. splenica",
+      "name_en": "Splenic vein",
+      "synonyms": [
+        "V. lienalis"
+      ],
+      "definition": "Runs from the splenic hilum to the right on the back of the pancreas, below the splenic artery, to join the superior mesenteric vein. Usually receives the inferior mesenteric vein."
+    },
+    {
+      "id": "v_mesenterica_inferior",
+      "type": "vein",
+      "name_la": "V. mesenterica inferior",
+      "name_en": "Inferior mesenteric vein",
+      "synonyms": [
+        "IMV"
+      ],
+      "definition": "Drains the hindgut territory. Ascends retroperitoneally to the left of the duodenojejunal flexure, separate from its artery, and usually joins the splenic vein behind the pancreas (sometimes the SMV or the confluence)."
+    },
+    {
+      "id": "v_gastrica_sinistra",
+      "type": "vein",
+      "name_la": "V. gastrica sinistra",
+      "name_en": "Left gastric vein",
+      "synonyms": [
+        "Coronary vein of the stomach"
+      ],
+      "definition": "Runs along the lesser curvature to the portal vein. Its oesophageal tributaries anastomose with oesophageal veins draining to the azygos system: the site of oesophageal varices in portal hypertension."
+    },
+    {
+      "id": "v_rectalis_superior",
+      "type": "vein",
+      "name_la": "V. rectalis superior",
+      "name_en": "Superior rectal vein",
+      "synonyms": [],
+      "definition": "Drains the rectum and upper anal canal into the inferior mesenteric vein (portal system); anastomoses with the middle and inferior rectal veins (systemic)."
+    },
+    {
+      "id": "vv_paraumbilicales",
+      "type": "vein",
+      "name_la": "Vv. paraumbilicales",
+      "name_en": "Paraumbilical veins",
+      "synonyms": [],
+      "definition": "Small veins in the falciform ligament linking the left branch of the portal vein with the superficial veins around the umbilicus."
+    },
+    {
+      "id": "v_cava_inferior",
+      "type": "vein",
+      "name_la": "V. cava inferior",
+      "name_en": "Inferior vena cava",
+      "synonyms": [
+        "IVC"
+      ],
+      "definition": "Formed at L5 by the common iliac veins, ascends to the right of the aorta behind the duodenum and pancreatic head and passes through the diaphragm at T8."
+    },
+    {
+      "id": "v_azygos",
+      "type": "vein",
+      "name_la": "V. azygos",
+      "name_en": "Azygos vein",
+      "synonyms": [],
+      "definition": "Ascends on the right of the thoracic vertebral bodies and arches over the right lung root into the superior vena cava. Receives oesophageal veins, so it is the systemic side of the oesophageal portosystemic anastomosis."
+    },
+    {
+      "id": "truncus_vagalis_anterior",
+      "type": "nerve",
+      "name_la": "Truncus vagalis anterior",
+      "name_en": "Anterior vagal trunk",
+      "synonyms": [],
+      "definition": "Formed mainly by fibres of the left vagus after the stomach's rotation. Passes through the oesophageal hiatus on the front of the oesophagus and gives a hepatic branch and anterior gastric branches, including the anterior nerve of the lesser curvature (of Latarjet).",
+      "roots": "Mainly left vagus nerve",
+      "territory": "Anterior stomach, pylorus, liver and biliary tree (hepatic branch)"
+    },
+    {
+      "id": "truncus_vagalis_posterior",
+      "type": "nerve",
+      "name_la": "Truncus vagalis posterior",
+      "name_en": "Posterior vagal trunk",
+      "synonyms": [],
+      "definition": "Formed mainly by fibres of the right vagus. Passes on the back of the oesophagus and gives a coeliac branch (to the coeliac plexus and the midgut) and posterior gastric branches. A small high branch to the fundus (the 'criminal nerve' of Grassi) can be missed at vagotomy.",
+      "roots": "Mainly right vagus nerve",
+      "territory": "Posterior stomach; through the coeliac branch, the midgut as far as the left colic flexure"
+    },
+    {
+      "id": "tunica_mucosa",
+      "type": "layer",
+      "name_la": "Tunica mucosa",
+      "name_en": "Mucosa",
+      "synonyms": [
+        "Mucous membrane"
+      ],
+      "definition": "Innermost layer of the gut wall: epithelium, lamina propria and the lamina muscularis mucosae."
+    },
+    {
+      "id": "villi_intestinales",
+      "type": "organ_part",
+      "name_la": "Villi intestinales",
+      "name_en": "Intestinal villi",
+      "synonyms": [],
+      "definition": "Finger-like projections of the small-intestinal mucosa that, with the circular folds and microvilli, multiply the absorptive surface."
+    },
+    {
+      "id": "lamina_muscularis_mucosae",
+      "type": "layer",
+      "name_la": "Lamina muscularis mucosae",
+      "name_en": "Muscularis mucosae",
+      "synonyms": [],
+      "definition": "Thin smooth-muscle sheet at the base of the mucosa. A cancer that crosses it into the submucosa can reach lymphatics, which is why depth of invasion matters for local excision."
+    },
+    {
+      "id": "tela_submucosa",
+      "type": "layer",
+      "name_la": "Tela submucosa",
+      "name_en": "Submucosa",
+      "synonyms": [],
+      "definition": "Strong layer of connective tissue with larger vessels, lymphatics and the submucosal plexus. It holds sutures best and is the layer that must be included in a sound anastomosis."
+    },
+    {
+      "id": "plexus_submucosus",
+      "type": "nerve",
+      "name_la": "Plexus submucosus",
+      "name_en": "Submucosal plexus",
+      "synonyms": [
+        "Meissner's plexus"
+      ],
+      "definition": "Enteric ganglia and fibres in the submucosa that control secretion and local blood flow; absent in Hirschsprung disease, which is diagnosed on a submucosal (rectal suction) biopsy."
+    },
+    {
+      "id": "stratum_circulare",
+      "type": "layer",
+      "name_la": "Stratum circulare tunicae muscularis",
+      "name_en": "Circular muscle layer",
+      "synonyms": [
+        "Inner circular layer"
+      ],
+      "definition": "Inner layer of the muscularis propria; thickened as the pyloric sphincter and the internal anal sphincter.",
+      "short_la": "Stratum circulare"
+    },
+    {
+      "id": "plexus_myentericus",
+      "type": "nerve",
+      "name_la": "Plexus myentericus",
+      "name_en": "Myenteric plexus",
+      "synonyms": [
+        "Auerbach's plexus"
+      ],
+      "definition": "Enteric ganglia between the circular and longitudinal muscle layers that coordinate peristalsis. Derived from vagal and sacral neural crest cells."
+    },
+    {
+      "id": "stratum_longitudinale",
+      "type": "layer",
+      "name_la": "Stratum longitudinale tunicae muscularis",
+      "name_en": "Longitudinal muscle layer",
+      "synonyms": [
+        "Outer longitudinal layer"
+      ],
+      "definition": "Outer layer of the muscularis propria; in the colon gathered into the three taeniae coli.",
+      "short_la": "Stratum longitudinale"
+    },
+    {
+      "id": "intestinum_anterius",
+      "type": "embryonic_tissue",
+      "name_la": "Intestinum anterius",
+      "name_en": "Foregut",
+      "synonyms": [],
+      "definition": "Part of the primitive gut cranial to the liver bud and the midgut, supplied by the coeliac trunk in the abdomen.",
+      "embryology": {
+        "germ_layer": "Endoderm (epithelium and glands); splanchnic mesoderm (muscle, connective tissue, serosa)",
+        "origin": "Cranial part of the gut tube formed by cephalocaudal and lateral folding",
+        "becomes": "Pharynx, oesophagus, stomach, duodenum as far as the major papilla, liver, biliary tree and pancreas (and, from the pharynx, the respiratory tract)",
+        "anomalies": "Oesophageal atresia and tracheo-oesophageal fistula, duodenal atresia and stenosis, annular pancreas"
+      }
+    },
+    {
+      "id": "intestinum_medium",
+      "type": "embryonic_tissue",
+      "name_la": "Intestinum medium",
+      "name_en": "Midgut",
+      "synonyms": [],
+      "definition": "Part of the primitive gut that communicates with the yolk sac through the vitelline duct; supplied by the superior mesenteric artery.",
+      "embryology": {
+        "germ_layer": "Endoderm (epithelium); splanchnic mesoderm (wall)",
+        "origin": "Middle part of the gut tube, open to the yolk sac at first",
+        "becomes": "Duodenum distal to the major papilla, jejunum, ileum, caecum, appendix, ascending colon and the proximal two-thirds of the transverse colon",
+        "anomalies": "Malrotation and volvulus, omphalocele, Meckel's diverticulum and other vitelline remnants, jejunoileal atresia"
+      }
+    },
+    {
+      "id": "intestinum_posterius",
+      "type": "embryonic_tissue",
+      "name_la": "Intestinum posterius",
+      "name_en": "Hindgut",
+      "synonyms": [],
+      "definition": "Caudal part of the primitive gut, ending in the cloaca; supplied by the inferior mesenteric artery.",
+      "embryology": {
+        "germ_layer": "Endoderm (epithelium); splanchnic mesoderm (wall)",
+        "origin": "Caudal part of the gut tube; its terminal part, the cloaca, is divided by the urorectal septum",
+        "becomes": "Distal third of the transverse colon, descending and sigmoid colon, rectum, upper anal canal (above the pectinate line); also the epithelium of the bladder and urethra from the cloaca",
+        "anomalies": "Hirschsprung disease (failure of neural crest colonisation), anorectal malformations, rectourethral and rectovaginal fistulas"
+      }
+    },
+    {
+      "id": "ansa_umbilicalis",
+      "type": "embryonic_tissue",
+      "name_la": "Ansa umbilicalis intestini",
+      "name_en": "Primary intestinal loop",
+      "synonyms": [
+        "Midgut loop",
+        "Umbilical loop"
+      ],
+      "definition": "Hairpin loop of midgut suspended on the dorsal mesentery, with the superior mesenteric artery as its axis and the vitelline duct at its apex.",
+      "embryology": {
+        "germ_layer": "Endoderm and splanchnic mesoderm",
+        "origin": "Rapid elongation of the midgut in week 5",
+        "becomes": "Cranial limb: distal duodenum, jejunum, most of the ileum. Caudal limb: terminal ileum, caecum, appendix, ascending colon, proximal two-thirds of the transverse colon",
+        "anomalies": "Non-rotation, malrotation, reversed rotation; failure to return (omphalocele)"
+      },
+      "review_notes": [
+        "Latin per Terminologia Embryologica uncertain ('Ansa umbilicalis intestini'); reviewer to confirm."
+      ]
+    },
+    {
+      "id": "crus_craniale_ansae",
+      "type": "embryonic_tissue",
+      "name_la": "Crus craniale ansae umbilicalis",
+      "name_en": "Cranial limb of the midgut loop",
+      "synonyms": [
+        "Prearterial limb"
+      ],
+      "definition": "Limb of the primary intestinal loop above (cranial to) the superior mesenteric artery. Elongates fastest and forms the jejunal and ileal coils.",
+      "short_la": "Crus craniale",
+      "short_en": "Cranial limb",
+      "embryology": {
+        "germ_layer": "Endoderm and splanchnic mesoderm",
+        "origin": "Primary intestinal loop",
+        "becomes": "Distal duodenum, jejunum and most of the ileum"
+      },
+      "review_notes": [
+        "Latin per Terminologia Embryologica uncertain; reviewer to confirm."
+      ]
+    },
+    {
+      "id": "crus_caudale_ansae",
+      "type": "embryonic_tissue",
+      "name_la": "Crus caudale ansae umbilicalis",
+      "name_en": "Caudal limb of the midgut loop",
+      "synonyms": [
+        "Postarterial limb"
+      ],
+      "definition": "Limb of the primary intestinal loop below (caudal to) the superior mesenteric artery; carries the caecal bud.",
+      "short_la": "Crus caudale",
+      "short_en": "Caudal limb",
+      "embryology": {
+        "germ_layer": "Endoderm and splanchnic mesoderm",
+        "origin": "Primary intestinal loop",
+        "becomes": "Terminal ileum, caecum, appendix, ascending colon and the proximal two-thirds of the transverse colon"
+      },
+      "review_notes": [
+        "Latin per Terminologia Embryologica uncertain; reviewer to confirm."
+      ]
+    },
+    {
+      "id": "ductus_omphaloentericus",
+      "type": "embryonic_tissue",
+      "name_la": "Ductus omphaloentericus",
+      "name_en": "Vitelline duct",
+      "synonyms": [
+        "Omphalomesenteric duct",
+        "Ductus vitellinus",
+        "Yolk stalk"
+      ],
+      "definition": "Connection between the apex of the midgut loop and the yolk sac. Normally obliterates and disappears by about week 7–10.",
+      "embryology": {
+        "germ_layer": "Endoderm",
+        "origin": "Narrowing connection between midgut and yolk sac during folding",
+        "becomes": "Normally nothing",
+        "anomalies": "Meckel's diverticulum (commonest), vitelline fistula (umbilical discharge of bowel content), vitelline cyst, fibrous band from ileum to umbilicus"
+      },
+      "review_notes": [
+        "Timing of obliteration differs between texts."
+      ]
+    },
+    {
+      "id": "funiculus_umbilicalis",
+      "type": "embryonic_tissue",
+      "name_la": "Funiculus umbilicalis",
+      "name_en": "Umbilical cord",
+      "synonyms": [],
+      "definition": "Connects the fetus to the placenta. In weeks 6 to 10 its proximal part contains the physiologically herniated midgut loop within the extraembryonic coelom.",
+      "embryology": {
+        "germ_layer": "Extraembryonic mesoderm and amnion covering",
+        "origin": "Connecting stalk and yolk stalk enclosed by the amnion",
+        "becomes": "Cord with two umbilical arteries and one umbilical vein in Wharton's jelly",
+        "anomalies": "Omphalocele: bowel remains in the base of the cord inside a membrane"
+      }
+    },
+    {
+      "id": "splen",
+      "type": "organ",
+      "name_la": "Splen",
+      "name_en": "Spleen",
+      "synonyms": [
+        "Lien"
+      ],
+      "definition": "Lymphoid organ in the left hypochondrium behind ribs 9–11, attached by the gastrosplenic and splenorenal ligaments; supplied by the splenic artery."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_gi_stomach_parts",
+      "text": "Parts of the stomach: cardia around the oesophageal opening; fundus above a horizontal plane through the cardia; body; pyloric part (antrum, pyloric canal, pylorus). The angular incisure on the lesser curvature marks the junction of body and pyloric part."
+    },
+    {
+      "id": "f_gi_his",
+      "text": "The acute angle between the abdominal oesophagus and the fundus (cardial notch, angle of His) contributes to the antireflux barrier together with the lower oesophageal sphincter and the diaphragmatic crura."
+    },
+    {
+      "id": "f_gi_pylorus_l1",
+      "text": "The pylorus lies at about L1, just right of the midline, on the transpyloric plane in the supine patient; the prepyloric vein (of Mayo) marks it at operation."
+    },
+    {
+      "id": "f_gi_cells",
+      "text": "Parietal cells (acid and intrinsic factor) and chief cells (pepsinogen) lie mainly in the fundus and body; gastrin-secreting G cells lie in the antrum."
+    },
+    {
+      "id": "f_gi_duod_parts",
+      "text": "Duodenum, about 25 cm: superior part at L1, descending part to the right of L1–L3, horizontal part across L3, ascending part up to the duodenojejunal flexure at L2."
+    },
+    {
+      "id": "f_gi_duod_retro",
+      "text": "Only the first 2–3 cm of the duodenum (the ampulla or cap) has a mesentery and is mobile; the rest of the duodenum is retroperitoneal.",
+      "review_notes": [
+        "The peritoneum unit (f_per_retro) simplifies this to 'the first part is intraperitoneal'; Moore states only the first ~2 cm is mobile. Harmonise the two."
+      ]
+    },
+    {
+      "id": "f_gi_papilla",
+      "text": "The bile duct and main pancreatic duct open at the major duodenal papilla on the posteromedial wall of the descending part; the accessory pancreatic duct opens at the minor papilla a little proximal to it."
+    },
+    {
+      "id": "f_gi_d1_posterior",
+      "text": "Behind the first part of the duodenum lie the gastroduodenal artery, the bile duct and the portal vein."
+    },
+    {
+      "id": "f_gi_d2_relations",
+      "text": "The descending part of the duodenum lies in front of the right kidney and renal hilum, beside the head of the pancreas, and is crossed in front by the transverse colon and its mesocolon."
+    },
+    {
+      "id": "f_gi_d3_relations",
+      "text": "The horizontal part of the duodenum lies between the superior mesenteric artery and vein in front and the IVC and aorta behind."
+    },
+    {
+      "id": "f_gi_dj_flexure",
+      "text": "The duodenojejunal flexure lies left of L2, held by the suspensory muscle of the duodenum (ligament of Treitz); it is the landmark for the start of the jejunum, and the inferior mesenteric vein runs just to its left."
+    },
+    {
+      "id": "f_gi_duod_blood",
+      "text": "The duodenum is supplied by the pancreaticoduodenal arcades: superior arteries from the gastroduodenal artery (coeliac trunk) and inferior arteries from the SMA, a collateral route between the two territories."
+    },
+    {
+      "id": "f_gi_jej_vs_il",
+      "text": "Jejunum: wider, thicker, redder, tall dense circular folds, long vasa recta, one or two rows of arcades, little mesenteric fat with clear windows. Ileum: narrower, paler, sparse folds, short vasa recta, many rows of arcades, fatty mesentery, aggregated lymphoid nodules."
+    },
+    {
+      "id": "f_gi_terminal_ileum",
+      "text": "The terminal ileum absorbs vitamin B12 (bound to intrinsic factor) and bile salts; resection or disease there causes B12 deficiency and bile-salt diarrhoea."
+    },
+    {
+      "id": "f_gi_colon_features",
+      "text": "Taeniae coli, haustra and omental appendices distinguish the colon from small bowel; the rectum has none of them."
+    },
+    {
+      "id": "f_gi_taeniae_appendix",
+      "text": "The three taeniae coli converge on the base of the appendix, so following them along the caecum leads to the appendix whatever its position."
+    },
+    {
+      "id": "f_gi_appendix_position",
+      "text": "The base of the appendix is constant on the posteromedial caecum, but its tip varies: retrocaecal is most common, then pelvic; a retrocaecal appendix gives less anterior tenderness and may irritate psoas.",
+      "review_notes": [
+        "Frequencies of appendix positions vary between cadaveric, operative and imaging series; no percentage is given on purpose."
+      ]
+    },
+    {
+      "id": "f_gi_colon_peritoneum",
+      "text": "Transverse and sigmoid colon have mesocolons and are mobile; ascending and descending colon are secondarily retroperitoneal; the caecum is usually intraperitoneal but has no true mesentery."
+    },
+    {
+      "id": "f_gi_flexures",
+      "text": "The left colic (splenic) flexure is higher and more posterior than the right, tied to the diaphragm by the phrenicocolic ligament and close to the spleen, which can be torn when the flexure is mobilised."
+    },
+    {
+      "id": "f_gi_ileal_papilla",
+      "text": "When the ileal papilla (ileocaecal valve) is competent, a distal colonic obstruction forms a closed loop; the caecum, the widest part, has the highest wall tension (Laplace) and perforates first."
+    },
+    {
+      "id": "f_gi_coeliac_branches",
+      "text": "The coeliac trunk arises from the aorta at T12 and divides into the left gastric, splenic and common hepatic arteries."
+    },
+    {
+      "id": "f_gi_lesser_curve_arts",
+      "text": "The lesser curvature is supplied by the left gastric artery (from the coeliac trunk) and the right gastric artery (usually from the hepatic artery proper), which anastomose in the lesser omentum."
+    },
+    {
+      "id": "f_gi_greater_curve_arts",
+      "text": "The greater curvature is supplied by the right gastro-omental artery (from the gastroduodenal) and the left gastro-omental artery (from the splenic); the fundus by the short gastric arteries (from the splenic)."
+    },
+    {
+      "id": "f_gi_gda",
+      "text": "The gastroduodenal artery arises from the common hepatic artery, passes behind the first part of the duodenum and divides into the right gastro-omental and superior pancreaticoduodenal arteries."
+    },
+    {
+      "id": "f_gi_aberrant_lha",
+      "text": "An aberrant or replaced left hepatic artery may arise from the left gastric artery and cross the upper lesser omentum to the liver; it should be looked for before the lesser omentum or left gastric artery is divided."
+    },
+    {
+      "id": "f_gi_stomach_collaterals",
+      "text": "The stomach has four named arteries along its curvatures plus short gastric and often posterior gastric arteries, so it survives division of several of them; this is what allows it to be mobilised as a conduit."
+    },
+    {
+      "id": "f_gi_sma_origin",
+      "text": "The SMA arises from the aorta at L1 behind the neck of the pancreas, then runs in front of the left renal vein, the uncinate process and the third part of the duodenum into the root of the mesentery."
+    },
+    {
+      "id": "f_gi_sma_branches",
+      "text": "SMA branches: inferior pancreaticoduodenal, 15–18 jejunal and ileal arteries from its left side, and the middle colic, right colic and ileocolic arteries from its right side."
+    },
+    {
+      "id": "f_gi_ima_branches",
+      "text": "The IMA arises at L3 and gives the left colic artery, two to four sigmoid arteries, and continues as the superior rectal artery over the left common iliac vessels."
+    },
+    {
+      "id": "f_gi_territories",
+      "text": "Foregut, midgut and hindgut are supplied by the coeliac trunk, SMA and IMA. The foregut ends just beyond the major duodenal papilla; the midgut ends at the junction of the proximal two-thirds and distal third of the transverse colon; the hindgut ends at the pectinate line."
+    },
+    {
+      "id": "f_gi_marginal",
+      "text": "The marginal artery runs along the mesenteric border of the colon linking all colic arteries; it is weakest at the splenic flexure (Griffiths' point) and at the rectosigmoid (Sudeck's point)."
+    },
+    {
+      "id": "f_gi_riolan",
+      "text": "The arc of Riolan (meandering mesenteric artery) is an inconstant channel near the root of the mesocolon between the middle colic and left colic arteries; it enlarges when the SMA or IMA is narrowed."
+    },
+    {
+      "id": "f_gi_ileocolic_constant",
+      "text": "The ileocolic artery is constant; the right colic artery is inconsistent and often arises from the ileocolic or middle colic artery."
+    },
+    {
+      "id": "f_gi_appendicular_end",
+      "text": "The appendicular artery is an end artery in the free edge of the mesoappendix, so its thrombosis in appendicitis leads to gangrene and perforation."
+    },
+    {
+      "id": "f_gi_portal_formation",
+      "text": "The portal vein is formed behind the neck of the pancreas by the superior mesenteric and splenic veins; the inferior mesenteric vein usually joins the splenic vein."
+    },
+    {
+      "id": "f_gi_portosystemic",
+      "text": "Portosystemic anastomoses: left gastric with oesophageal veins draining to the azygos (oesophageal varices); paraumbilical with abdominal wall veins (caput medusae); superior rectal with middle and inferior rectal veins (anorectal varices); retroperitoneal veins of the colon with lumbar and renal veins."
+    },
+    {
+      "id": "f_gi_lymph_follow_arteries",
+      "text": "Gut lymph follows the arteries to coeliac, superior mesenteric and inferior mesenteric pre-aortic nodes, then to the cisterna chyli. Colonic nodes run epicolic, paracolic, intermediate and central (at the origin of the vessel)."
+    },
+    {
+      "id": "f_gi_vagal_trunks",
+      "text": "Because the stomach rotates, the anterior vagal trunk is formed mainly by the left vagus and the posterior trunk mainly by the right."
+    },
+    {
+      "id": "f_gi_vagal_branches",
+      "text": "The anterior vagal trunk gives a hepatic branch and the anterior nerve of the lesser curvature (Latarjet); the posterior trunk gives a coeliac branch and the posterior nerve of the lesser curvature. Each nerve of Latarjet ends in a 'crow's foot' to the antrum and pylorus."
+    },
+    {
+      "id": "f_gi_vagus_extent",
+      "text": "Vagal parasympathetic supply reaches the gut as far as about the left colic flexure; beyond it, the hindgut receives parasympathetic fibres from the pelvic splanchnic nerves (S2–S4)."
+    },
+    {
+      "id": "f_gi_sympathetic",
+      "text": "Sympathetic supply reaches the gut through the thoracic splanchnic nerves (greater T5–T9, lesser T10–T11, least T12) and lumbar splanchnic nerves via the pre-aortic ganglia; visceral pain fibres travel back with them.",
+      "review_notes": [
+        "Segmental ranges of the splanchnic nerves vary slightly between texts (e.g. greater T5–T9 or T5–T10)."
+      ]
+    },
+    {
+      "id": "f_gi_stomach_bed",
+      "text": "Stomach bed (behind the lesser sac): left crus and dome of the diaphragm, spleen, left suprarenal gland, upper left kidney, splenic artery, body of the pancreas and transverse mesocolon."
+    },
+    {
+      "id": "f_gi_levels",
+      "text": "Vertebral levels: coeliac trunk T12, superior mesenteric artery L1, inferior mesenteric artery L3, aortic bifurcation L4."
+    },
+    {
+      "id": "f_gi_rotation_first90",
+      "text": "During physiological herniation the midgut loop rotates 90° anticlockwise (seen from the front) around the SMA, bringing the cranial limb to the right and the caudal limb to the left."
+    },
+    {
+      "id": "f_gi_return_order",
+      "text": "When the midgut returns in about week 10, the small intestine returns first, passing behind the SMA to the left; the caecum returns last, lies under the liver and then descends to the right iliac fossa."
+    },
+    {
+      "id": "f_gi_duod_behind_sma",
+      "text": "The 270° rotation leaves the third part of the duodenum behind the SMA and the transverse colon in front of it."
+    },
+    {
+      "id": "f_gi_limbs_fate",
+      "text": "The cranial limb of the midgut loop forms the distal duodenum, jejunum and most of the ileum; the caudal limb forms the terminal ileum, caecum, appendix, ascending colon and proximal two-thirds of the transverse colon."
+    },
+    {
+      "id": "f_gi_fixation",
+      "text": "After rotation the mesenteries of the ascending and descending colon fuse with the posterior parietal peritoneum (fusion fascia of Toldt), and the root of the mesentery comes to run obliquely from the duodenojejunal flexure to the right iliac fossa."
+    },
+    {
+      "id": "f_gi_germ_layers",
+      "text": "Gut epithelium and glands come from endoderm; smooth muscle, connective tissue and serosa from splanchnic mesoderm; enteric neurons and glia from neural crest."
+    },
+    {
+      "id": "f_gi_recanalisation",
+      "text": "In weeks 5 to 6 the duodenal lumen is filled by proliferating epithelium and is normally recanalised over the following weeks."
+    },
+    {
+      "id": "f_gi_cloaca",
+      "text": "The urorectal septum divides the cloaca into the anorectal canal behind and the urogenital sinus in front; the pectinate line roughly marks the junction of hindgut endoderm and ectoderm of the anal pit."
+    },
+    {
+      "id": "f_gi_malrotation",
+      "text": "In malrotation the caecum stays high on the right, Ladd's bands run from it across the duodenum to the right abdominal wall, and the small-bowel mesentery has a narrow base around the SMA that can twist (midgut volvulus)."
+    },
+    {
+      "id": "f_gi_bilious_vomit",
+      "text": "Bilious vomiting in a neonate is malrotation with volvulus until proven otherwise; an urgent upper GI contrast study shows the duodenojejunal flexure failing to reach left of the spine, and volvulus is a surgical emergency."
+    },
+    {
+      "id": "f_gi_ladd",
+      "text": "Ladd procedure: untwist the volvulus anticlockwise, divide Ladd's bands, widen the base of the mesentery, place the small bowel on the right and the colon on the left, and remove the appendix."
+    },
+    {
+      "id": "f_gi_duod_atresia",
+      "text": "Duodenal atresia results from failed recanalisation; it presents with a 'double bubble' and polyhydramnios, vomiting is bilious when the block lies distal to the papilla, and it is associated with Down syndrome."
+    },
+    {
+      "id": "f_gi_jejunal_atresia",
+      "text": "Jejunal and ileal atresias are caused by an intrauterine vascular accident (mesenteric ischaemia), not by failed recanalisation."
+    },
+    {
+      "id": "f_gi_meckel",
+      "text": "Meckel's diverticulum, the persistent vitelline duct, lies on the antimesenteric border of the ileum; ectopic gastric mucosa can ulcerate and bleed, typically painless rectal bleeding in a young child, shown by a technetium-99m pertechnetate scan."
+    },
+    {
+      "id": "f_gi_omphalocele_gastroschisis",
+      "text": "Omphalocele: bowel stays in the base of the cord inside a membranous sac; associated chromosomal and cardiac anomalies are common. Gastroschisis: a body wall defect usually right of the cord with no sac; associated anomalies are uncommon apart from intestinal atresia."
+    },
+    {
+      "id": "f_gi_hirschsprung",
+      "text": "Hirschsprung disease: neural crest cells fail to colonise the distal bowel, leaving an aganglionic segment that always includes the rectum and cannot relax; delayed passage of meconium; diagnosed by rectal suction biopsy showing no ganglion cells in the submucosal plexus."
+    },
+    {
+      "id": "f_gi_pyloric_stenosis",
+      "text": "Infantile hypertrophic pyloric stenosis: typically at 3–6 weeks, projectile non-bilious vomiting, a palpable 'olive', hypochloraemic hypokalaemic metabolic alkalosis; treated by pyloromyotomy after correcting fluids and electrolytes.",
+      "review_notes": [
+        "Pyloric stenosis is not a classic embryological anomaly (the pylorus is normal at birth); it is placed in the development lesson because of its age group. Move if preferred."
+      ]
+    },
+    {
+      "id": "f_gi_du_bleed",
+      "text": "Duodenal ulcers lie mostly in the duodenal cap: a posterior ulcer erodes the gastroduodenal artery and bleeds; an anterior ulcer perforates into the peritoneal cavity."
+    },
+    {
+      "id": "f_gi_gu_site",
+      "text": "Benign gastric ulcers occur most often on the lesser curvature near the angular incisure; bleeding comes from branches of the left (or right) gastric artery."
+    },
+    {
+      "id": "f_gi_ami",
+      "text": "An SMA embolus usually lodges a few centimetres beyond the origin, often past the middle colic artery, so the proximal jejunum and part of the transverse colon may be spared; thrombosis at the origin threatens the whole midgut.",
+      "review_notes": [
+        "The usual lodging site is given in sources as 3–10 cm beyond the origin; wording kept qualitative."
+      ]
+    },
+    {
+      "id": "f_gi_ischaemic_colitis",
+      "text": "Ischaemic colitis favours the watershed areas, the splenic flexure and the rectosigmoid, where the marginal artery is weakest."
+    },
+    {
+      "id": "f_gi_sigmoid_volvulus",
+      "text": "Sigmoid volvulus needs a long sigmoid mesocolon with a narrow base; the plain film shows a 'coffee bean'; without peritonitis it is first decompressed endoscopically."
+    },
+    {
+      "id": "f_gi_caecal_volvulus",
+      "text": "Caecal volvulus occurs when the caecum and ascending colon are poorly fixed to the posterior wall; it is not reliably reduced endoscopically and is usually treated by right hemicolectomy."
+    },
+    {
+      "id": "f_gi_diverticula",
+      "text": "Colonic diverticula are pulsion herniations of mucosa through the circular muscle where the vasa recta enter, between the taeniae; they are commonest in the sigmoid and spare the rectum."
+    },
+    {
+      "id": "f_gi_smas",
+      "text": "Superior mesenteric artery syndrome: after rapid weight loss the angle between SMA and aorta narrows and compresses the third part of the duodenum, causing proximal obstruction."
+    },
+    {
+      "id": "f_gi_midline_upper",
+      "text": "An upper midline laparotomy passes through skin, subcutaneous fat, linea alba, transversalis fascia, extraperitoneal fat and parietal peritoneum."
+    },
+    {
+      "id": "f_gi_gda_ligation",
+      "text": "A bleeding posterior duodenal ulcer is controlled through a duodenotomy by under-running the gastroduodenal artery with sutures above and below the ulcer and a U-stitch for its transverse pancreatic branch."
+    },
+    {
+      "id": "f_gi_hsv",
+      "text": "Highly selective (parietal cell) vagotomy divides the vagal branches to the fundus and body but keeps the nerves of Latarjet and their crow's foot to the antrum and pylorus, so emptying is preserved; truncal vagotomy denervates the pylorus and needs a drainage procedure."
+    },
+    {
+      "id": "f_gi_conduit",
+      "text": "For an oesophagectomy the stomach is tubularised on the right gastro-omental artery; the left gastric and short gastric arteries are divided and the gastro-omental arcade must be preserved."
+    },
+    {
+      "id": "f_gi_right_hemi",
+      "text": "In right hemicolectomy the ileocolic vessels, the right colic vessels where present and the right branch of the middle colic vessels are divided close to their origin; in an extended resection the middle colic trunk is divided."
+    },
+    {
+      "id": "f_gi_right_hemi_danger",
+      "text": "Structures to protect in right colonic mobilisation: the second and third parts of the duodenum, the pancreatic head, the right ureter and gonadal vessels, and the gastrocolic trunk of Henle at the lower border of the pancreas."
+    },
+    {
+      "id": "f_gi_cme",
+      "text": "Oncological colonic resection follows the embryological plane between mesocolon and retroperitoneum (complete mesocolic excision) and ligates the feeding vessels centrally to remove the central lymph nodes."
+    },
+    {
+      "id": "f_gi_left_ima",
+      "text": "A high tie of the IMA at its origin puts the superior hypogastric plexus and hypogastric nerves at risk (ejaculatory and bladder dysfunction); the left ureter and gonadal vessels must be identified before the pedicle is divided."
+    },
+    {
+      "id": "f_gi_splenic_flex_mob",
+      "text": "To bring the colon down to the pelvis, the splenic flexure is mobilised and the inferior mesenteric vein is divided at the lower border of the pancreas, just left of the duodenojejunal flexure."
+    },
+    {
+      "id": "f_gi_appendicectomy",
+      "text": "At appendicectomy the mesoappendix with the appendicular artery is divided before the base of the appendix is ligated and divided."
+    },
+    {
+      "id": "f_gi_submucosa",
+      "text": "The submucosa is the strongest layer of the bowel wall and holds sutures; every anastomotic suture must include it."
+    }
+  ],
+  "images": [
+    {
+      "id": "img_gi_stomach",
+      "kind": "schematic_svg",
+      "description": "Schematic anterior view of the stomach: oesophagus, cardia, cardial notch, fundus, body with a window onto the gastric folds, angular incisure, pyloric antrum, pyloric canal, pylorus, both curvatures and the duodenal ampulla.",
+      "candidate_sources": "Drawn in-house as SVG",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_gi_coeliac",
+      "kind": "schematic_svg",
+      "description": "Schematic anterior view of the coeliac trunk and the arteries of the stomach: left gastric, splenic, common hepatic, hepatic proper, gastroduodenal (behind the duodenum), right gastric, both gastro-omental and the short gastric arteries.",
+      "candidate_sources": "Drawn in-house as SVG",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_gi_duodenum",
+      "kind": "schematic_svg",
+      "description": "Schematic anterior view of the duodenal loop and its relations: four parts, pancreas, papillae, bile duct, gastroduodenal artery, superior mesenteric vessels crossing the third part, IVC, aorta, suspensory muscle and duodenojejunal flexure, with vertebral levels.",
+      "candidate_sources": "Drawn in-house as SVG",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_gi_jejunum_ileum",
+      "kind": "schematic_svg",
+      "description": "Schematic comparison of a loop of jejunum and a loop of ileum with their mesentery: arcades, vasa recta, mesenteric fat, circular folds and aggregated lymphoid nodules.",
+      "candidate_sources": "Drawn in-house as SVG",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_gi_colon",
+      "kind": "schematic_svg",
+      "description": "Schematic anterior view of the large intestine: caecum opened to show the ileal papilla, appendix with mesoappendix, colon segments and flexures, taeniae, haustra, omental appendices and rectum.",
+      "candidate_sources": "Drawn in-house as SVG",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_gi_mesenteric",
+      "kind": "schematic_svg",
+      "description": "Schematic anterior view of the superior and inferior mesenteric arteries and their branches to the intestine, with the marginal artery and the splenic-flexure watershed.",
+      "candidate_sources": "Drawn in-house as SVG",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_gi_portal",
+      "kind": "schematic_svg",
+      "description": "Schematic of the hepatic portal vein and its tributaries, with the main portosystemic anastomoses (oesophageal, paraumbilical, rectal).",
+      "candidate_sources": "Drawn in-house as SVG",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_gi_wall",
+      "kind": "schematic_svg",
+      "description": "Schematic section through the wall of the small intestine: villi, mucosa, muscularis mucosae, submucosa with submucosal plexus, circular muscle, myenteric plexus, longitudinal muscle and serosa.",
+      "candidate_sources": "Drawn in-house as SVG",
+      "status": "schematic drawn"
+    },
+    {
+      "id": "img_gi_rotation",
+      "kind": "schematic_svg",
+      "description": "Schematic of midgut rotation in four stages: the primary intestinal loop (left lateral view), physiological herniation after the first 90 degrees, return of the bowel, and the final position after 270 degrees (anterior views).",
+      "candidate_sources": "Drawn in-house as SVG",
+      "status": "schematic drawn"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "gi_l1",
+      "tier": 1,
+      "title": "The stomach",
+      "goal": "Name the parts, curvatures and wall of the stomach and where its cells lie."
+    },
+    {
+      "id": "gi_l2",
+      "tier": 1,
+      "title": "Duodenum, jejunum and ileum",
+      "goal": "Know the four parts of the duodenum and tell jejunum from ileum."
+    },
+    {
+      "id": "gi_l3",
+      "tier": 1,
+      "title": "The large intestine",
+      "goal": "Recognise the parts of the colon and the features that set it apart."
+    },
+    {
+      "id": "gi_l4",
+      "tier": 2,
+      "title": "Arteries of the stomach",
+      "goal": "Trace the coeliac trunk to every artery of the stomach."
+    },
+    {
+      "id": "gi_l5",
+      "tier": 2,
+      "title": "Mesenteric arteries",
+      "goal": "Know the branches of the superior and inferior mesenteric arteries and where they meet."
+    },
+    {
+      "id": "gi_l6",
+      "tier": 3,
+      "title": "Veins, lymph and nerves",
+      "goal": "Follow the portal tributaries, the portosystemic anastomoses and the vagal trunks."
+    },
+    {
+      "id": "gi_l7",
+      "tier": 3,
+      "title": "Relations of the duodenum",
+      "goal": "Know what lies behind and in front of each part of the duodenum and the stomach."
+    },
+    {
+      "id": "gi_dev",
+      "tier": 4,
+      "title": "Rotation and fixation",
+      "goal": "Explain the adult position of the gut from the rotation of the midgut loop."
+    },
+    {
+      "id": "gi_anom",
+      "tier": 4,
+      "title": "When gut development goes wrong",
+      "goal": "Link the common congenital anomalies to the step of development that failed."
+    },
+    {
+      "id": "gi_path",
+      "tier": 5,
+      "title": "Ulcers, ischaemia and twists",
+      "goal": "Predict bleeding, ischaemia and volvulus from the anatomy."
+    },
+    {
+      "id": "gi_surg",
+      "tier": 6,
+      "title": "Operations on stomach and bowel",
+      "goal": "Know the vessels, planes and danger points of common gastric and colonic operations."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gi_q001",
+      "lesson": "gi_l1",
+      "type": "explore",
+      "prompt": "The stomach from the front. Step through its parts.",
+      "image": "img_gi_stomach",
+      "stages": [
+        {
+          "highlight": [
+            "oesophagus",
+            "pars_cardiaca"
+          ],
+          "title": "Cardia",
+          "text": "The oesophagus enters at the cardia, left of the midline at about T11."
+        },
+        {
+          "highlight": [
+            "incisura_cardialis",
+            "fundus_gastricus"
+          ],
+          "title": "Fundus",
+          "text": "The fundus bulges above the level of the cardia. The sharp angle between it and the oesophagus is the cardial notch, part of the antireflux barrier."
+        },
+        {
+          "highlight": [
+            "corpus_gastricum",
+            "plicae_gastricae"
+          ],
+          "title": "Body",
+          "text": "The largest part. With the fundus it holds most parietal and chief cells. Its mucosa lies in longitudinal folds when empty."
+        },
+        {
+          "highlight": [
+            "curvatura_minor",
+            "incisura_angularis"
+          ],
+          "title": "Lesser curvature",
+          "text": "Short and concave, with the lesser omentum attached. Its sharp bend, the angular incisure, separates body from pyloric part."
+        },
+        {
+          "highlight": [
+            "antrum_pyloricum",
+            "canalis_pyloricus"
+          ],
+          "title": "Pyloric part",
+          "text": "Antrum, then the narrow pyloric canal. Antral G cells secrete gastrin."
+        },
+        {
+          "highlight": [
+            "pylorus",
+            "ampulla_duodeni"
+          ],
+          "title": "Pylorus",
+          "text": "The thick sphincter at about L1 opens into the duodenal ampulla, the mobile first 2–3 cm of the duodenum."
+        },
+        {
+          "highlight": [
+            "curvatura_major"
+          ],
+          "title": "Greater curvature",
+          "text": "Long and convex, carrying the greater omentum and the gastro-omental arteries."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "gi_q002",
+      "lesson": "gi_l1",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:fundus_gastricus}}.",
+      "image": "img_gi_stomach",
+      "target": "fundus_gastricus",
+      "explanation": "It lies above a horizontal plane through the cardia, under the left dome of the diaphragm, and usually holds the gas bubble.",
+      "tests": [
+        "fundus_gastricus.identify",
+        "f_gi_stomach_parts"
+      ]
+    },
+    {
+      "id": "gi_q003",
+      "lesson": "gi_l1",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:incisura_angularis}}.",
+      "image": "img_gi_stomach",
+      "target": "incisura_angularis",
+      "explanation": "The sharp bend on the lesser curvature where the body turns into the pyloric part.",
+      "tests": [
+        "incisura_angularis.identify",
+        "f_gi_stomach_parts"
+      ]
+    },
+    {
+      "id": "gi_q004",
+      "lesson": "gi_l1",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:antrum_pyloricum}}.",
+      "image": "img_gi_stomach",
+      "target": "antrum_pyloricum",
+      "explanation": "The wide first part of the pyloric part, distal to a line from the angular incisure to the greater curvature.",
+      "tests": [
+        "antrum_pyloricum.identify",
+        "f_gi_stomach_parts"
+      ]
+    },
+    {
+      "id": "gi_q005",
+      "lesson": "gi_l1",
+      "type": "order",
+      "prompt": "Put the parts in the order food passes through them.",
+      "items": [
+        "{{s:pars_cardiaca}}",
+        "{{s:corpus_gastricum}}",
+        "{{s:antrum_pyloricum}}",
+        "{{s:canalis_pyloricus}}",
+        "{{s:pylorus}}",
+        "{{s:ampulla_duodeni}}"
+      ],
+      "explanation": "The fundus lies above the cardia and is not on the direct path; food passes from body to antrum, through the narrow canal and the sphincter into the duodenal cap.",
+      "tests": [
+        "f_gi_stomach_parts"
+      ]
+    },
+    {
+      "id": "gi_q006",
+      "lesson": "gi_l1",
+      "type": "typed",
+      "prompt": "Give the Latin name of the body of the stomach.",
+      "answer_structure": "corpus_gastricum",
+      "explanation": "Corpus gastricum.",
+      "answer_language": "la",
+      "tests": [
+        "corpus_gastricum.name_la"
+      ]
+    },
+    {
+      "id": "gi_q007",
+      "lesson": "gi_l1",
+      "type": "mcq",
+      "prompt": "Where are most parietal cells found?",
+      "options": [
+        "In the fundus and body",
+        "In the pyloric antrum",
+        "In the cardia",
+        "In the pyloric canal"
+      ],
+      "correct": 0,
+      "explanation": "Acid comes from fundus and body. The antrum makes gastrin instead, which is why an antrectomy lowers acid output.",
+      "tests": [
+        "f_gi_cells"
+      ]
+    },
+    {
+      "id": "gi_q008",
+      "lesson": "gi_l1",
+      "type": "match",
+      "prompt": "Match each gastric cell to what it secretes.",
+      "pairs": [
+        [
+          "Parietal cell",
+          "Acid and intrinsic factor"
+        ],
+        [
+          "Chief cell",
+          "Pepsinogen"
+        ],
+        [
+          "G cell of the antrum",
+          "Gastrin"
+        ]
+      ],
+      "explanation": "After total gastrectomy intrinsic factor is lost, so vitamin B12 must be replaced for life.",
+      "tests": [
+        "f_gi_cells"
+      ]
+    },
+    {
+      "id": "gi_q009",
+      "lesson": "gi_l1",
+      "type": "mcq",
+      "prompt": "What does the acute angle between the abdominal oesophagus and the fundus contribute to?",
+      "options": [
+        "The antireflux barrier at the gastro-oesophageal junction",
+        "Emptying of the stomach into the duodenum",
+        "Secretion of intrinsic factor",
+        "Fixation of the stomach to the spleen"
+      ],
+      "correct": 0,
+      "explanation": "The cardial notch (angle of His) works with the lower oesophageal sphincter and the crura; it is lost when the junction slides up in a hiatus hernia.",
+      "tests": [
+        "f_gi_his",
+        "incisura_cardialis.identify"
+      ]
+    },
+    {
+      "id": "gi_q010",
+      "lesson": "gi_l1",
+      "type": "mcq",
+      "prompt": "In the supine patient the pylorus usually lies at which level?",
+      "options": [
+        "L1, on the transpyloric plane",
+        "T10, at the oesophageal hiatus",
+        "L3, at the umbilicus",
+        "T12, at the coeliac trunk"
+      ],
+      "correct": 0,
+      "explanation": "The transpyloric plane lies halfway between the jugular notch and the pubic symphysis. A small vein (of Mayo) on its front helps find it at operation.",
+      "tests": [
+        "f_gi_pylorus_l1",
+        "pylorus.identify"
+      ]
+    },
+    {
+      "id": "gi_q011",
+      "lesson": "gi_l2",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:pars_descendens_duodeni}}.",
+      "image": "img_gi_duodenum",
+      "target": "pars_descendens_duodeni",
+      "explanation": "It descends to the right of L1–L3 beside the head of the pancreas and carries the papillae.",
+      "tests": [
+        "pars_descendens_duodeni.identify",
+        "f_gi_duod_parts"
+      ]
+    },
+    {
+      "id": "gi_q012",
+      "lesson": "gi_l2",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:papilla_duodeni_major}}.",
+      "image": "img_gi_duodenum",
+      "target": "papilla_duodeni_major",
+      "explanation": "On the posteromedial wall of the descending part, where bile duct and main pancreatic duct open.",
+      "tests": [
+        "papilla_duodeni_major.identify",
+        "f_gi_papilla"
+      ]
+    },
+    {
+      "id": "gi_q013",
+      "lesson": "gi_l2",
+      "type": "order",
+      "prompt": "Put the parts of the duodenum in order, from the pylorus onward.",
+      "items": [
+        "Superior part, at L1",
+        "Descending part, right of L1–L3",
+        "Horizontal part, across L3",
+        "Ascending part, up to L2",
+        "{{s:flexura_duodenojejunalis}}"
+      ],
+      "explanation": "The C-shaped loop wraps around the head of the pancreas and ends at the duodenojejunal flexure, left of L2.",
+      "tests": [
+        "f_gi_duod_parts"
+      ]
+    },
+    {
+      "id": "gi_q014",
+      "lesson": "gi_l2",
+      "type": "mcq",
+      "prompt": "Which part of the duodenum has a mesentery and is mobile?",
+      "options": [
+        "The first 2–3 cm of the superior part (the duodenal cap)",
+        "The whole descending part",
+        "The horizontal part",
+        "The ascending part up to the flexure"
+      ],
+      "correct": 0,
+      "explanation": "The cap carries the lesser and greater omenta and moves with the pylorus; the rest of the duodenum is fixed retroperitoneally.",
+      "tests": [
+        "f_gi_duod_retro"
+      ]
+    },
+    {
+      "id": "gi_q015",
+      "lesson": "gi_l2",
+      "type": "mcq",
+      "prompt": "What opens at the {{s:papilla_duodeni_minor}}?",
+      "options": [
+        "The accessory pancreatic duct",
+        "The bile duct",
+        "The main pancreatic duct",
+        "The cystic duct"
+      ],
+      "correct": 0,
+      "explanation": "The minor papilla lies a little proximal to the major one. In pancreas divisum it drains most of the pancreas.",
+      "tests": [
+        "f_gi_papilla"
+      ]
+    },
+    {
+      "id": "gi_q016",
+      "lesson": "gi_l2",
+      "type": "sort",
+      "prompt": "Sort each feature to the part of the small intestine where it is typical.",
+      "categories": [
+        {
+          "id": "jej",
+          "label": "Jejunum"
+        },
+        {
+          "id": "il",
+          "label": "Ileum"
+        }
+      ],
+      "items": [
+        {
+          "text": "Long vasa recta",
+          "cat": "jej"
+        },
+        {
+          "text": "One or two rows of arcades",
+          "cat": "jej"
+        },
+        {
+          "text": "Tall, closely packed circular folds",
+          "cat": "jej"
+        },
+        {
+          "text": "Clear windows in the mesentery",
+          "cat": "jej"
+        },
+        {
+          "text": "Short vasa recta",
+          "cat": "il"
+        },
+        {
+          "text": "Many rows of arcades",
+          "cat": "il"
+        },
+        {
+          "text": "Fatty mesentery",
+          "cat": "il"
+        },
+        {
+          "text": "Aggregated lymphoid nodules",
+          "cat": "il"
+        }
+      ],
+      "explanation": "Proximal to distal, the vasa recta get shorter, the arcades multiply and the mesentery fills with fat.",
+      "tests": [
+        "f_gi_jej_vs_il"
+      ]
+    },
+    {
+      "id": "gi_q017",
+      "lesson": "gi_l2",
+      "type": "identify_image",
+      "prompt": "Two loops of small bowel are held up at operation. Tap the loop of {{s:ileum}}.",
+      "image": "img_gi_jejunum_ileum",
+      "target": "ileum",
+      "explanation": "Loop B: narrower, with short vasa recta, many tiers of arcades, a fatty mesentery and a lymphoid patch on its antimesenteric wall.",
+      "tests": [
+        "ileum.identify",
+        "f_gi_jej_vs_il"
+      ]
+    },
+    {
+      "id": "gi_q018",
+      "lesson": "gi_l2",
+      "type": "mcq",
+      "prompt": "Which loss is expected after resection of the terminal ileum?",
+      "options": [
+        "Vitamin B12 and bile salt absorption",
+        "Iron absorption",
+        "Intrinsic factor secretion",
+        "Gastrin secretion"
+      ],
+      "correct": 0,
+      "explanation": "The terminal ileum takes up the B12–intrinsic factor complex and bile salts. Iron is absorbed mainly in the duodenum; intrinsic factor comes from the stomach.",
+      "tests": [
+        "f_gi_terminal_ileum"
+      ]
+    },
+    {
+      "id": "gi_q019",
+      "lesson": "gi_l2",
+      "type": "mcq",
+      "prompt": "At which level does the duodenojejunal flexure usually lie?",
+      "options": [
+        "Left of L2",
+        "Right of L1",
+        "Left of T12",
+        "Right of L3"
+      ],
+      "correct": 0,
+      "explanation": "On a contrast study the flexure must sit left of the spine at the level of the pylorus; a flexure right of the spine suggests malrotation.",
+      "tests": [
+        "f_gi_dj_flexure",
+        "f_gi_duod_parts"
+      ]
+    },
+    {
+      "id": "gi_q020",
+      "lesson": "gi_l3",
+      "type": "explore",
+      "prompt": "The large intestine from the front. Step through it.",
+      "image": "img_gi_colon",
+      "stages": [
+        {
+          "highlight": [
+            "caecum",
+            "papilla_ilealis"
+          ],
+          "title": "Caecum",
+          "text": "A blind pouch in the right iliac fossa. The terminal ileum opens into it at the ileal papilla."
+        },
+        {
+          "highlight": [
+            "appendix_vermiformis",
+            "mesoappendix"
+          ],
+          "title": "Appendix",
+          "text": "Its base sits where the taeniae meet; its tip varies. The mesoappendix carries the appendicular artery."
+        },
+        {
+          "highlight": [
+            "colon_ascendens",
+            "flexura_coli_dextra"
+          ],
+          "title": "Ascending colon",
+          "text": "Fixed to the posterior wall. It turns under the liver at the right colic flexure."
+        },
+        {
+          "highlight": [
+            "colon_transversum"
+          ],
+          "title": "Transverse colon",
+          "text": "Hangs on the transverse mesocolon, so it is mobile."
+        },
+        {
+          "highlight": [
+            "flexura_coli_sinistra",
+            "colon_descendens"
+          ],
+          "title": "Left colic flexure",
+          "text": "Higher and deeper than the right, near the spleen. The descending colon is fixed again."
+        },
+        {
+          "highlight": [
+            "colon_sigmoideum",
+            "rectum"
+          ],
+          "title": "Sigmoid and rectum",
+          "text": "The sigmoid loops on its mesocolon. At the rectosigmoid the taeniae spread out, so the rectum has none."
+        },
+        {
+          "highlight": [
+            "taeniae_coli",
+            "haustra_coli",
+            "appendices_omentales"
+          ],
+          "title": "Features of the colon",
+          "text": "Taeniae, haustra and fatty omental appendices tell colon from small bowel at a glance."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "gi_q021",
+      "lesson": "gi_l3",
+      "type": "identify_image",
+      "prompt": "Tap one of the {{s:taeniae_coli}}.",
+      "image": "img_gi_colon",
+      "target": "taeniae_coli",
+      "explanation": "Three bands of longitudinal muscle, shorter than the wall, which gather it into haustra. All three converge on the base of the appendix.",
+      "tests": [
+        "taeniae_coli.identify",
+        "f_gi_colon_features",
+        "f_gi_taeniae_appendix"
+      ]
+    },
+    {
+      "id": "gi_q022",
+      "lesson": "gi_l3",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:flexura_coli_sinistra}}.",
+      "image": "img_gi_colon",
+      "target": "flexura_coli_sinistra",
+      "explanation": "It lies higher than the right flexure, at the lower pole of the spleen.",
+      "tests": [
+        "flexura_coli_sinistra.identify",
+        "f_gi_flexures"
+      ]
+    },
+    {
+      "id": "gi_q023",
+      "lesson": "gi_l3",
+      "type": "identify_image",
+      "prompt": "The caecum has been opened. Tap the {{s:papilla_ilealis}}.",
+      "image": "img_gi_colon",
+      "target": "papilla_ilealis",
+      "explanation": "The ileum projects into the caecum with two lips around its orifice; below it lies the opening of the appendix.",
+      "tests": [
+        "papilla_ilealis.identify",
+        "f_gi_ileal_papilla"
+      ]
+    },
+    {
+      "id": "gi_q024",
+      "lesson": "gi_l3",
+      "type": "sort",
+      "prompt": "Sort each part by its relation to the peritoneum.",
+      "categories": [
+        {
+          "id": "intra",
+          "label": "Has a mesentery, mobile"
+        },
+        {
+          "id": "retro",
+          "label": "Secondarily retroperitoneal"
+        }
+      ],
+      "items": [
+        {
+          "text": "{{s:colon_transversum}}",
+          "cat": "intra"
+        },
+        {
+          "text": "{{s:colon_sigmoideum}}",
+          "cat": "intra"
+        },
+        {
+          "text": "{{s:appendix_vermiformis}}",
+          "cat": "intra"
+        },
+        {
+          "text": "{{s:jejunum}}",
+          "cat": "intra"
+        },
+        {
+          "text": "{{s:colon_ascendens}}",
+          "cat": "retro"
+        },
+        {
+          "text": "{{s:colon_descendens}}",
+          "cat": "retro"
+        },
+        {
+          "text": "{{s:pars_descendens_duodeni}}",
+          "cat": "retro"
+        }
+      ],
+      "explanation": "Ascending colon, descending colon and most of the duodenum lost their mesentery when it fused with the posterior wall.",
+      "tests": [
+        "f_gi_colon_peritoneum",
+        "f_per_secondary",
+        "f_gi_duod_retro"
+      ]
+    },
+    {
+      "id": "gi_q025",
+      "lesson": "gi_l3",
+      "type": "mcq",
+      "prompt": "At laparotomy, which finding identifies a loop as colon rather than small bowel?",
+      "options": [
+        "Taeniae, haustra and omental appendices",
+        "A thicker wall than the stomach",
+        "A mesentery with vasa recta",
+        "Circular folds visible through the wall"
+      ],
+      "correct": 0,
+      "explanation": "Small bowel has a smooth outer surface; the colon has bands, sacculations and fat tags.",
+      "tests": [
+        "f_gi_colon_features"
+      ]
+    },
+    {
+      "id": "gi_q026",
+      "lesson": "gi_l3",
+      "type": "mcq",
+      "prompt": "Which position of the appendix tip is most common?",
+      "options": [
+        "Retrocaecal",
+        "Pelvic",
+        "Subcaecal",
+        "Pre-ileal"
+      ],
+      "correct": 0,
+      "explanation": "The base is constant; the tip varies. A retrocaecal appendix may give little anterior tenderness and irritate the psoas.",
+      "tests": [
+        "f_gi_appendix_position"
+      ]
+    },
+    {
+      "id": "gi_q027",
+      "lesson": "gi_l3",
+      "type": "mcq",
+      "context": "An 80-year-old man has three days of absolute constipation and a tender, distended abdomen. CT shows a stenosing sigmoid tumour and a caecum of 12 cm.",
+      "prompt": "A sigmoid cancer obstructs the colon and the ileal papilla is competent. Which part is most likely to perforate?",
+      "options": [
+        "The caecum",
+        "The sigmoid colon at the tumour",
+        "The terminal ileum",
+        "The transverse colon"
+      ],
+      "correct": 0,
+      "explanation": "The obstructed colon becomes a closed loop. By Laplace's law the widest segment, the caecum, has the highest wall tension.",
+      "tests": [
+        "f_gi_ileal_papilla"
+      ]
+    },
+    {
+      "id": "gi_q028",
+      "lesson": "gi_l3",
+      "type": "typed",
+      "prompt": "Give the Latin name of the appendix.",
+      "answer_structure": "appendix_vermiformis",
+      "explanation": "Appendix vermiformis.",
+      "answer_language": "la",
+      "tests": [
+        "appendix_vermiformis.name_la"
+      ]
+    },
+    {
+      "id": "gi_q029",
+      "lesson": "gi_l4",
+      "type": "explore",
+      "prompt": "The arteries of the stomach. Step through them.",
+      "image": "img_gi_coeliac",
+      "stages": [
+        {
+          "highlight": [
+            "truncus_coeliacus",
+            "aorta_abdominalis"
+          ],
+          "title": "Coeliac trunk",
+          "text": "A short trunk from the front of the aorta at T12. It divides into three."
+        },
+        {
+          "highlight": [
+            "a_gastrica_sinistra"
+          ],
+          "title": "Left gastric artery",
+          "text": "Rises to the cardia, gives oesophageal branches, then runs down the lesser curvature."
+        },
+        {
+          "highlight": [
+            "a_hepatica_communis",
+            "a_hepatica_propria",
+            "a_gastroduodenalis"
+          ],
+          "title": "Common hepatic artery",
+          "text": "Runs to the right and divides into the hepatic artery proper, up to the liver, and the gastroduodenal artery, down behind the duodenum."
+        },
+        {
+          "highlight": [
+            "a_gastrica_dextra"
+          ],
+          "title": "Right gastric artery",
+          "text": "Usually from the hepatic artery proper; meets the left gastric on the lesser curvature."
+        },
+        {
+          "highlight": [
+            "a_gastroomentalis_dextra",
+            "a_gastroomentalis_sinistra"
+          ],
+          "title": "Gastro-omental arcade",
+          "text": "Right from the gastroduodenal, left from the splenic, along the greater curvature in the omentum."
+        },
+        {
+          "highlight": [
+            "a_splenica",
+            "aa_gastricae_breves",
+            "splen"
+          ],
+          "title": "Splenic artery",
+          "text": "Runs behind the stomach to the spleen and gives the short gastric arteries to the fundus."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "gi_q030",
+      "lesson": "gi_l4",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:a_gastroduodenalis}}.",
+      "image": "img_gi_coeliac",
+      "target": "a_gastroduodenalis",
+      "explanation": "It descends from the common hepatic artery behind the first part of the duodenum.",
+      "tests": [
+        "a_gastroduodenalis.identify",
+        "f_gi_gda"
+      ]
+    },
+    {
+      "id": "gi_q031",
+      "lesson": "gi_l4",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:a_gastrica_sinistra}}.",
+      "image": "img_gi_coeliac",
+      "target": "a_gastrica_sinistra",
+      "explanation": "The smallest coeliac branch: up to the cardia, then down the lesser curvature.",
+      "tests": [
+        "a_gastrica_sinistra.identify",
+        "f_gi_lesser_curve_arts",
+        "f_gi_coeliac_branches"
+      ]
+    },
+    {
+      "id": "gi_q032",
+      "lesson": "gi_l4",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:aa_gastricae_breves}}.",
+      "image": "img_gi_coeliac",
+      "target": "aa_gastricae_breves",
+      "explanation": "They pass from the splenic artery in the gastrosplenic ligament to the fundus, and are divided in fundoplication and splenectomy.",
+      "tests": [
+        "aa_gastricae_breves.identify",
+        "f_gi_greater_curve_arts"
+      ]
+    },
+    {
+      "id": "gi_q033",
+      "lesson": "gi_l4",
+      "type": "match",
+      "prompt": "Match each artery to the vessel it comes from.",
+      "pairs": [
+        [
+          "{{s:a_gastrica_sinistra}}",
+          "{{s:truncus_coeliacus}}"
+        ],
+        [
+          "{{s:a_gastrica_dextra}}",
+          "{{s:a_hepatica_propria}}"
+        ],
+        [
+          "{{s:a_gastroomentalis_dextra}}",
+          "{{s:a_gastroduodenalis}}"
+        ],
+        [
+          "{{s:a_gastroomentalis_sinistra}}",
+          "{{s:a_splenica}}"
+        ]
+      ],
+      "explanation": "Two arteries run along each curvature and meet in the middle; every one of them ultimately comes from the coeliac trunk.",
+      "tests": [
+        "f_gi_lesser_curve_arts",
+        "f_gi_greater_curve_arts",
+        "f_gi_coeliac_branches"
+      ]
+    },
+    {
+      "id": "gi_q034",
+      "lesson": "gi_l4",
+      "type": "sort",
+      "prompt": "Sort the arteries by the part of the stomach they supply.",
+      "categories": [
+        {
+          "id": "lesser",
+          "label": "Lesser curvature"
+        },
+        {
+          "id": "greater",
+          "label": "Greater curvature"
+        },
+        {
+          "id": "fundus",
+          "label": "Fundus"
+        }
+      ],
+      "items": [
+        {
+          "text": "{{s:a_gastrica_sinistra}}",
+          "cat": "lesser"
+        },
+        {
+          "text": "{{s:a_gastrica_dextra}}",
+          "cat": "lesser"
+        },
+        {
+          "text": "{{s:a_gastroomentalis_dextra}}",
+          "cat": "greater"
+        },
+        {
+          "text": "{{s:a_gastroomentalis_sinistra}}",
+          "cat": "greater"
+        },
+        {
+          "text": "{{s:aa_gastricae_breves}}",
+          "cat": "fundus"
+        }
+      ],
+      "explanation": "The gastric arteries run in the lesser omentum, the gastro-omental arteries in the greater omentum, the short gastrics in the gastrosplenic ligament.",
+      "tests": [
+        "f_gi_lesser_curve_arts",
+        "f_gi_greater_curve_arts"
+      ]
+    },
+    {
+      "id": "gi_q035",
+      "lesson": "gi_l4",
+      "type": "mcq",
+      "prompt": "What are the three branches of the {{s:truncus_coeliacus}}?",
+      "options": [
+        "Left gastric, splenic and common hepatic arteries",
+        "Left gastric, right gastric and splenic arteries",
+        "Common hepatic, gastroduodenal and splenic arteries",
+        "Splenic, superior mesenteric and common hepatic arteries"
+      ],
+      "correct": 0,
+      "explanation": "The right gastric and gastroduodenal arteries are branches of the hepatic arteries, not of the trunk.",
+      "tests": [
+        "f_gi_coeliac_branches"
+      ]
+    },
+    {
+      "id": "gi_q036",
+      "lesson": "gi_l4",
+      "type": "mcq",
+      "context": "During a gastrectomy you open the upper lesser omentum.",
+      "prompt": "The left gastric artery gives off a sizeable branch that runs up through the lesser omentum towards the liver. What is it likely to be?",
+      "options": [
+        "An aberrant or replaced left hepatic artery",
+        "The right gastric artery",
+        "The cystic artery",
+        "A short gastric artery"
+      ],
+      "correct": 0,
+      "explanation": "If the left lobe depends on it, dividing it can make the left liver ischaemic, so it is looked for before the lesser omentum is opened.",
+      "tests": [
+        "f_gi_aberrant_lha"
+      ],
+      "review_notes": [
+        "Reported frequency of a left hepatic artery from the left gastric artery varies widely between series; no figure is given on purpose."
+      ]
+    },
+    {
+      "id": "gi_q037",
+      "lesson": "gi_l4",
+      "type": "typed",
+      "prompt": "Give the Latin name of the coeliac trunk.",
+      "answer_structure": "truncus_coeliacus",
+      "explanation": "Truncus coeliacus.",
+      "answer_language": "la",
+      "tests": [
+        "truncus_coeliacus.name_la"
+      ]
+    },
+    {
+      "id": "gi_q038",
+      "lesson": "gi_l4",
+      "type": "mcq",
+      "prompt": "Behind which part of the gut does the {{s:a_gastroduodenalis}} run?",
+      "options": [
+        "The first part of the duodenum",
+        "The pyloric antrum",
+        "The third part of the duodenum",
+        "The neck of the pancreas, in front of it"
+      ],
+      "correct": 0,
+      "explanation": "This is why a posterior ulcer in the duodenal cap can erode it and bleed heavily.",
+      "tests": [
+        "f_gi_gda",
+        "f_gi_d1_posterior"
+      ]
+    },
+    {
+      "id": "gi_q039",
+      "lesson": "gi_l5",
+      "type": "explore",
+      "prompt": "The arteries of the intestine. Step through them.",
+      "image": "img_gi_mesenteric",
+      "stages": [
+        {
+          "highlight": [
+            "a_mesenterica_superior",
+            "aorta_abdominalis"
+          ],
+          "title": "Superior mesenteric artery",
+          "text": "From the aorta at L1, behind the neck of the pancreas, then down through the root of the mesentery."
+        },
+        {
+          "highlight": [
+            "aa_jejunales_ileales"
+          ],
+          "title": "Jejunal and ileal arteries",
+          "text": "Fifteen to eighteen branches from its left side, forming arcades."
+        },
+        {
+          "highlight": [
+            "a_colica_media"
+          ],
+          "title": "Middle colic artery",
+          "text": "From its front, into the transverse mesocolon."
+        },
+        {
+          "highlight": [
+            "a_colica_dextra",
+            "a_ileocolica",
+            "a_appendicularis"
+          ],
+          "title": "Right colic and ileocolic",
+          "text": "The ileocolic is constant and gives the appendicular artery; the right colic is inconsistent."
+        },
+        {
+          "highlight": [
+            "a_mesenterica_inferior",
+            "a_colica_sinistra"
+          ],
+          "title": "Inferior mesenteric artery",
+          "text": "From the aorta at L3. Its first branch, the left colic, reaches up to the splenic flexure."
+        },
+        {
+          "highlight": [
+            "aa_sigmoideae",
+            "a_rectalis_superior"
+          ],
+          "title": "Sigmoid and superior rectal",
+          "text": "Two to four sigmoid arteries; the trunk continues into the pelvis as the superior rectal artery."
+        },
+        {
+          "highlight": [
+            "a_marginalis_coli",
+            "flexura_coli_sinistra"
+          ],
+          "title": "Marginal artery",
+          "text": "Links all colic arteries along the colon. It is weakest at the splenic flexure (dashed ring) and the rectosigmoid."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "gi_q040",
+      "lesson": "gi_l5",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:a_colica_media}}.",
+      "image": "img_gi_mesenteric",
+      "target": "a_colica_media",
+      "explanation": "It leaves the front of the SMA at the lower border of the pancreas and runs in the transverse mesocolon.",
+      "tests": [
+        "a_colica_media.identify",
+        "f_gi_sma_branches"
+      ]
+    },
+    {
+      "id": "gi_q041",
+      "lesson": "gi_l5",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:a_ileocolica}}.",
+      "image": "img_gi_mesenteric",
+      "target": "a_ileocolica",
+      "explanation": "The constant terminal branch on the right side of the SMA, to ileum, caecum and appendix.",
+      "tests": [
+        "a_ileocolica.identify",
+        "f_gi_ileocolic_constant"
+      ]
+    },
+    {
+      "id": "gi_q042",
+      "lesson": "gi_l5",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:a_marginalis_coli}}.",
+      "image": "img_gi_mesenteric",
+      "target": "a_marginalis_coli",
+      "explanation": "It runs close to the mesenteric border of the colon and joins all the colic arteries into one channel.",
+      "tests": [
+        "a_marginalis_coli.identify",
+        "f_gi_marginal"
+      ]
+    },
+    {
+      "id": "gi_q043",
+      "lesson": "gi_l5",
+      "type": "sort",
+      "prompt": "Sort each artery to the trunk it comes from.",
+      "categories": [
+        {
+          "id": "sma",
+          "label": "Superior mesenteric artery"
+        },
+        {
+          "id": "ima",
+          "label": "Inferior mesenteric artery"
+        }
+      ],
+      "items": [
+        {
+          "text": "{{s:a_colica_media}}",
+          "cat": "sma"
+        },
+        {
+          "text": "{{s:a_colica_dextra}}",
+          "cat": "sma"
+        },
+        {
+          "text": "{{s:a_ileocolica}}",
+          "cat": "sma"
+        },
+        {
+          "text": "{{s:aa_jejunales_ileales}}",
+          "cat": "sma"
+        },
+        {
+          "text": "Inferior pancreaticoduodenal artery",
+          "cat": "sma"
+        },
+        {
+          "text": "{{s:a_colica_sinistra}}",
+          "cat": "ima"
+        },
+        {
+          "text": "{{s:aa_sigmoideae}}",
+          "cat": "ima"
+        },
+        {
+          "text": "{{s:a_rectalis_superior}}",
+          "cat": "ima"
+        }
+      ],
+      "explanation": "The SMA supplies the midgut, the IMA the hindgut; the middle colic and left colic arteries meet near the splenic flexure.",
+      "tests": [
+        "f_gi_sma_branches",
+        "f_gi_ima_branches",
+        "f_gi_duod_blood"
+      ]
+    },
+    {
+      "id": "gi_q044",
+      "lesson": "gi_l5",
+      "type": "match",
+      "prompt": "Match each part of the primitive gut to its artery.",
+      "pairs": [
+        [
+          "{{s:intestinum_anterius}}",
+          "{{s:truncus_coeliacus}}"
+        ],
+        [
+          "{{s:intestinum_medium}}",
+          "{{s:a_mesenterica_superior}}"
+        ],
+        [
+          "{{s:intestinum_posterius}}",
+          "{{s:a_mesenterica_inferior}}"
+        ]
+      ],
+      "explanation": "Each artery runs in the dorsal mesentery of its own segment of the gut tube; their territories meet at watershed zones.",
+      "tests": [
+        "f_gi_territories"
+      ]
+    },
+    {
+      "id": "gi_q045",
+      "lesson": "gi_l5",
+      "type": "mcq",
+      "prompt": "Where in the colon does the midgut end and the hindgut begin?",
+      "options": [
+        "At the junction of the proximal two-thirds and distal third of the transverse colon",
+        "At the hepatic flexure",
+        "At the splenic flexure exactly",
+        "At the rectosigmoid junction"
+      ],
+      "correct": 0,
+      "explanation": "This is also roughly where vagal parasympathetic supply gives way to the pelvic splanchnic nerves.",
+      "tests": [
+        "f_gi_territories",
+        "f_gi_vagus_extent"
+      ]
+    },
+    {
+      "id": "gi_q046",
+      "lesson": "gi_l5",
+      "type": "mcq",
+      "prompt": "At which two points is the marginal artery weakest?",
+      "options": [
+        "The splenic flexure and the rectosigmoid",
+        "The hepatic flexure and the caecum",
+        "The mid-transverse colon and the descending colon",
+        "The appendix and the terminal ileum"
+      ],
+      "correct": 0,
+      "explanation": "Griffiths' point lies between the middle colic and left colic territories, Sudeck's point between the last sigmoid and the superior rectal artery.",
+      "tests": [
+        "f_gi_marginal",
+        "f_gi_ischaemic_colitis"
+      ],
+      "review_notes": [
+        "Eponyms used as in most surgical texts; the extent of each watershed varies between individuals."
+      ]
+    },
+    {
+      "id": "gi_q047",
+      "lesson": "gi_l5",
+      "type": "mcq",
+      "prompt": "The arc of Riolan connects which two arteries?",
+      "options": [
+        "Middle colic and left colic",
+        "Ileocolic and right colic",
+        "Left colic and superior rectal",
+        "Left gastric and middle colic"
+      ],
+      "correct": 0,
+      "explanation": "It lies nearer the root of the mesocolon than the marginal artery, is inconstant, and enlarges when the SMA or IMA is narrowed.",
+      "tests": [
+        "f_gi_riolan"
+      ],
+      "review_notes": [
+        "Terminology of the arc of Riolan and the 'meandering mesenteric artery' is inconsistent in the literature."
+      ]
+    },
+    {
+      "id": "gi_q048",
+      "lesson": "gi_l5",
+      "type": "typed",
+      "prompt": "Name the artery of the midgut.",
+      "answer_structure": "a_mesenterica_superior",
+      "explanation": "The superior mesenteric artery, A. mesenterica superior.",
+      "tests": [
+        "f_gi_territories",
+        "f_gi_sma_origin"
+      ]
+    },
+    {
+      "id": "gi_q049",
+      "lesson": "gi_l6",
+      "type": "explore",
+      "prompt": "The portal vein and its tributaries. Step through them.",
+      "image": "img_gi_portal",
+      "stages": [
+        {
+          "highlight": [
+            "v_portae_hepatis",
+            "v_mesenterica_superior",
+            "v_splenica"
+          ],
+          "title": "Portal vein",
+          "text": "Formed behind the neck of the pancreas, where the superior mesenteric and splenic veins meet."
+        },
+        {
+          "highlight": [
+            "v_mesenterica_inferior"
+          ],
+          "title": "Inferior mesenteric vein",
+          "text": "Ascends separately from its artery, left of the duodenojejunal flexure, usually into the splenic vein."
+        },
+        {
+          "highlight": [
+            "v_gastrica_sinistra",
+            "oesophagus"
+          ],
+          "title": "Site 1: oesophagus",
+          "text": "The left gastric vein connects with oesophageal veins that drain to the azygos: oesophageal varices."
+        },
+        {
+          "highlight": [
+            "vv_paraumbilicales",
+            "umbilicus"
+          ],
+          "title": "Site 2: umbilicus",
+          "text": "Paraumbilical veins in the falciform ligament reach the abdominal wall veins: caput medusae."
+        },
+        {
+          "highlight": [
+            "v_rectalis_superior",
+            "rectum"
+          ],
+          "title": "Site 3: anorectum",
+          "text": "The superior rectal vein meets the middle and inferior rectal veins, which drain to the iliac veins."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "gi_q050",
+      "lesson": "gi_l6",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:v_mesenterica_inferior}}.",
+      "image": "img_gi_portal",
+      "target": "v_mesenterica_inferior",
+      "explanation": "It rises on the left, apart from its artery, and usually joins the splenic vein behind the pancreas.",
+      "tests": [
+        "v_mesenterica_inferior.identify",
+        "f_gi_portal_formation"
+      ]
+    },
+    {
+      "id": "gi_q051",
+      "lesson": "gi_l6",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:v_gastrica_sinistra}}.",
+      "image": "img_gi_portal",
+      "target": "v_gastrica_sinistra",
+      "explanation": "It runs up the lesser curvature and links with oesophageal veins, the commonest site of varices in portal hypertension.",
+      "tests": [
+        "v_gastrica_sinistra.identify",
+        "f_gi_portosystemic"
+      ]
+    },
+    {
+      "id": "gi_q052",
+      "lesson": "gi_l6",
+      "type": "mcq",
+      "prompt": "Where is the {{s:v_portae_hepatis}} formed?",
+      "options": [
+        "Behind the neck of the pancreas, from the superior mesenteric and splenic veins",
+        "In the hepatoduodenal ligament, from the left and right gastric veins",
+        "Behind the third part of the duodenum, from the superior and inferior mesenteric veins",
+        "At the porta hepatis, from the splenic and inferior mesenteric veins"
+      ],
+      "correct": 0,
+      "explanation": "This is why the plane between pancreatic neck and portal vein is the key step of a pancreatoduodenectomy.",
+      "tests": [
+        "f_gi_portal_formation"
+      ]
+    },
+    {
+      "id": "gi_q053",
+      "lesson": "gi_l6",
+      "type": "match",
+      "prompt": "Match each portal vein to its systemic partner at a portosystemic anastomosis.",
+      "pairs": [
+        [
+          "{{s:v_gastrica_sinistra}}",
+          "Oesophageal veins draining to the {{s:v_azygos}}"
+        ],
+        [
+          "{{s:vv_paraumbilicales}}",
+          "Superficial veins of the abdominal wall"
+        ],
+        [
+          "{{s:v_rectalis_superior}}",
+          "Middle and inferior rectal veins"
+        ]
+      ],
+      "explanation": "In portal hypertension blood takes these routes back to the caval system, and the connecting veins dilate.",
+      "tests": [
+        "f_gi_portosystemic"
+      ]
+    },
+    {
+      "id": "gi_q054",
+      "lesson": "gi_l6",
+      "type": "mcq",
+      "prompt": "Why is the {{s:truncus_vagalis_anterior}} formed mainly by the left vagus?",
+      "options": [
+        "The stomach rotates 90° clockwise, turning its left side to the front",
+        "The left vagus is larger at all levels",
+        "The heart pushes the right vagus backwards",
+        "The left vagus crosses the midline in the posterior mediastinum"
+      ],
+      "correct": 0,
+      "explanation": "The original left side of the stomach becomes anterior and brings its nerve with it, so the right vagus forms the {{s:truncus_vagalis_posterior}}.",
+      "tests": [
+        "f_gi_vagal_trunks",
+        "f_per_stomach_rotation"
+      ]
+    },
+    {
+      "id": "gi_q055",
+      "lesson": "gi_l6",
+      "type": "sort",
+      "prompt": "Sort each branch to the vagal trunk it comes from.",
+      "categories": [
+        {
+          "id": "ant",
+          "label": "Anterior vagal trunk"
+        },
+        {
+          "id": "post",
+          "label": "Posterior vagal trunk"
+        }
+      ],
+      "items": [
+        {
+          "text": "Hepatic branch",
+          "cat": "ant"
+        },
+        {
+          "text": "Anterior nerve of the lesser curvature (Latarjet)",
+          "cat": "ant"
+        },
+        {
+          "text": "Coeliac branch",
+          "cat": "post"
+        },
+        {
+          "text": "Posterior nerve of the lesser curvature",
+          "cat": "post"
+        },
+        {
+          "text": "High branch to the fundus ('criminal nerve' of Grassi)",
+          "cat": "post"
+        }
+      ],
+      "explanation": "The anterior trunk serves the liver and front of the stomach; the posterior trunk also sends fibres via the coeliac plexus to the midgut.",
+      "tests": [
+        "f_gi_vagal_branches"
+      ],
+      "review_notes": [
+        "The 'criminal nerve' of Grassi is an eponym of variable anatomy; consider removing it if reviewers find it obscure."
+      ]
+    },
+    {
+      "id": "gi_q056",
+      "lesson": "gi_l6",
+      "type": "mcq",
+      "prompt": "Which nerves carry parasympathetic fibres to the descending colon?",
+      "options": [
+        "Pelvic splanchnic nerves (S2–S4)",
+        "The posterior vagal trunk",
+        "The lumbar splanchnic nerves",
+        "The greater splanchnic nerve"
+      ],
+      "correct": 0,
+      "explanation": "Vagal supply ends at about the left colic flexure; beyond it the parasympathetic fibres ascend from the pelvis.",
+      "tests": [
+        "f_gi_vagus_extent"
+      ]
+    },
+    {
+      "id": "gi_q057",
+      "lesson": "gi_l6",
+      "type": "mcq",
+      "prompt": "Visceral pain from a gastric ulcer is usually first felt where?",
+      "options": [
+        "Epigastrium",
+        "Around the umbilicus",
+        "Suprapubic region",
+        "Right iliac fossa"
+      ],
+      "correct": 0,
+      "explanation": "Pain fibres return with the sympathetic nerves to the spinal segments of the foregut, so the pain is felt in the upper midline.",
+      "tests": [
+        "f_per_referred",
+        "f_gi_sympathetic"
+      ]
+    },
+    {
+      "id": "gi_q058",
+      "lesson": "gi_l6",
+      "type": "mcq",
+      "prompt": "In colon cancer surgery, which lymph nodes are removed by tying the vessel at its origin?",
+      "options": [
+        "The central nodes at the origin of the feeding artery",
+        "The epicolic nodes on the bowel wall",
+        "The para-aortic nodes below the renal veins",
+        "The inguinal nodes"
+      ],
+      "correct": 0,
+      "explanation": "Lymph follows the arteries from the wall to their origin: epicolic, paracolic, intermediate, central. A central tie takes the whole chain.",
+      "tests": [
+        "f_gi_lymph_follow_arteries",
+        "f_gi_cme"
+      ]
+    },
+    {
+      "id": "gi_q059",
+      "lesson": "gi_l7",
+      "type": "explore",
+      "prompt": "The duodenum and its neighbours. Step through them.",
+      "image": "img_gi_duodenum",
+      "stages": [
+        {
+          "highlight": [
+            "pars_superior_duodeni",
+            "a_gastroduodenalis",
+            "ductus_choledochus",
+            "v_portae_hepatis"
+          ],
+          "title": "Behind the first part",
+          "text": "Gastroduodenal artery, bile duct and portal vein pass behind it."
+        },
+        {
+          "highlight": [
+            "pars_descendens_duodeni",
+            "papilla_duodeni_major",
+            "papilla_duodeni_minor"
+          ],
+          "title": "The descending part",
+          "text": "It lies on the right kidney beside the pancreatic head and receives the ducts at its papillae."
+        },
+        {
+          "highlight": [
+            "pars_horizontalis_duodeni",
+            "a_mesenterica_superior",
+            "v_mesenterica_superior"
+          ],
+          "title": "The horizontal part",
+          "text": "Crossed in front by the superior mesenteric vessels."
+        },
+        {
+          "highlight": [
+            "v_cava_inferior",
+            "aorta_abdominalis"
+          ],
+          "title": "Behind the horizontal part",
+          "text": "It lies on the IVC and aorta, at L3."
+        },
+        {
+          "highlight": [
+            "pars_ascendens_duodeni",
+            "flexura_duodenojejunalis",
+            "m_suspensorius_duodeni"
+          ],
+          "title": "The end of the duodenum",
+          "text": "It rises to L2, turns forward as the duodenojejunal flexure, and is held by the suspensory muscle."
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "gi_q060",
+      "lesson": "gi_l7",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:v_mesenterica_superior}}.",
+      "image": "img_gi_duodenum",
+      "target": "v_mesenterica_superior",
+      "explanation": "It lies to the right of the SMA and crosses the front of the third part of the duodenum.",
+      "tests": [
+        "v_mesenterica_superior.identify",
+        "f_gi_d3_relations"
+      ]
+    },
+    {
+      "id": "gi_q061",
+      "lesson": "gi_l7",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:a_gastroduodenalis}}.",
+      "image": "img_gi_duodenum",
+      "target": "a_gastroduodenalis",
+      "explanation": "It passes down behind the first part of the duodenum.",
+      "tests": [
+        "a_gastroduodenalis.identify",
+        "f_gi_d1_posterior"
+      ]
+    },
+    {
+      "id": "gi_q062",
+      "lesson": "gi_l7",
+      "type": "identify_image",
+      "prompt": "Tap the {{s:m_suspensorius_duodeni}}.",
+      "image": "img_gi_duodenum",
+      "target": "m_suspensorius_duodeni",
+      "explanation": "It runs from the right crus behind the pancreas to the duodenojejunal flexure.",
+      "tests": [
+        "m_suspensorius_duodeni.identify",
+        "f_gi_dj_flexure"
+      ]
+    },
+    {
+      "id": "gi_q063",
+      "lesson": "gi_l7",
+      "type": "sort",
+      "prompt": "Sort each structure by its relation to the duodenum.",
+      "categories": [
+        {
+          "id": "d1",
+          "label": "Behind the first part"
+        },
+        {
+          "id": "d3b",
+          "label": "Behind the third part"
+        },
+        {
+          "id": "d3f",
+          "label": "In front of the third part"
+        }
+      ],
+      "items": [
+        {
+          "text": "{{s:a_gastroduodenalis}}",
+          "cat": "d1"
+        },
+        {
+          "text": "{{s:ductus_choledochus}}",
+          "cat": "d1"
+        },
+        {
+          "text": "{{s:v_portae_hepatis}}",
+          "cat": "d1"
+        },
+        {
+          "text": "{{s:v_cava_inferior}}",
+          "cat": "d3b"
+        },
+        {
+          "text": "{{s:aorta_abdominalis}}",
+          "cat": "d3b"
+        },
+        {
+          "text": "{{s:a_mesenterica_superior}}",
+          "cat": "d3f"
+        },
+        {
+          "text": "{{s:v_mesenterica_superior}}",
+          "cat": "d3f"
+        }
+      ],
+      "explanation": "The third part is sandwiched between the superior mesenteric vessels in front and the great vessels behind.",
+      "tests": [
+        "f_gi_d1_posterior",
+        "f_gi_d3_relations",
+        "f_gi_duod_behind_sma"
+      ]
+    },
+    {
+      "id": "gi_q064",
+      "lesson": "gi_l7",
+      "type": "mcq",
+      "prompt": "Which structure is NOT part of the stomach bed?",
+      "options": [
+        "The right kidney",
+        "The body of the pancreas",
+        "The spleen",
+        "The left suprarenal gland"
+      ],
+      "correct": 0,
+      "explanation": "The stomach bed lies behind the lesser sac on the left: diaphragm, spleen, left suprarenal, upper left kidney, splenic artery, pancreas, transverse mesocolon.",
+      "tests": [
+        "f_gi_stomach_bed"
+      ]
+    },
+    {
+      "id": "gi_q065",
+      "lesson": "gi_l7",
+      "type": "match",
+      "prompt": "Match each vessel to its usual vertebral level.",
+      "pairs": [
+        [
+          "{{s:truncus_coeliacus}}",
+          "T12"
+        ],
+        [
+          "{{s:a_mesenterica_superior}}",
+          "L1"
+        ],
+        [
+          "{{s:a_mesenterica_inferior}}",
+          "L3"
+        ],
+        [
+          "Aortic bifurcation",
+          "L4"
+        ]
+      ],
+      "explanation": "The three gut arteries leave the front of the aorta in the order of the gut segments they supply.",
+      "tests": [
+        "f_gi_levels"
+      ]
+    },
+    {
+      "id": "gi_q066",
+      "lesson": "gi_l7",
+      "type": "mcq",
+      "prompt": "What lies directly behind the {{s:pars_descendens_duodeni}}?",
+      "options": [
+        "The right kidney and its hilum",
+        "The aorta",
+        "The left renal vein",
+        "The splenic vein"
+      ],
+      "correct": 0,
+      "explanation": "A Kocher manoeuvre lifts the descending part and pancreatic head off the right kidney and IVC.",
+      "tests": [
+        "f_gi_d2_relations",
+        "f_per_kocher"
+      ]
+    },
+    {
+      "id": "gi_q067",
+      "lesson": "gi_l7",
+      "type": "order",
+      "prompt": "The root of the mesentery runs from the duodenojejunal flexure to the right sacroiliac joint. Put the structures it crosses in order.",
+      "items": [
+        "{{s:pars_horizontalis_duodeni}}",
+        "{{s:aorta_abdominalis}}",
+        "{{s:v_cava_inferior}}",
+        "Right ureter",
+        "Right psoas major"
+      ],
+      "explanation": "It runs from left above to right below, so it crosses the duodenum and great vessels first and the right ureter and psoas last.",
+      "tests": [
+        "f_per_root"
+      ]
+    },
+    {
+      "id": "gi_q068",
+      "lesson": "gi_l7",
+      "type": "mcq",
+      "prompt": "Where does the SMA run relative to the left renal vein?",
+      "options": [
+        "In front of it, as the vein passes between SMA and aorta",
+        "Behind it",
+        "Above it, without contact",
+        "Inside the renal hilum"
+      ],
+      "correct": 0,
+      "explanation": "The left renal vein crosses in the angle between SMA and aorta; narrowing of that angle can compress it as well as the duodenum.",
+      "tests": [
+        "f_gi_sma_origin",
+        "f_gi_smas"
+      ]
+    },
+    {
+      "id": "gi_q069",
+      "lesson": "gi_dev",
+      "type": "explore",
+      "prompt": "Rotation of the midgut. Step through the four stages.",
+      "image": "img_gi_rotation",
+      "stages": [
+        {
+          "highlight": [
+            "crus_craniale_ansae",
+            "crus_caudale_ansae",
+            "a_mesenterica_superior",
+            "ductus_omphaloentericus"
+          ],
+          "title": "Week 5: the primary loop",
+          "text": "Seen from the left. The loop hangs on its mesentery around the SMA, cranial limb above, caudal limb below, vitelline duct at its apex.",
+          "stage": 1
+        },
+        {
+          "highlight": [
+            "funiculus_umbilicalis",
+            "crus_craniale_ansae",
+            "crus_caudale_ansae"
+          ],
+          "title": "Weeks 6–10: herniation",
+          "text": "Seen from the front. The loop grows into the umbilical cord and turns 90° anticlockwise, bringing the cranial limb to the right.",
+          "stage": 2
+        },
+        {
+          "highlight": [
+            "intestinum_tenue",
+            "duodenum",
+            "colon_transversum"
+          ],
+          "title": "About week 10: return",
+          "text": "The small bowel returns first, passing behind the SMA. The colon follows, crossing in front of the SMA; the caecum lies under the liver.",
+          "stage": 3
+        },
+        {
+          "highlight": [
+            "caecum",
+            "colon_ascendens",
+            "radix_mesenterii"
+          ],
+          "title": "Fixation",
+          "text": "The caecum descends to the right iliac fossa, the colon's mesenteries fuse with the back wall, and the mesentery's root runs obliquely.",
+          "stage": 4
+        }
+      ],
+      "explanation": "",
+      "tests": []
+    },
+    {
+      "id": "gi_q070",
+      "lesson": "gi_dev",
+      "type": "identify_image",
+      "prompt": "Week 5, seen from the left. Tap the {{s:crus_craniale_ansae}}.",
+      "image": "img_gi_rotation",
+      "target": "crus_craniale_ansae",
+      "explanation": "The limb above the SMA. It grows fastest and becomes the jejunum and most of the ileum.",
+      "image_stage": 1,
+      "tests": [
+        "crus_craniale_ansae.identify",
+        "f_gi_limbs_fate"
+      ]
+    },
+    {
+      "id": "gi_q071",
+      "lesson": "gi_dev",
+      "type": "identify_image",
+      "prompt": "After the first 90° of rotation, seen from the front. Tap the {{s:crus_craniale_ansae}}.",
+      "image": "img_gi_rotation",
+      "target": "crus_craniale_ansae",
+      "explanation": "Anticlockwise rotation, seen from the front, has brought it to the embryo's right (your left).",
+      "image_stage": 2,
+      "tests": [
+        "crus_craniale_ansae.identify",
+        "f_gi_rotation_first90"
+      ]
+    },
+    {
+      "id": "gi_q072",
+      "lesson": "gi_dev",
+      "type": "identify_image",
+      "prompt": "About week 10, seen from the front. Tap the part of the gut that returns to the abdomen last.",
+      "image": "img_gi_rotation",
+      "target": "caecum",
+      "explanation": "The caecum comes back last and lies under the liver before descending to the right iliac fossa.",
+      "image_stage": 3,
+      "tests": [
+        "caecum.identify",
+        "f_gi_return_order"
+      ]
+    },
+    {
+      "id": "gi_q073",
+      "lesson": "gi_dev",
+      "type": "order",
+      "prompt": "Put the events of midgut development in order.",
+      "items": [
+        "The midgut elongates into the {{s:ansa_umbilicalis}} around the SMA",
+        "The loop herniates into the umbilical cord",
+        "It rotates 90° anticlockwise",
+        "It returns to the abdomen, small bowel first",
+        "A further 180° brings the colon in front of the SMA",
+        "The caecum descends to the right iliac fossa",
+        "The ascending and descending mesocolons fuse with the back wall"
+      ],
+      "explanation": "Herniation begins at about week 6 and the return at about week 10; fixation continues afterwards.",
+      "tests": [
+        "f_dev_midgut",
+        "f_per_midgut",
+        "f_gi_return_order",
+        "f_gi_fixation",
+        "f_gi_rotation_first90"
+      ]
+    },
+    {
+      "id": "gi_q074",
+      "lesson": "gi_dev",
+      "type": "sort",
+      "prompt": "Sort each adult part by the limb of the midgut loop it develops from.",
+      "categories": [
+        {
+          "id": "cran",
+          "label": "Cranial limb"
+        },
+        {
+          "id": "caud",
+          "label": "Caudal limb"
+        }
+      ],
+      "items": [
+        {
+          "text": "{{s:jejunum}}",
+          "cat": "cran"
+        },
+        {
+          "text": "Most of the ileum",
+          "cat": "cran"
+        },
+        {
+          "text": "Duodenum distal to the papilla",
+          "cat": "cran"
+        },
+        {
+          "text": "Terminal ileum",
+          "cat": "caud"
+        },
+        {
+          "text": "{{s:caecum}}",
+          "cat": "caud"
+        },
+        {
+          "text": "{{s:appendix_vermiformis}}",
+          "cat": "caud"
+        },
+        {
+          "text": "{{s:colon_ascendens}}",
+          "cat": "caud"
+        }
+      ],
+      "explanation": "The caecal bud on the caudal limb marks the future ileocaecal junction.",
+      "tests": [
+        "f_gi_limbs_fate"
+      ]
+    },
+    {
+      "id": "gi_q075",
+      "lesson": "gi_dev",
+      "type": "mcq",
+      "prompt": "Why does the third part of the duodenum lie behind the SMA, while the transverse colon lies in front of it?",
+      "options": [
+        "Because of the 270° anticlockwise rotation of the midgut around the SMA",
+        "Because the SMA grows forward through the duodenum",
+        "Because the stomach rotates clockwise",
+        "Because the colon herniates later than the duodenum"
+      ],
+      "correct": 0,
+      "explanation": "The proximal (prearterial) loop swings below and behind the artery; the distal (postarterial) loop swings above and in front of it.",
+      "tests": [
+        "f_gi_duod_behind_sma",
+        "f_per_midgut"
+      ]
+    },
+    {
+      "id": "gi_q076",
+      "lesson": "gi_dev",
+      "type": "sort",
+      "prompt": "Sort each part of the gut wall by its embryonic origin.",
+      "categories": [
+        {
+          "id": "endo",
+          "label": "Endoderm"
+        },
+        {
+          "id": "meso",
+          "label": "Splanchnic mesoderm"
+        },
+        {
+          "id": "crest",
+          "label": "Neural crest"
+        }
+      ],
+      "items": [
+        {
+          "text": "Epithelium of the mucosa",
+          "cat": "endo"
+        },
+        {
+          "text": "Gastric and intestinal glands",
+          "cat": "endo"
+        },
+        {
+          "text": "Smooth muscle of the wall",
+          "cat": "meso"
+        },
+        {
+          "text": "Visceral peritoneum (serosa)",
+          "cat": "meso"
+        },
+        {
+          "text": "Connective tissue of the submucosa",
+          "cat": "meso"
+        },
+        {
+          "text": "Neurons of the myenteric plexus",
+          "cat": "crest"
+        },
+        {
+          "text": "Enteric glia",
+          "cat": "crest"
+        }
+      ],
+      "explanation": "This is why Hirschsprung disease is a disorder of neural crest migration, not of the gut tube itself.",
+      "tests": [
+        "f_gi_germ_layers"
+      ]
+    },
+    {
+      "id": "gi_q077",
+      "lesson": "gi_dev",
+      "type": "mcq",
+      "prompt": "How does the ascending colon become retroperitoneal?",
+      "options": [
+        "Its mesentery fuses with the parietal peritoneum of the posterior wall",
+        "It develops behind the peritoneum from the start",
+        "The peritoneum over it is resorbed after birth",
+        "The kidney grows forward around it"
+      ],
+      "correct": 0,
+      "explanation": "The fused layers form the avascular fascia of Toldt, the plane surgeons use to mobilise the colon.",
+      "tests": [
+        "f_gi_fixation",
+        "f_per_secondary",
+        "f_per_toldt"
+      ]
+    },
+    {
+      "id": "gi_q078",
+      "lesson": "gi_dev",
+      "type": "mcq",
+      "prompt": "What divides the cloaca?",
+      "options": [
+        "The urorectal septum",
+        "The vitelline duct",
+        "The allantois",
+        "The cloacal membrane"
+      ],
+      "correct": 0,
+      "explanation": "It separates the anorectal canal from the urogenital sinus; the pectinate line roughly marks where hindgut endoderm meets ectoderm.",
+      "tests": [
+        "f_gi_cloaca",
+        "f_gi_territories"
+      ]
+    },
+    {
+      "id": "gi_q079",
+      "lesson": "gi_anom",
+      "type": "mcq",
+      "context": "A 3-day-old baby, feeding well until today, suddenly vomits green fluid.",
+      "prompt": "What is the working diagnosis?",
+      "options": [
+        "Malrotation with midgut volvulus",
+        "Hypertrophic pyloric stenosis",
+        "Hirschsprung disease",
+        "Meconium ileus"
+      ],
+      "correct": 0,
+      "explanation": "Bilious vomiting in a neonate is a surgical emergency until volvulus is excluded, because the whole midgut can infarct within hours.",
+      "tests": [
+        "f_gi_bilious_vomit",
+        "f_gi_malrotation"
+      ]
+    },
+    {
+      "id": "gi_q080",
+      "lesson": "gi_anom",
+      "type": "mcq",
+      "context": "The baby with bilious vomiting is stable enough for imaging.",
+      "prompt": "What does the urgent upper GI contrast study show in malrotation?",
+      "options": [
+        "The duodenojejunal flexure fails to cross left of the spine",
+        "A double bubble with no distal gas",
+        "A dilated colon with a narrow rectum",
+        "A string sign at the pylorus"
+      ],
+      "correct": 0,
+      "explanation": "With volvulus the duodenum may taper to a beak or corkscrew.",
+      "tests": [
+        "f_gi_bilious_vomit",
+        "f_gi_dj_flexure"
+      ]
+    },
+    {
+      "id": "gi_q081",
+      "lesson": "gi_anom",
+      "type": "order",
+      "prompt": "Put the steps of a Ladd procedure in order.",
+      "items": [
+        "Eviscerate and untwist the volvulus anticlockwise",
+        "Divide Ladd's bands over the duodenum",
+        "Widen the base of the mesentery",
+        "Place the small bowel on the right and the colon on the left",
+        "Remove the appendix"
+      ],
+      "explanation": "The appendix is removed because it will lie in the left abdomen, where later appendicitis would be misread.",
+      "tests": [
+        "f_gi_ladd",
+        "f_gi_malrotation"
+      ]
+    },
+    {
+      "id": "gi_q082",
+      "lesson": "gi_anom",
+      "type": "match",
+      "prompt": "Match each anomaly to the step of development that failed.",
+      "pairs": [
+        [
+          "Duodenal atresia",
+          "Recanalisation of the lumen"
+        ],
+        [
+          "Jejunal atresia",
+          "Blood supply in utero"
+        ],
+        [
+          "Hirschsprung disease",
+          "Migration of neural crest cells"
+        ],
+        [
+          "Omphalocele",
+          "Return of the midgut to the abdomen"
+        ],
+        [
+          "{{s:diverticulum_ilei}}",
+          "Obliteration of the vitelline duct"
+        ]
+      ],
+      "explanation": "Atresias look alike on imaging but differ in cause: the duodenum fails to recanalise, the jejunum and ileum lose their blood supply.",
+      "tests": [
+        "f_gi_duod_atresia",
+        "f_gi_jejunal_atresia",
+        "f_gi_hirschsprung",
+        "f_gi_omphalocele_gastroschisis",
+        "f_gi_meckel",
+        "f_gi_recanalisation"
+      ]
+    },
+    {
+      "id": "gi_q083",
+      "lesson": "gi_anom",
+      "type": "mcq",
+      "context": "A newborn with Down syndrome vomits bile within hours of birth. There was polyhydramnios. The abdominal film shows two air bubbles and no gas beyond.",
+      "prompt": "What is the most likely diagnosis?",
+      "options": [
+        "Duodenal atresia",
+        "Malrotation with volvulus",
+        "Jejunal atresia",
+        "Hirschsprung disease"
+      ],
+      "correct": 0,
+      "explanation": "Air fills the stomach and proximal duodenum only. Duodenal atresia is associated with Down syndrome in a substantial share of cases.",
+      "tests": [
+        "f_gi_duod_atresia",
+        "f_gi_recanalisation"
+      ]
+    },
+    {
+      "id": "gi_q084",
+      "lesson": "gi_anom",
+      "type": "mcq",
+      "context": "A 2-year-old passes a large amount of dark red blood per rectum. He is pale but has no pain or vomiting.",
+      "prompt": "Which test is most useful?",
+      "options": [
+        "Technetium-99m pertechnetate scan",
+        "Upper GI contrast study",
+        "Rectal suction biopsy",
+        "Barium enema"
+      ],
+      "correct": 0,
+      "explanation": "The tracer is taken up by ectopic gastric mucosa, which is what ulcerates and bleeds in a Meckel's diverticulum.",
+      "tests": [
+        "f_gi_meckel"
+      ]
+    },
+    {
+      "id": "gi_q085",
+      "lesson": "gi_anom",
+      "type": "sort",
+      "prompt": "Sort each feature to the abdominal wall defect it describes.",
+      "categories": [
+        {
+          "id": "om",
+          "label": "Omphalocele"
+        },
+        {
+          "id": "ga",
+          "label": "Gastroschisis"
+        }
+      ],
+      "items": [
+        {
+          "text": "Bowel covered by a membranous sac",
+          "cat": "om"
+        },
+        {
+          "text": "Defect at the umbilicus, in the base of the cord",
+          "cat": "om"
+        },
+        {
+          "text": "Often with chromosomal or cardiac anomalies",
+          "cat": "om"
+        },
+        {
+          "text": "No covering sac",
+          "cat": "ga"
+        },
+        {
+          "text": "Defect usually to the right of the cord",
+          "cat": "ga"
+        },
+        {
+          "text": "Associated mainly with intestinal atresia",
+          "cat": "ga"
+        }
+      ],
+      "explanation": "Omphalocele is a failure of the midgut to return; gastroschisis is a defect of the body wall through which bowel escapes.",
+      "tests": [
+        "f_gi_omphalocele_gastroschisis",
+        "f_dev_midgut",
+        "f_dev_folding"
+      ]
+    },
+    {
+      "id": "gi_q086",
+      "lesson": "gi_anom",
+      "type": "identify_image",
+      "context": "A term baby has not passed meconium by 48 hours and has a distended abdomen.",
+      "prompt": "A rectal suction biopsy is taken for suspected Hirschsprung disease. Tap the layer of ganglion cells it examines.",
+      "image": "img_gi_wall",
+      "target": "plexus_submucosus",
+      "explanation": "Suction biopsy samples mucosa and submucosa, so the pathologist looks for ganglion cells of the submucosal plexus. Their absence confirms the diagnosis.",
+      "tests": [
+        "plexus_submucosus.identify",
+        "f_gi_hirschsprung"
+      ]
+    },
+    {
+      "id": "gi_q087",
+      "lesson": "gi_anom",
+      "type": "mcq",
+      "prompt": "In Hirschsprung disease, which part of the bowel is always affected?",
+      "options": [
+        "The rectum",
+        "The caecum",
+        "The terminal ileum",
+        "The transverse colon only"
+      ],
+      "correct": 0,
+      "explanation": "Neural crest cells colonise the gut from cranial to caudal, so the aganglionic segment always starts at the anus and extends proximally.",
+      "tests": [
+        "f_gi_hirschsprung",
+        "f_gi_germ_layers"
+      ]
+    },
+    {
+      "id": "gi_q088",
+      "lesson": "gi_anom",
+      "type": "mcq",
+      "context": "A 5-week-old boy has projectile, non-bilious vomiting after every feed. An 'olive' is felt in the epigastrium.",
+      "prompt": "Which blood picture do you expect?",
+      "options": [
+        "Hypochloraemic, hypokalaemic metabolic alkalosis",
+        "Hyperchloraemic metabolic acidosis",
+        "Hyperkalaemic metabolic acidosis",
+        "Respiratory alkalosis with normal chloride"
+      ],
+      "correct": 0,
+      "explanation": "Vomiting pure gastric content loses acid and chloride; the kidney then wastes potassium. Correct this before the pyloromyotomy.",
+      "tests": [
+        "f_gi_pyloric_stenosis"
+      ]
+    },
+    {
+      "id": "gi_q089",
+      "lesson": "gi_path",
+      "type": "mcq",
+      "context": "A 60-year-old on NSAIDs has massive haematemesis. Endoscopy shows a deep ulcer on the posterior wall of the duodenal cap with a visible vessel.",
+      "prompt": "Which artery is most likely bleeding?",
+      "options": [
+        "The gastroduodenal artery",
+        "The left gastric artery",
+        "The splenic artery",
+        "The superior mesenteric artery"
+      ],
+      "correct": 0,
+      "explanation": "The artery passes directly behind the duodenal cap, where posterior ulcers erode into it.",
+      "tests": [
+        "f_gi_du_bleed",
+        "f_gi_gda"
+      ]
+    },
+    {
+      "id": "gi_q090",
+      "lesson": "gi_path",
+      "type": "mcq",
+      "context": "A 45-year-old smoker has sudden severe epigastric pain and a board-like abdomen. The erect chest film shows free gas under the diaphragm.",
+      "prompt": "Where is the ulcer most likely to be?",
+      "options": [
+        "On the anterior wall of the duodenal cap",
+        "On the posterior wall of the duodenal cap",
+        "In the third part of the duodenum",
+        "On the posterior wall of the gastric body"
+      ],
+      "correct": 0,
+      "explanation": "Anterior ulcers have only peritoneum in front of them and perforate; posterior ulcers erode vessels or penetrate the pancreas.",
+      "tests": [
+        "f_gi_du_bleed",
+        "f_per_posterior_ulcer"
+      ]
+    },
+    {
+      "id": "gi_q091",
+      "lesson": "gi_path",
+      "type": "identify_image",
+      "context": "An endoscopy is planned for a man with dyspepsia and iron deficiency.",
+      "prompt": "Tap the most common site of a benign gastric ulcer.",
+      "image": "img_gi_stomach",
+      "target": "incisura_angularis",
+      "explanation": "Benign ulcers favour the lesser curvature near the angular incisure; branches of the left gastric artery bleed from there.",
+      "tests": [
+        "f_gi_gu_site",
+        "incisura_angularis.identify"
+      ]
+    },
+    {
+      "id": "gi_q092",
+      "lesson": "gi_path",
+      "type": "mcq",
+      "context": "A 78-year-old with atrial fibrillation has sudden severe abdominal pain out of proportion to the findings. CT shows an embolus in the superior mesenteric artery.",
+      "prompt": "Which part of the bowel is most likely to be spared?",
+      "options": [
+        "The proximal jejunum",
+        "The terminal ileum",
+        "The caecum",
+        "The ascending colon"
+      ],
+      "correct": 0,
+      "explanation": "An embolus usually lodges a few centimetres beyond the SMA's origin, past the first jejunal branches and often past the middle colic, so the bowel they supply may survive.",
+      "tests": [
+        "f_gi_ami",
+        "f_gi_sma_branches"
+      ]
+    },
+    {
+      "id": "gi_q093",
+      "lesson": "gi_path",
+      "type": "identify_image",
+      "context": "After an episode of low blood pressure, an elderly woman has left-sided abdominal pain and bloody diarrhoea. Colonoscopy shows ischaemic colitis.",
+      "prompt": "Tap the part of the colon most at risk.",
+      "image": "img_gi_mesenteric",
+      "target": "flexura_coli_sinistra",
+      "explanation": "The splenic flexure lies at the watershed between middle colic (SMA) and left colic (IMA) territories, where the marginal artery is weakest.",
+      "tests": [
+        "f_gi_ischaemic_colitis",
+        "f_gi_marginal"
+      ]
+    },
+    {
+      "id": "gi_q094",
+      "lesson": "gi_path",
+      "type": "mcq",
+      "context": "An 82-year-old nursing home resident has a hugely distended abdomen. The plain film shows a large inverted U of bowel rising from the pelvis, a 'coffee bean'.",
+      "prompt": "Which anatomical feature allows this to happen?",
+      "options": [
+        "A long sigmoid mesocolon with a narrow base",
+        "A short, broad root of the mesentery",
+        "Absence of the taeniae in the sigmoid",
+        "Fusion of the sigmoid mesocolon with the back wall"
+      ],
+      "correct": 0,
+      "explanation": "The loop can rotate around its narrow base. Without peritonitis, endoscopic decompression comes first.",
+      "tests": [
+        "f_gi_sigmoid_volvulus",
+        "f_gi_colon_peritoneum"
+      ]
+    },
+    {
+      "id": "gi_q095",
+      "lesson": "gi_path",
+      "type": "mcq",
+      "prompt": "Which developmental failure predisposes to caecal volvulus?",
+      "options": [
+        "Incomplete fixation of the caecum and ascending colon to the posterior wall",
+        "Failure of the midgut to return to the abdomen",
+        "Persistence of the vitelline duct",
+        "Failure of the duodenum to recanalise"
+      ],
+      "correct": 0,
+      "explanation": "A caecum that is not fixed can twist on itself. Endoscopy rarely reduces it, so it usually needs a right hemicolectomy.",
+      "tests": [
+        "f_gi_caecal_volvulus",
+        "f_gi_fixation",
+        "f_gi_colon_peritoneum"
+      ]
+    },
+    {
+      "id": "gi_q096",
+      "lesson": "gi_path",
+      "type": "mcq",
+      "prompt": "Where in the colonic wall do diverticula form?",
+      "options": [
+        "Where the vasa recta pass through the circular muscle, between the taeniae",
+        "Through the taeniae themselves",
+        "Only on the antimesenteric border of the rectum",
+        "At the attachments of the omental appendices to the mucosa"
+      ],
+      "correct": 0,
+      "explanation": "The vessels leave gaps in the muscle. The rectum, with its complete longitudinal coat, is spared.",
+      "tests": [
+        "f_gi_diverticula",
+        "f_gi_colon_features"
+      ]
+    },
+    {
+      "id": "gi_q097",
+      "lesson": "gi_path",
+      "type": "mcq",
+      "context": "A 19-year-old who lost a lot of weight after a spinal fusion has postprandial pain and bilious vomiting.",
+      "prompt": "Which part of the gut is compressed?",
+      "options": [
+        "The third part of the duodenum, between SMA and aorta",
+        "The pylorus, by the liver",
+        "The duodenojejunal flexure, by the IMV",
+        "The second part of the duodenum, by the gallbladder"
+      ],
+      "correct": 0,
+      "explanation": "Loss of the fat pad narrows the angle between SMA and aorta and traps the horizontal part of the duodenum.",
+      "tests": [
+        "f_gi_smas",
+        "f_gi_d3_relations"
+      ]
+    },
+    {
+      "id": "gi_q098",
+      "lesson": "gi_path",
+      "type": "mcq",
+      "context": "A man with alcohol-related cirrhosis vomits a large amount of fresh blood. Endoscopy shows large varices at the lower oesophagus.",
+      "prompt": "Which veins have dilated?",
+      "options": [
+        "Oesophageal tributaries of the left gastric vein draining towards the azygos",
+        "Superior rectal veins draining to the IMV",
+        "Paraumbilical veins in the falciform ligament",
+        "Short gastric veins draining to the left renal vein"
+      ],
+      "correct": 0,
+      "explanation": "At the oesophagogastric junction the portal and azygos systems meet; raised portal pressure dilates the connection.",
+      "tests": [
+        "f_gi_portosystemic"
+      ]
+    },
+    {
+      "id": "gi_q099",
+      "lesson": "gi_path",
+      "type": "mcq",
+      "context": "A 25-year-old had central abdominal pain yesterday that has moved to the right side.",
+      "prompt": "The tenderness is mild in the right iliac fossa, but extending the right hip is painful. Where is the appendix likely to lie?",
+      "options": [
+        "Retrocaecal, on the psoas",
+        "Pelvic",
+        "Pre-ileal",
+        "Subhepatic, under a high caecum"
+      ],
+      "correct": 0,
+      "explanation": "A retrocaecal appendix lies behind the caecum, away from the anterior parietal peritoneum, and irritates the psoas when the hip is stretched.",
+      "tests": [
+        "f_gi_appendix_position",
+        "f_per_appendicitis"
+      ]
+    },
+    {
+      "id": "gi_q100",
+      "lesson": "gi_surg",
+      "type": "order",
+      "context": "Laparotomy for a perforated duodenal ulcer.",
+      "prompt": "Put the layers of an upper midline laparotomy in order.",
+      "items": [
+        "{{s:cutis}}",
+        "{{s:panniculus_adiposus}}",
+        "{{s:linea_alba}}",
+        "{{s:fascia_transversalis}}",
+        "{{s:fascia_extraperitonealis}}",
+        "{{s:peritoneum_parietale}}"
+      ],
+      "explanation": "The linea alba is nearly bloodless and its division denervates no muscle.",
+      "layers": [
+        "cutis",
+        "panniculus_adiposus",
+        "linea_alba",
+        "fascia_transversalis",
+        "fascia_extraperitonealis",
+        "peritoneum_parietale"
+      ],
+      "tests": [
+        "f_gi_midline_upper",
+        "f_linea_alba_incision"
+      ]
+    },
+    {
+      "id": "gi_q101",
+      "lesson": "gi_surg",
+      "type": "mcq",
+      "context": "Endoscopy has failed to stop bleeding from a posterior duodenal ulcer.",
+      "prompt": "How is the bleeding vessel best controlled through the duodenotomy?",
+      "options": [
+        "Under-run the gastroduodenal artery above and below the ulcer, with a U-stitch for its transverse pancreatic branch",
+        "Ligate the common hepatic artery",
+        "Ligate the left gastric artery at its origin",
+        "Pack the ulcer and close the duodenum"
+      ],
+      "correct": 0,
+      "explanation": "The artery is fed from both ends through the {{s:aa_pancreaticoduodenales}}, so a single stitch rarely holds.",
+      "tests": [
+        "f_gi_gda_ligation",
+        "f_gi_duod_blood"
+      ]
+    },
+    {
+      "id": "gi_q102",
+      "lesson": "gi_surg",
+      "type": "mcq",
+      "prompt": "Which nerves does a highly selective vagotomy preserve?",
+      "options": [
+        "The terminal 'crow's foot' branches of the nerves of Latarjet to the antrum and pylorus",
+        "All branches to the fundus",
+        "Only the coeliac branch of the posterior trunk",
+        "Only the hepatic branch of the anterior trunk"
+      ],
+      "correct": 0,
+      "explanation": "The acid-secreting body is denervated, but the pylorus still opens, so no drainage procedure is needed.",
+      "tests": [
+        "f_gi_hsv",
+        "f_gi_vagal_branches"
+      ]
+    },
+    {
+      "id": "gi_q103",
+      "lesson": "gi_surg",
+      "type": "mcq",
+      "context": "Ivor Lewis oesophagectomy: the stomach is being mobilised as a tube to replace the oesophagus.",
+      "prompt": "Which artery must be preserved to perfuse the gastric conduit?",
+      "options": [
+        "The right gastro-omental artery",
+        "The left gastric artery",
+        "The short gastric arteries",
+        "The left gastro-omental artery"
+      ],
+      "correct": 0,
+      "explanation": "The left gastric and short gastric arteries are divided to mobilise the stomach; the conduit then lives on the right gastro-omental arcade.",
+      "tests": [
+        "f_gi_conduit",
+        "f_gi_greater_curve_arts",
+        "f_gi_stomach_collaterals"
+      ]
+    },
+    {
+      "id": "gi_q104",
+      "lesson": "gi_surg",
+      "type": "order",
+      "context": "Right hemicolectomy for a caecal cancer.",
+      "prompt": "Put the steps of a medial-to-lateral laparoscopic right hemicolectomy in order.",
+      "items": [
+        "Identify and divide the ileocolic pedicle close to the superior mesenteric vessels",
+        "Lift the mesocolon off the retroperitoneum in the plane of Toldt",
+        "Sweep the duodenum and pancreatic head back, leaving the ureter and gonadal vessels down",
+        "Divide the right branch of the middle colic vessels",
+        "Divide the lateral peritoneum and hepatic flexure attachments",
+        "Divide the terminal ileum and transverse colon",
+        "Make the ileocolic anastomosis"
+      ],
+      "explanation": "Dividing the vessels first and staying in the embryological plane removes the mesocolon intact with its central nodes.",
+      "tests": [
+        "f_gi_right_hemi",
+        "f_gi_cme",
+        "f_per_toldt",
+        "f_gi_lymph_follow_arteries",
+        "f_gi_right_hemi_danger"
+      ]
+    },
+    {
+      "id": "gi_q105",
+      "lesson": "gi_surg",
+      "type": "sort",
+      "prompt": "Right hemicolectomy: sort each structure.",
+      "categories": [
+        {
+          "id": "div",
+          "label": "Divided"
+        },
+        {
+          "id": "keep",
+          "label": "Protected"
+        }
+      ],
+      "items": [
+        {
+          "text": "{{s:a_ileocolica}}",
+          "cat": "div"
+        },
+        {
+          "text": "{{s:a_colica_dextra}}, where present",
+          "cat": "div"
+        },
+        {
+          "text": "Right branch of {{s:a_colica_media}}",
+          "cat": "div"
+        },
+        {
+          "text": "{{s:pars_descendens_duodeni}}",
+          "cat": "keep"
+        },
+        {
+          "text": "Right ureter",
+          "cat": "keep"
+        },
+        {
+          "text": "Right gonadal vessels",
+          "cat": "keep"
+        },
+        {
+          "text": "{{s:v_mesenterica_superior}}",
+          "cat": "keep"
+        }
+      ],
+      "explanation": "The pedicles are tied close to the SMV, which itself, the duodenum and the retroperitoneal structures must stay intact.",
+      "tests": [
+        "f_gi_right_hemi",
+        "f_gi_right_hemi_danger"
+      ]
+    },
+    {
+      "id": "gi_q106",
+      "lesson": "gi_surg",
+      "type": "mcq",
+      "context": "Anterior resection for a rectal cancer.",
+      "prompt": "Which nerves are at risk during a high tie of the inferior mesenteric artery?",
+      "options": [
+        "The superior hypogastric plexus and hypogastric nerves",
+        "The pelvic splanchnic nerves at S2–S4",
+        "The femoral nerve",
+        "The posterior vagal trunk"
+      ],
+      "correct": 0,
+      "explanation": "The sympathetic plexus lies on the aorta around the IMA origin; injury impairs ejaculation and bladder function.",
+      "tests": [
+        "f_gi_left_ima",
+        "f_gi_ima_branches"
+      ]
+    },
+    {
+      "id": "gi_q107",
+      "lesson": "gi_surg",
+      "type": "mcq",
+      "context": "The descending colon will not reach the pelvis for the anastomosis.",
+      "prompt": "Where is the inferior mesenteric vein divided to gain length?",
+      "options": [
+        "At the lower border of the pancreas, just left of the duodenojejunal flexure",
+        "At its junction with the superior rectal vein",
+        "Where it crosses the left common iliac artery",
+        "At the splenic hilum"
+      ],
+      "correct": 0,
+      "explanation": "Dividing it high, along with mobilising the splenic flexure, lets the descending colon reach the pelvis without tension.",
+      "tests": [
+        "f_gi_splenic_flex_mob",
+        "f_gi_dj_flexure"
+      ]
+    },
+    {
+      "id": "gi_q108",
+      "lesson": "gi_surg",
+      "type": "mcq",
+      "prompt": "Through a gridiron incision you see the caecum but not the appendix. How do you find it?",
+      "options": [
+        "Follow the taeniae coli on the caecum to where they meet",
+        "Follow the terminal ileum towards the umbilicus",
+        "Look under the right lobe of the liver first",
+        "Open the lateral peritoneum along the ascending colon"
+      ],
+      "correct": 0,
+      "explanation": "The taeniae always converge on the base of the appendix, wherever its tip lies.",
+      "tests": [
+        "f_gi_taeniae_appendix",
+        "f_gi_appendix_position"
+      ]
+    },
+    {
+      "id": "gi_q109",
+      "lesson": "gi_surg",
+      "type": "mcq",
+      "context": "Laparoscopic appendicectomy.",
+      "prompt": "In which order are the mesoappendix and the base dealt with?",
+      "options": [
+        "Divide the mesoappendix with its artery, then ligate and divide the base",
+        "Divide the base first, then the mesoappendix",
+        "Ligate the ileocolic artery, then remove the appendix",
+        "Invert the appendix into the caecum without dividing anything"
+      ],
+      "correct": 0,
+      "explanation": "Controlling the appendicular artery first frees the appendix and prevents bleeding from the mesoappendix.",
+      "tests": [
+        "f_gi_appendicectomy",
+        "f_gi_appendicular_end"
+      ]
+    },
+    {
+      "id": "gi_q110",
+      "lesson": "gi_surg",
+      "type": "identify_image",
+      "context": "You are hand-sewing a small-bowel anastomosis.",
+      "prompt": "Tap the layer every anastomotic stitch must include.",
+      "image": "img_gi_wall",
+      "target": "tela_submucosa",
+      "explanation": "The submucosa is rich in collagen and gives the bowel wall its holding strength.",
+      "tests": [
+        "f_gi_submucosa",
+        "tela_submucosa.identify"
+      ]
+    }
+  ]
+}
