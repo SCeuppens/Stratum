@@ -140,7 +140,7 @@ Suggested references: Moore KL, Dalley AF, Agur AMR. Clinically Oriented Anatomy
 - **Embryology, origin:** Proximal part of the duct of the dorsal pancreatic bud
 - **Embryology, becomes:** Accessory duct, or it disappears
 
-### Vena portae hepatis (Hepatic portal vein)
+### V. portae hepatis (Hepatic portal vein)
 - **Embryology, germ layer:** Mesoderm
 - **Embryology, origin:** Anastomoses between the right and left vitelline veins around the duodenum
 - **Embryology, anomalies:** Preduodenal portal vein (rare); congenital absence with portosystemic shunt
@@ -352,8 +352,8 @@ Correct target: Area nuda hepatis (Bare area of the liver)
 **Which of these does NOT pass through the Porta hepatis?**
 
 ✅ The hepatic veins  
-▫️ The Vena portae hepatis (Hepatic portal vein)  
-▫️ The Arteria hepatica propria (Hepatic artery proper)  
+▫️ The V. portae hepatis (Hepatic portal vein)  
+▫️ The A. hepatica propria (Hepatic artery proper)  
 ▫️ The right and left hepatic ducts  
 
 *Explanation:* The hepatic veins leave the back of the liver straight into the IVC, high up near the diaphragm.  
@@ -586,9 +586,9 @@ Accepted answers: Ductus choledochus
 
 ### hpb_q23 · identify_image
 *Image: img_hpb_coeliac*  
-**Tap the Arteria gastroduodenalis (Gastroduodenal artery).**
+**Tap the A. gastroduodenalis (Gastroduodenal artery).**
 
-Correct target: Arteria gastroduodenalis (Gastroduodenal artery)
+Correct target: A. gastroduodenalis (Gastroduodenal artery)
 
 *Explanation:* It descends from the common hepatic artery behind the first part of the duodenum.  
 *Tests:* f_hpb_cha, f_hpb_gda
@@ -597,9 +597,9 @@ Correct target: Arteria gastroduodenalis (Gastroduodenal artery)
 
 ### hpb_q24 · identify_image
 *Image: img_hpb_coeliac*  
-**Tap the Arteria hepatica communis (Common hepatic artery).**
+**Tap the A. hepatica communis (Common hepatic artery).**
 
-Correct target: Arteria hepatica communis (Common hepatic artery)
+Correct target: A. hepatica communis (Common hepatic artery)
 
 *Explanation:* The branch of the coeliac trunk that runs to the right.  
 *Tests:* f_hpb_coeliac, f_hpb_cha
@@ -610,8 +610,8 @@ Correct target: Arteria hepatica communis (Common hepatic artery)
 **Trace arterial blood from the aorta to the gallbladder in the usual pattern.**
 
 1. Truncus coeliacus (Coeliac trunk)
-2. Arteria hepatica communis (Common hepatic artery)
-3. Arteria hepatica propria (Hepatic artery proper)
+2. A. hepatica communis (Common hepatic artery)
+3. A. hepatica propria (Hepatic artery proper)
 4. Ramus dexter arteriae hepaticae propriae (Right hepatic artery)
 5. Arteria cystica (Cystic artery)
 
@@ -623,12 +623,12 @@ Correct target: Arteria hepatica communis (Common hepatic artery)
 ### hpb_q26 · sort
 **Sort each artery by the vessel it usually arises from.**
 
-- Arteria gastroduodenalis (Gastroduodenal artery) → Common hepatic artery
-- Arteria hepatica propria (Hepatic artery proper) → Common hepatic artery
-- Arteriae gastricae breves (Short gastric arteries) → Splenic artery
-- Arteria gastroomentalis sinistra (Left gastro-omental artery) → Splenic artery
+- A. gastroduodenalis (Gastroduodenal artery) → Common hepatic artery
+- A. hepatica propria (Hepatic artery proper) → Common hepatic artery
+- Aa. gastricae breves (Short gastric arteries) → Splenic artery
+- A. gastroomentalis sinistra (Left gastro-omental artery) → Splenic artery
 - Great pancreatic artery → Splenic artery
-- Arteria gastroomentalis dextra (Right gastro-omental artery) → Gastroduodenal artery
+- A. gastroomentalis dextra (Right gastro-omental artery) → Gastroduodenal artery
 - Arteriae pancreaticoduodenales superiores (Superior pancreaticoduodenal arteries) → Gastroduodenal artery
 
 *Explanation:* The splenic artery supplies the pancreatic body and tail, the spleen and the upper greater curvature; the GDA the duodenum, pancreatic head and lower greater curvature.  
@@ -691,9 +691,9 @@ Correct target: Arteria hepatica communis (Common hepatic artery)
 
 ### hpb_q31 · identify_image
 *Image: img_hpb_portal*  
-**Tap the Vena portae hepatis (Hepatic portal vein).**
+**Tap the V. portae hepatis (Hepatic portal vein).**
 
-Correct target: Vena portae hepatis (Hepatic portal vein)
+Correct target: V. portae hepatis (Hepatic portal vein)
 
 *Explanation:* It runs from behind the pancreatic neck up to the porta hepatis.  
 *Tests:* f_hpb_portal_formation, f_hpb_portal_course
@@ -704,7 +704,7 @@ Correct target: Vena portae hepatis (Hepatic portal vein)
 *Image: img_hpb_portal*  
 **Tap the vein that runs behind the body of the pancreas and usually receives the inferior mesenteric vein.**
 
-Correct target: Vena splenica (Splenic vein)
+Correct target: V. splenica (Splenic vein)
 
 *Explanation:* The splenic vein joins the superior mesenteric vein behind the pancreatic neck.  
 *Tests:* f_hpb_splenic_vein, f_hpb_portal_formation
@@ -858,8 +858,8 @@ Correct target: Ligamentum splenorenale (Splenorenal ligament)
 **Sort the structures of the hepatoduodenal ligament by position.**
 
 - Ductus choledochus (Bile duct) → Anterior, on the right
-- Arteria hepatica propria (Hepatic artery proper) → Anterior, on the left
-- Vena portae hepatis (Hepatic portal vein) → Posterior
+- A. hepatica propria (Hepatic artery proper) → Anterior, on the left
+- V. portae hepatis (Hepatic portal vein) → Posterior
 
 *Explanation:* Duct on the right, artery on the left, vein behind both.  
 *Tests:* f_hpb_triad, f_hpb_portal_course
@@ -1063,7 +1063,7 @@ Correct target: Ductus venosus
 
 - Vena umbilicalis sinistra (Left umbilical vein) → Ligamentum teres hepatis (Round ligament of the liver)
 - Ductus venosus → Ligamentum venosum
-- Venae vitellinae (Vitelline veins) → Vena portae hepatis (Hepatic portal vein) and the sinusoids
+- Venae vitellinae (Vitelline veins) → V. portae hepatis (Hepatic portal vein) and the sinusoids
 - Mesogastrium ventrale (Ventral mesogastrium) → Omentum minus (Lesser omentum) and Ligamentum falciforme hepatis (Falciform ligament)
 - Ventral outgrowth of the hepatic diverticulum → Vesica biliaris (Gallbladder) and Ductus cysticus (Cystic duct)
 
@@ -1464,7 +1464,7 @@ Correct target: Ductus pancreaticus accessorius (Accessory pancreatic duct)
 *Image: img_hpb_portal*  
 **Tap the vein that feeds oesophageal varices.**
 
-Correct target: Vena gastrica sinistra (Left gastric vein)
+Correct target: V. gastrica sinistra (Left gastric vein)
 
 *Explanation:* The left gastric (coronary) vein connects the portal system with the oesophageal veins.  
 *Tests:* f_hpb_pss_sites, f_hpb_varices
@@ -1766,7 +1766,7 @@ Correct target: Segmentum VI hepatis (anterius laterale dextrum) (Segment VI (ri
 - Distal stomach → Removed
 - Corpus pancreatis (Body of the pancreas) and Cauda pancreatis (Tail of the pancreas) → Kept
 - Ductus hepaticus communis (Common hepatic duct) → Kept
-- Vena mesenterica superior (Superior mesenteric vein) → Kept
+- V. mesenterica superior (Superior mesenteric vein) → Kept
 - Splen (Spleen) → Kept
 
 *Explanation:* The pylorus-preserving variant keeps the whole stomach. The common hepatic duct is joined to the jejunum.  

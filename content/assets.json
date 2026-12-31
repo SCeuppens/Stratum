@@ -521,6 +521,96 @@
       "url": "https://commons.wikimedia.org/wiki/File:Liver_inferior.jpg",
       "author": "",
       "commons_description": ""
+    },
+    {
+      "id": "img_auto_gray17",
+      "kind": "illustration",
+      "unit": "em",
+      "atlas_only": true,
+      "file": "assets/embryology/Gray17.png",
+      "commons": "File:Gray17.png",
+      "caption": "Human en:embryo, length 2 mm. Dorsal view, with the amnion laid open. X 30. (After Graf Spee.)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "status": "downloaded",
+      "url": "https://commons.wikimedia.org/wiki/File:Gray17.png",
+      "author": "Henry Vandyke Carter",
+      "commons_description": "Human en:embryo, length 2 mm. Dorsal view, with the amnion laid open. X 30. (After Graf Spee.)"
+    },
+    {
+      "id": "img_auto_gray_s_anatomy_fig_1050",
+      "kind": "illustration",
+      "unit": "gi",
+      "atlas_only": true,
+      "file": "assets/gi/Gray's_Anatomy_-_Fig._1050.gif",
+      "commons": "File:Gray's Anatomy - Fig. 1050.gif",
+      "caption": "Drawing of the interior of the stomach.",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "status": "downloaded",
+      "url": "https://commons.wikimedia.org/wiki/File:Gray%27s_Anatomy_-_Fig._1050.gif",
+      "author": "Henry Gray (1825–1861)",
+      "commons_description": "Drawing of the interior of the stomach."
+    },
+    {
+      "id": "img_auto_celiac_a_branches_stomach_in_situ",
+      "kind": "illustration",
+      "unit": "gi",
+      "atlas_only": true,
+      "file": "assets/gi/Celiac_a_branches_stomach_in_situ.png",
+      "commons": "File:Celiac a branches stomach in situ.png",
+      "caption": "http://us.i1.yimg.com/us.yimg.com/i/edu/ref/ga/l/532.gif Yahoo -- from Gray's Anatomy -- copyright 1918 --&gt; expired Celiac artery and branches -- stomach in ",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "status": "downloaded",
+      "url": "https://commons.wikimedia.org/wiki/File:Celiac_a_branches_stomach_in_situ.png",
+      "author": "The original uploader was Nephron at English Wikipedia.",
+      "commons_description": "http://us.i1.yimg.com/us.yimg.com/i/edu/ref/ga/l/532.gif Yahoo -- from Gray's Anatomy -- copyright 1918 --&gt; expired Celiac artery and branches -- stomach in situ"
+    },
+    {
+      "id": "img_auto_human_stomach_schematic_external_anatomy",
+      "kind": "illustration",
+      "unit": "gi",
+      "atlas_only": true,
+      "file": "assets/gi/Human_Stomach_schematic_external_anatomy.jpg",
+      "commons": "File:Human Stomach schematic external anatomy.jpg",
+      "caption": "Schematic outline of external anatomical landmarks of human stomach. Illustrates Cardiac region, Fundus, Body, and Pyloric regions",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "status": "downloaded",
+      "url": "https://commons.wikimedia.org/wiki/File:Human_Stomach_schematic_external_anatomy.jpg",
+      "author": "Gray, Henry",
+      "commons_description": "Schematic outline of external anatomical landmarks of human stomach. Illustrates Cardiac region, Fundus, Body, and Pyloric regions"
+    },
+    {
+      "id": "img_auto_gray_1913_1285",
+      "kind": "illustration",
+      "unit": "gi",
+      "atlas_only": true,
+      "file": "assets/gi/Gray_1913_1285.png",
+      "commons": "File:Gray 1913 1285.png",
+      "caption": "Suspensory muscle of the duodenum or muscle of Treitz.",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "status": "downloaded",
+      "url": "https://commons.wikimedia.org/wiki/File:Gray_1913_1285.png",
+      "author": "Henry Gray's Anatomy",
+      "commons_description": "Suspensory muscle of the duodenum or muscle of Treitz."
+    },
+    {
+      "id": "img_auto_gray1050_stomach",
+      "kind": "illustration",
+      "unit": "gi",
+      "atlas_only": true,
+      "file": "assets/gi/Gray1050-stomach.png",
+      "commons": "File:Gray1050-stomach.png",
+      "caption": "gaster",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "status": "downloaded",
+      "url": "https://commons.wikimedia.org/wiki/File:Gray1050-stomach.png",
+      "author": "Henry Vandyke Carter",
+      "commons_description": "gaster"
     }
   ],
   "atlas_searches": [
@@ -573,6 +663,17 @@
         "gall bladder",
         "pancreas",
         "spleen"
+      ],
+      "max": 5
+    },
+    {
+      "unit": "gi",
+      "folder": "gi",
+      "queries": [
+        "stomach",
+        "duodenum",
+        "caecum vermiform appendix",
+        "superior mesenteric artery"
       ],
       "max": 5
     }
